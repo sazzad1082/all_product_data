@@ -1,0 +1,186 @@
+[
+    {
+        "product_name": "Sergel 20",
+        "image": "sergel-20",
+        "dosage_form": "Capsule",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+            "generic_name": "Esomeprazole 20 mg"
+        },
+        "variations": [
+            {
+                "product_variation_name": "1 Pc",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 7.0
+            },
+            {
+                "product_variation_name": "1 Strip = 10 Pcs",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Strip"
+                ],
+                "product_variation_price": 70.0
+            },
+            {
+                "product_variation_name": "1 Box = 10 Strips",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Box"
+                ],
+                "product_variation_price": 700.0
+            }
+        ]
+    },
+    {
+        "product_name": "Bicozin",
+        "image": "bicozin",
+        "dosage_form": "Tablet Pot",
+        "strength": null,
+        "brand": null,
+        "generic_name_info": {
+            "generic_name": "Vitamin B complex"
+        },
+        "variations": [
+            {
+                "product_variation_name": "1 Box",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Box"
+                ],
+                "product_variation_price": 90.0
+            }
+        ]
+    },
+    {
+        "product_name": "Dexilend 30",
+        "image": "dexilend-30",
+        "dosage_form": "Capsule",
+        "strength": "30 mg",
+        "brand": null,
+        "generic_name_info": {
+            "generic_name": "Dexlansoprazole 30 mg"
+        },
+        "variations": [
+            {
+                "product_variation_name": "1 Pc",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 10.0
+            },
+            {
+                "product_variation_name": "1 Strip = 10 Pcs",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Strip"
+                ],
+                "product_variation_price": 100.0
+            },
+            {
+                "product_variation_name": "1 Box = 6 Strips",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Box"
+                ],
+                "product_variation_price": 600.0
+            }
+        ]
+    },
+    {
+        "product_name": "Napa Extend",
+        "image": "napa-extend",
+        "dosage_form": "Tablet",
+        "strength": "665 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+            "generic_name": "Paracetamol 665 mg"
+        },
+        "variations": [
+            {
+                "product_variation_name": "1 Pc",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 200.0
+            }
+        ]
+    },
+    {
+        "product_name": "Monas 10",
+        "image": "monas-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+            "generic_name": "Montelukast Sodium 10 mg"
+        },
+        "variations": [
+            {
+                "product_variation_name": "1 Pc",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 17.5
+            },
+            {
+                "product_variation_name": "1 Strip = 15 Pcs",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Strip"
+                ],
+                "product_variation_price": 262.5
+            },
+            {
+                "product_variation_name": "1 Box = 2 Strips",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Box"
+                ],
+                "product_variation_price": 525.0
+            }
+        ]
+    },
+    {
+        "product_name": "Algin",
+        "image": "algin",
+        "dosage_form": "Tablet",
+        "strength": "50 mg",
+        "brand": null,
+        "generic_name_info": {
+            "generic_name": "Tiemonium Methylsulphate 50 mg"
+        },
+        "variations": [
+            {
+                "product_variation_name": "1 Pc",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 8.5
+            },
+            {
+                "product_variation_name": "1 Strip = 10 Pcs",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Strip"
+                ],
+                "product_variation_price": 85.0
+            },
+            {
+                "product_variation_name": "1 Box = 10 Strips",
+                "product_variation_is_default": null,
+                "variation_attribute_value": [
+                    "Box"
+                ],
+                "product_variation_price": 850.0
+            }
+        ]
+    }
+]

@@ -1,0 +1,30 @@
+[
+    {
+        "product": "Aprocin 60 ml",
+        "barcode": null,
+        "index": 59,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "Anfree",
+        "barcode": null,
+        "index": 94,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "media_barcode": "107010087400101",
+        "product_name": "CLONIPRES0.1",
+        "supplier_name": "NAVANA PHARMACEUTICALS LTD.",
+        "purchase_price": 7.43,
+        "cpu": 8.72,
+        "vat_amount": 1.29,
+        "product_price": 10.0,
+        "balance_qty": 250,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    }
+]

@@ -1,0 +1,12 @@
+[
+    {
+        "product": "Clonipres 0.1",
+        "barcode": null,
+        "index": 1,
+        "strength": "0.1 mg",
+        "Sub_catagory_1": null,
+        "supplier_name": null,
+        "unit": null,
+        "error": "product already exist"
+    }
+]

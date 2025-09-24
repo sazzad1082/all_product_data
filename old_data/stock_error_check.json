@@ -1,0 +1,301 @@
+[
+    {
+        "product_name": "LAFZ BRIGHTENING FACE WASH UPTAN",
+        "Sub_catagory_1": "Face Wash",
+        "category_name": "Skin Care",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "LAFZ",
+        "location": "Bodycare",
+        "barcode": "8904390206597",
+        "product_search_tag": "face wash, lafz face wash",
+        "product_type": "Local",
+        "unit": "75 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 150.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE JASMINE OIL",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390200014",
+        "product_search_tag": "air freshener, jasmine air freshener",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 275.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE LAVANDIN OIL",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390200038",
+        "product_search_tag": "air freshener, lavandin air freshener",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 275.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE LEMON OIL",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390200021",
+        "product_search_tag": "air freshener, lemon air freshener",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 275.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE LEMON OIL",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390208423",
+        "product_search_tag": "air freshener, lemon air freshener",
+        "product_type": "Local",
+        "unit": "300 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 275.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE LAVANDIN OIL",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390208430",
+        "product_search_tag": "air freshener, lavandin air freshener",
+        "product_type": "Local",
+        "unit": "300 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 275.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE FLORAL OIL",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390202810",
+        "product_search_tag": "air freshener, floral air freshener",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 250.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES FRESH AIR FRAGRANCE ANTI TOBACCO",
+        "Sub_catagory_1": "Air Refreshner",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904390202803",
+        "product_search_tag": "air freshener, anti tobacco air freshener",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 250.0
+            }
+        ]
+    },
+    {
+        "product_name": "LAFZ REFRESHING FACE WASH APPLE CIDER VINEGAR",
+        "Sub_catagory_1": "Face Wash",
+        "category_name": "Skin Care",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "LAFZ",
+        "location": "Bodycare",
+        "barcode": "8904390206610",
+        "product_search_tag": "face wash, lafz face wash",
+        "product_type": "Local",
+        "unit": "75 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 175.0
+            }
+        ]
+    },
+    {
+        "product_name": "LAFZ SHAMPOO HAIR COLOUR NATURAL BLACK",
+        "Sub_catagory_1": "Hair Shampoo",
+        "category_name": "Hair Care",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "LAFZ",
+        "location": "Bodycare",
+        "barcode": "8904390206580",
+        "product_search_tag": "hair color, black hair color",
+        "product_type": "Local",
+        "unit": "15 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 65.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES GENTLE FOAMING HAND WASH REFILL ORCHID",
+        "Sub_catagory_1": "Handwash",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904406199394",
+        "product_search_tag": "hand wash refill",
+        "product_type": "Local",
+        "unit": "275 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 75.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES GENTLE FOAMING HAND WASH REFILL LAVENDER",
+        "Sub_catagory_1": "Handwash",
+        "category_name": "Toiletries",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Private Box",
+        "barcode": "8904406199387",
+        "product_search_tag": "hand wash refill",
+        "product_type": "Local",
+        "unit": "275 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 75.0
+            }
+        ]
+    },
+    {
+        "product_name": "DR. RHAZES PRICKLY HEAT POWDER COOLING MENTHOL",
+        "Sub_catagory_1": "Body Powder",
+        "category_name": "Body Care",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "DR. RHAZES",
+        "location": "Bodycare",
+        "barcode": "8904390202643",
+        "product_search_tag": "prickly heat powder",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 290.0
+            }
+        ]
+    }
+]

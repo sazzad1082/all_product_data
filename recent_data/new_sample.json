@@ -1,0 +1,31 @@
+{
+    "product_name": "Sergel 20",
+    "sub_category": "Antiseptic",
+    "category_name": "Personal Care",
+    "image": "sergel-20",
+    "dosage_form": "Capsule",
+    "strength": "20 mg",
+    "brand": "Healthcare Pharmaceuticals Ltd",
+    "location": "Medicare",
+    "barcode": "813903000264",
+    "product_search_tag": "antiseptic cream",
+    "product_type": "Local",
+    "unit": "60 GM",
+    "supplier_name": "Healthcare Pharmaceuticals Ltd",
+    "supplier_product_category": "Pharmacy",
+    "generic_name_info": {
+      "generic_name": "Esomeprazole 20 mg"
+    },
+    "variations": [
+      {
+        "product_variation_name": "1 Pc",
+        "product_variation_is_default": 1,
+        "variation_attribute_value": [
+          "Pc"
+        ],
+        "product_variation_price": 7.0,
+        "product_variation_purchase_price": 5.20,
+        "variation_stock": 10
+      }
+    ]
+  }

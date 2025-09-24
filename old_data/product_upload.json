@@ -1,0 +1,58 @@
+{
+    "product_name": "Sergel 20",
+    "image": "Optional",
+    "VAT": 0,
+    "purchase_vat": 0,
+    "Brand": null,
+    "Description": "Sergel 20",
+    "require_prescription": true,
+    "generic_name_info": {
+        "generic_name": "Esomeprazole",
+        "active_status": "active",
+        "pharmacology": null,
+        "indication": null,
+        "composition": null,
+        "dosage_details": null,
+        "administration": null,
+        "interaction": null,
+        "contraindication": null,
+        "side_effect": null,
+        "pregnancy_lactation": null,
+        "precautions_warning": null,
+        "pediatric_use": null,
+        "use_special_population": null,
+        "overdose_effects": null,
+        "therapeutic_class": null,
+        "treatment_duration": null,
+        "reconstitution": null,
+        "storage_condition": null,
+        "sanitized": true,
+        "chemical_structure": null,
+        "description": "optional"
+    },
+    "dosage_form": "Capsule",
+    "strength": "20 mg",
+    "variations": [
+        {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute": "Pack Size",
+            "variation_attribute_value" : ["PCS"],
+            "product_variation_price": 7.0
+        },
+        {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute": "Pack Size",
+            "variation_attribute_value" : ["Strip"],
+            "product_variation_price": 70.0
+        },
+        {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute": "Pack Size",
+            "variation_attribute_value" : ["Box"],
+            "product_variation_price": 700.0
+        }
+    ]
+}

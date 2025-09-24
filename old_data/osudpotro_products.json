@@ -1,0 +1,159 @@
+[
+    {
+        "product_name": "Lasocon D",
+        "image": "https://cdn.osudpotro.com/medicine/img-20240328-wa0004-1714610561359.webp",
+        "dosage_form": "Capsule",
+        "strength": "30 mg",
+        "mediasoft_barcode": 105611242800101,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Dexlansoprazole 30mg"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 10,
+                
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            },
+            {
+                "variation_attribute_value": "1 Strip = 10 Pcs",
+                "product_variation_price": 100,
+                "qty_in_pcs": 10
+            },
+            {
+                "variation_attribute_value": "1 Box = 6 Strips",
+                "product_variation_price": 600,
+                "qty_in_pcs": 60
+            }
+        ]
+    },
+    {
+        "product_name": "Ortho-D3",
+        "image": "https://cdn.osudpotro.com/medicine/ortho-d3-1637155355631.webp",
+        "dosage_form": "Capsule",
+        "strength": "",
+        "mediasoft_barcode": 105611243100101,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Colecalciferol [Vitamin D3] 40000IU"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 35,
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            },
+            {
+                "variation_attribute_value": "1 Strip = 10 Pcs",
+                "product_variation_price": 350,
+                "qty_in_pcs": 10
+            }
+        ]
+    },
+    {
+        "product_name": "Xderm 10",
+        "image": "https://cdn.osudpotro.com/medicine/common-image.webp",
+        "dosage_form": "Cream",
+        "strength": "10 gm",
+        "mediasoft_barcode": 104410201201201,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Clobetasol Propionate 0.05%%"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 45.17,
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            }
+        ]
+    },
+    {
+        "product_name": "Enazol Plus 10",
+        "image": "https://cdn.osudpotro.com/medicine/ENAZOL-PLUS-10GM-1611388184369.webp",
+        "dosage_form": "Cream",
+        "strength": "10 gm",
+        "mediasoft_barcode": 104410203900401,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Econazole Nitrate 1%%",
+            "Triamcinolone Acetonide 0.1%%"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 40,
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            }
+        ]
+    },
+    {
+        "product_name": "Infladex 5 ml",
+        "image": "https://cdn.osudpotro.com/medicine/Infladex.png",
+        "dosage_form": "Eye Drop",
+        "strength": "5 ml",
+        "mediasoft_barcode": 104410302500101,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Dexamethasone Sodium Phosphate 0.10%"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 70,
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            }
+        ]
+    },
+    {
+        "product_name": "Flurone 5 ml",
+        "image": "https://cdn.osudpotro.com/medicine/flurone-eye-drops-1629697161602.webp",
+        "dosage_form": "Ophthalmic Suspension",
+        "strength": "5 ml",
+        "mediasoft_barcode": 104412110000201,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Fluorometholone Acetate 0.10%"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 100,
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            }
+        ]
+    },
+    {
+        "product_name": "Lifcin 5 ml",
+        "image": "https://cdn.osudpotro.com/medicine/flurone-sterile-ophthalmic-suspension-scaled-removebg-preview2-1629697525338.webp",
+        "dosage_form": "Ophthalmic Solution",
+        "strength": "1.5 mg",
+        "mediasoft_barcode": 104412101202001,
+        "brand": "BIO-PHARMA",
+        "manufacturer": "BIO-PHARMA",
+        "generic_name_info": [
+            "Levofloxacin (Ophthalmic) 1.50%"
+        ],
+        "variations": [
+            {
+                "variation_attribute_value": "1 Pc",
+                "product_variation_price": 130,
+                "qty_in_pcs": 1,
+                "product_variation_is_default": 1
+            }
+        ]
+    }
+]

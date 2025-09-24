@@ -1,0 +1,272 @@
+[{
+        "product_name": "Nasomet",
+        "image": "nasomet",
+        "dosage_form": "Nasal Spray",
+        "strength": "50 mcg/spray",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Mometasone Furoate 50%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 250.0
+          }
+        ]
+      },
+      {
+        "product_name": "Uliv 300",
+        "image": "uliv-300",
+        "dosage_form": "Tablet",
+        "strength": "300 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Ursodeoxycholic Acid 300 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 20.13
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 201.3
+          }
+        ]
+      },
+      {
+        "product_name": "Radimet 500",
+        "image": "radimet-500",
+        "dosage_form": "Tablet",
+        "strength": "500 mg",
+        "brand": "Radiant Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Metformin Hydrochloride 500 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 4.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 40.0
+          },
+          {
+            "product_variation_name": "1 Box = 6 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 240.0
+          }
+        ]
+      },
+      {
+        "product_name": "Humalog Mix 25 3ml cartridge",
+        "image": "humalog-mix-25-3ml-cartridge",
+        "dosage_form": "Insulin",
+        "strength": "75%+25%",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Insulin Lispro Protamine 75%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 784.8
+          },
+          {
+            "product_variation_name": "1 Box = 5 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 3924.0
+          }
+        ]
+      },
+      {
+        "product_name": "Mecliz Plus",
+        "image": "mecliz-plus",
+        "dosage_form": "Tablet",
+        "strength": "25 mg+50 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Meclizine 25 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 35.0
+          },
+          {
+            "product_variation_name": "1 Box = 5 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 175.0
+          }
+        ]
+      },
+      {
+        "product_name": "Cyclopan 50 ml",
+        "image": "cyclopan-50-ml",
+        "dosage_form": "Syrup",
+        "strength": "10 mg/5 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Dicycloverine Hydrochloride 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 30.0
+          }
+        ]
+      },
+      {
+        "product_name": "Recofast 125",
+        "image": "recofast-125",
+        "dosage_form": "Tablet",
+        "strength": "15 mg/5 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Cefuroxime Axetil 125 mg"
+        },
+        "variations": []
+      },
+      {
+        "product_name": "Rolip 5",
+        "image": "rolip-5",
+        "dosage_form": "Tablet",
+        "strength": "5 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Rosuvastatin 5 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 12.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 120.0
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 360.0
+          }
+        ]
+      },
+      {
+        "product_name": "Ostogen C Plus",
+        "image": "ostogen-c-plus",
+        "dosage_form": "Tablet Pot",
+        "strength": "1000 mg+327 mg+500 mg+400 IU",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Calcium Lactate Gluconate 100 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 140.0
+          }
+        ]
+      },
+      {
+        "product_name": "Flexor 10",
+        "image": "flexor-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Cyclobenzaprine Hydrochloride 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 30.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 300.0
+          }
+        ]
+      }
+    ]

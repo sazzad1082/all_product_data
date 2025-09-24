@@ -1,0 +1,206 @@
+{
+  "status": 201,
+  "message": "Product Uploaded Successfully",
+  "client": "user",
+  "data": {
+    "invalid_product": [
+      {
+        "product": "RIVOLI BUTTER COOKIES BISCUIT",
+        "barcode": "0",
+        "index": 147,
+        "strength": null,
+        "Sub_catagory_1": "Biscuit",
+        "supplier_name": "NEWZELAND DAIRY  PRODUCTS LTD",
+        "unit": "150 GM",
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "RIVOLI COCONUT CRUNCH COOKIES BISCUIT",
+        "barcode": "0",
+        "index": 149,
+        "strength": null,
+        "Sub_catagory_1": "Biscuit",
+        "supplier_name": "NEWZELAND DAIRY  PRODUCTS LTD",
+        "unit": "150 GM",
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "FIRST CHOICE GARLIC MIX CHANACHUR",
+        "barcode": "8891709198110",
+        "index": 234,
+        "strength": null,
+        "Sub_catagory_1": "Snacks Food",
+        "supplier_name": "NOORANI AGRO FOOD.",
+        "unit": "400 GM",
+        "error": "product already exist"
+      },
+      {
+        "product": "LAYS AMERICAN STYLE CREAM & ONION CHIPS",
+        "barcode": "735745809259",
+        "index": 380,
+        "strength": null,
+        "Sub_catagory_1": "Chips",
+        "supplier_name": "N R ENTERPRISE",
+        "unit": "52 GM",
+        "error": "product already exist"
+      },
+      {
+        "product": "KODOMO BABY TOOTHPASTE STRAWBERRY",
+        "barcode": "8850002008670",
+        "index": 620,
+        "strength": null,
+        "Sub_catagory_1": "Baby Toothpaste",
+        "supplier_name": "PENTAGON INTERNATIONAL",
+        "unit": "40 GM",
+        "error": "product already exist"
+      },
+      {
+        "product": "PETRA POSTER COLORS",
+        "barcode": "0",
+        "index": 658,
+        "strength": null,
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "10 ML",
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "PETRA STAPLER MACHINE",
+        "barcode": "0",
+        "index": 663,
+        "strength": null,
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "SMALL",
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "PETRA STAPLER MACHINE",
+        "barcode": "0",
+        "index": 664,
+        "strength": null,
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "BIG",
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "PETRA PAPER CLIPS",
+        "barcode": "0",
+        "index": 665,
+        "strength": null,
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "100 PCS",
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "PRAN HOT TOMATO SAUCE",
+        "barcode": "840205721559",
+        "index": 812,
+        "strength": null,
+        "Sub_catagory_1": "Sauce",
+        "supplier_name": "PRAN FOOD LTD",
+        "unit": "1 KG",
+        "error": "product already exist"
+      },
+      {
+        "product": "PRAN OLIVE PICKLE",
+        "barcode": "831730001711",
+        "index": 834,
+        "strength": null,
+        "Sub_catagory_1": "PICKLE",
+        "supplier_name": "PRAN FOOD LTD",
+        "unit": "400 GM",
+        "error": "product already exist"
+      },
+      {
+        "product": "FOSTER CLARKS ORANGE ESSENCE",
+        "barcode": "5352101732331",
+        "index": 1115,
+        "strength": null,
+        "Sub_catagory_1": "Food Flavour and Color",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "unit": "28 ML",
+        "error": "product already exist"
+      },
+      {
+        "product": "TRIX LEMON DISH WASHING LIQUID",
+        "barcode": "8941100280607",
+        "index": 1260,
+        "strength": null,
+        "Sub_catagory_1": "Cleaning Items",
+        "supplier_name": "RECKITT & BENCKISER BANGLADESH LTD",
+        "unit": "500 ML",
+        "error": "product already exist"
+      },
+      {
+        "product": "PUR FEEDING BOTTLE",
+        "barcode": "8850596915019",
+        "index": 1643,
+        "strength": null,
+        "Sub_catagory_1": "BABY FEEDING BOTTLE",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "140 ML",
+        "error": "product already exist"
+      },
+      {
+        "product": "PUR FEEDING BOTTLE",
+        "barcode": "8850596790180",
+        "index": 1665,
+        "strength": null,
+        "Sub_catagory_1": "BABY FEEDING BOTTLE",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "250 ML",
+        "error": "product already exist"
+      },
+      {
+        "product": "PUR ORTHODONTIC SILICONE SOOTHER",
+        "barcode": "8850596140312",
+        "index": 1683,
+        "strength": null,
+        "Sub_catagory_1": "Baby Items",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "6 M+",
+        "error": "product already exist"
+      },
+      {
+        "product": "PUR ORTHODONTIC SILICONE SOOTHER",
+        "barcode": "8850596140428",
+        "index": 1684,
+        "strength": null,
+        "Sub_catagory_1": "Baby Items",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "6 M+",
+        "error": "product already exist"
+      }
+    ]
+  },
+  "links": {
+    "list": "/product//list/"
+  }
+}

@@ -1,0 +1,40 @@
+[
+    {
+        "product_name": "Clonipres 0.1",
+        "mediasoft_barcode": 105614320800101,
+        "image": "clonipres-0.1",
+        "dosage_form": "Tablet",
+        "strength": "0.1 mg",
+        "brand": "Navana Pharmaceuticals Ltd.",
+        "manufacturer": "Navana Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Clonidine Hydrochloride 0.10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.03
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 80.3
+          },
+          {
+            "product_variation_name": "1 Box = 6 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 481.8
+          }
+        ]
+      }
+]

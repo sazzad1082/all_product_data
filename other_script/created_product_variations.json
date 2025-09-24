@@ -1,0 +1,35 @@
+[
+    {
+        "product_id": 15539,
+        "product_name": "Carvical collar Tynor",
+        "variation_id": 22736,
+        "variation_name": "Pc",
+        "barcode_type": "optional",
+        "qty_in_pcs": 1,
+        "stock_type": "piece",
+        "is_default_variation": true,
+        "attribute_value": "Pc"
+    },
+    {
+        "product_id": 15540,
+        "product_name": "Vasofix Cannula 22G",
+        "variation_id": 22737,
+        "variation_name": "Pc",
+        "barcode_type": "optional",
+        "qty_in_pcs": 1,
+        "stock_type": "piece",
+        "is_default_variation": true,
+        "attribute_value": "Pc"
+    },
+    {
+        "product_id": 15541,
+        "product_name": "COLOSTOMY BAG SET",
+        "variation_id": 22738,
+        "variation_name": "Pc",
+        "barcode_type": "optional",
+        "qty_in_pcs": 1,
+        "stock_type": "piece",
+        "is_default_variation": true,
+        "attribute_value": "Pc"
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "product_name": "DAILY FRESH SAKURA PLUM",
+        "Sub_catagory_1": "Snacks Food",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "200 GM",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "DAILY FRESH LOVE PLUM",
+        "Sub_catagory_1": "Snacks Food",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "200 GM",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "RIVOLI BUTTER COOKIES BISCUIT",
+        "Sub_catagory_1": "Biscuit",
+        "supplier_name": "NEWZELAND DAIRY  PRODUCTS LTD",
+        "unit": "150 GM",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "RIVOLI COCONUT CRUNCH COOKIES BISCUIT",
+        "Sub_catagory_1": "Biscuit",
+        "supplier_name": "NEWZELAND DAIRY  PRODUCTS LTD",
+        "unit": "150 GM",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "PETRA POSTER COLORS",
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "10 ML",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "PETRA STAPLER MACHINE",
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "SMALL",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "PETRA STAPLER MACHINE",
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "BIG",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "PETRA PAPER CLIPS",
+        "Sub_catagory_1": "Stationery Products",
+        "supplier_name": "PETRA PRODUCTS",
+        "unit": "100 PCS",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    },
+    {
+        "product_name": "PRODENTALB TOOTH BRUSH",
+        "Sub_catagory_1": "Toothbrush",
+        "supplier_name": "TRADESWORTH HOUSEHOLD LIMITED",
+        "unit": "ULTRA TWIN",
+        "barcode": "0",
+        "duplicate_reason": "Same barcode used in multiple products"
+    }
+]

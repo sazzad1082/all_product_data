@@ -1,0 +1,4071 @@
+[
+    {
+        "product_name": "COCOLA EGG NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013502",
+        "product_search_tag": "noodles, egg noodles",
+        "product_type": "Local",
+        "unit": "120 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 20.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA EGG & CHICKEN NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013632",
+        "product_search_tag": "noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155003442",
+        "product_search_tag": "noodles",
+        "product_type": "Local",
+        "unit": "300 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 50.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA BOWL BEEF BHUNA NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155032701",
+        "product_search_tag": "beef noodles, cup noodles",
+        "product_type": "Local",
+        "unit": "70 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 50.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA JUNIOR CUP CHICKEN CURRY NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155001097",
+        "product_search_tag": "noodles, cup noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "40 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 30.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA SUPER EGG AND CHICKEN NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013731",
+        "product_search_tag": "noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "500 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 70.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA MR. CHICKEN NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013687",
+        "product_search_tag": "noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "180 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA BIG BAZAR NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013571",
+        "product_search_tag": "noodles",
+        "product_type": "Local",
+        "unit": "600 GM-14 PCS",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 110.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA FROOTI LOOPS",
+        "Sub_catagory_1": "Chocolate",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155003664",
+        "product_search_tag": "fruity chocolate, chocolate",
+        "product_type": "Local",
+        "unit": "70 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 50.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA WAFER ROLL",
+        "Sub_catagory_1": "Wafer",
+        "category_name": "Food",
+        "supplier_name": "A B GROUP",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155008188",
+        "product_search_tag": "wafer, chocolate wafer",
+        "product_type": "Local",
+        "unit": "280 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 70.0
+            }
+        ]
+    },
+    {
+        "product_name": "STAR SHIP MANGO FRUIT DRINK",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "STAR SHIP",
+        "location": "Food",
+        "barcode": "710535035636",
+        "product_search_tag": "mango juice",
+        "product_type": "Local",
+        "unit": "250 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "STAR SHIP MANGO FRUIT DRINK",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "STAR SHIP",
+        "location": "Food",
+        "barcode": "725765165008",
+        "product_search_tag": "mango juice",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 20.0
+            }
+        ]
+    },
+    {
+        "product_name": "STAR SHIP MANGO MILK DRINK",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "STAR SHIP",
+        "location": "Food",
+        "barcode": "725765165039",
+        "product_search_tag": "mango milk",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 30.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL STRAWBERRY ICE CREAM MILK SHAKE",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035803",
+        "product_search_tag": "strawberry milk shake",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 40.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL BELGIAN CHOCOLATE MILK SHAKE",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035148",
+        "product_search_tag": "chocolate milk shake",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 40.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL COOKIES & CREAM MILK SHAKE",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035810",
+        "product_search_tag": "cookies milk shake",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 40.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL BELGIAN CHOCOLATE MILK SHAKE",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035742",
+        "product_search_tag": "chocolate milk shake",
+        "product_type": "Local",
+        "unit": "125 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL FULL CREAM MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035100",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 425.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS YOUNG STAR FULL CREAM MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035117",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 425.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS DIET LOW FAT MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035131",
+        "product_search_tag": "low fat milk, milk powder",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 425.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS GOLD NON FAT MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035124",
+        "product_search_tag": "no fat milk, milk powder",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 425.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE CEREAL WHEAT MILK TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720273",
+        "product_search_tag": "cereal",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 385.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE CEREAL RICE MILK TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720280",
+        "product_search_tag": "cereal",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 620.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE CEREAL 4 FRUITS TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720242",
+        "product_search_tag": "cereal",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 690.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE CEREAL HONEY WHEAT MILK TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720259",
+        "product_search_tag": "cereal",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 630.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS FULL CREAM MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035032",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 840.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS FULL CREAM MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035056",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "500 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 425.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS FULL CREAM MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035155",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 285.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS FULL CREAM MILK POWDER",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035087",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "200 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 185.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS FULL CREAM MILK POWDER TIN",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035728",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 1100.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS MILK BASED DIABETIC DIET TIN",
+        "Sub_catagory_1": "Milk Powder",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035841",
+        "product_search_tag": "diabetic milk powder",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 1400.0
+            }
+        ]
+    },
+    {
+        "product_name": "STAR SHIP CHOCOLATE MILK",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "STAR SHIP",
+        "location": "Food",
+        "barcode": "710535035476",
+        "product_search_tag": "chocolate milk",
+        "product_type": "Local",
+        "unit": "125 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 20.0
+            }
+        ]
+    },
+    {
+        "product_name": "STAR SHIP CHOCOLATE MILK",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "STAR SHIP",
+        "location": "Food",
+        "barcode": "710535035384",
+        "product_search_tag": "chocolate milk",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 30.0
+            }
+        ]
+    },
+    {
+        "product_name": "STAR SHIP CONDENSED MILK",
+        "Sub_catagory_1": "Pasteurized Milk",
+        "category_name": "Milk",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "STAR SHIP",
+        "location": "Food",
+        "barcode": "710535035001",
+        "product_search_tag": "condensed milk",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 105.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL STRAWBERRY MILK SHAKE",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035827",
+        "product_search_tag": "strawberry milk shake",
+        "product_type": "Local",
+        "unit": "125 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "MARKS ACTIVE SCHOOL COOKIES & CREAM MILK SHAKE",
+        "Sub_catagory_1": "Juice-Drinks",
+        "category_name": "Beverage Items",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MARKS",
+        "location": "Food",
+        "barcode": "710535035834",
+        "product_search_tag": "cookies milk shake",
+        "product_type": "Local",
+        "unit": "125 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE PROFOM",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "792649704899",
+        "product_search_tag": "profom",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 600.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE PRIMA 2 TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720211",
+        "product_search_tag": "prima 2",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 820.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE GROWUP 2+",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "792649683941",
+        "product_search_tag": "growup 2 plus",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 500.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE PRIMA 1 TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720204",
+        "product_search_tag": "prima 1",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 780.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE LACTO FIX TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "6002712211648",
+        "product_search_tag": "lactofix, lacto fix",
+        "product_type": "Local",
+        "unit": "250 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 870.0
+            }
+        ]
+    },
+    {
+        "product_name": "MOTHERS SMILE CEREAL RICE POTATO CHICKEN TIN",
+        "Sub_catagory_1": "Formula Milk",
+        "category_name": "Baby Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "MOTHERS SMILE",
+        "location": "Food",
+        "barcode": "710535720266",
+        "product_search_tag": "cereal",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 710.0
+            }
+        ]
+    },
+    {
+        "product_name": "SEYLON FAMILY BLEND TEA",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "SEYLON",
+        "location": "Food",
+        "barcode": "710535035674",
+        "product_search_tag": "tea, seylon tea",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 180.0
+            }
+        ]
+    },
+    {
+        "product_name": "SEYLON GOLD BLEND TEA BAG",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "SEYLON",
+        "location": "Food",
+        "barcode": "710535035322",
+        "product_search_tag": "tea, seylon tea, tea bag",
+        "product_type": "Local",
+        "unit": "100 GM (50 PCS)",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 90.0
+            }
+        ]
+    },
+    {
+        "product_name": "SEYLON FAMILY BLEND TEA",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "SEYLON",
+        "location": "Food",
+        "barcode": "710535035681",
+        "product_search_tag": "tea, seylon tea",
+        "product_type": "Local",
+        "unit": "200 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 110.0
+            }
+        ]
+    },
+    {
+        "product_name": "SEYLON FAMILY BLEND TEA COMBO",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ABUL KHAIR CONSUMER PRODUCTS LTD",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "SEYLON",
+        "location": "Food",
+        "barcode": "159714307602604",
+        "product_search_tag": "tea, seylon tea",
+        "product_type": "Local",
+        "unit": "400 GM+400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 420.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE SUJI",
+        "Sub_catagory_1": "Suji",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000385",
+        "product_search_tag": "suji",
+        "product_type": "Local",
+        "unit": "500 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 48.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI AROMA MUSTARD OIL",
+        "Sub_catagory_1": "Oil",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003001016",
+        "product_search_tag": "sorisha tel, mustard oil",
+        "product_type": "Local",
+        "unit": "1 LTR",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 370.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI AROMA MUSTARD OIL",
+        "Sub_catagory_1": "Oil",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003001177",
+        "product_search_tag": "sorisha tel, mustard oil",
+        "product_type": "Local",
+        "unit": "80 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 42.0
+            }
+        ]
+    },
+    {
+        "product_name": "TETLEY PREMIUM TEA BAGS",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "TETLEY",
+        "location": "Food",
+        "barcode": "8941100150153",
+        "product_search_tag": "tea bag",
+        "product_type": "Local",
+        "unit": "50 PCS",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 90.0
+            }
+        ]
+    },
+    {
+        "product_name": "TATA TEA GOLD",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "TATA",
+        "location": "Food",
+        "barcode": "8941100150412",
+        "product_search_tag": "tea",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 270.0
+            }
+        ]
+    },
+    {
+        "product_name": "TATA TEA GOLD",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "TATA",
+        "location": "Food",
+        "barcode": "8941100150405",
+        "product_search_tag": "tea",
+        "product_type": "Local",
+        "unit": "200 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 140.0
+            }
+        ]
+    },
+    {
+        "product_name": "TATA TEA PREMIUM",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "TATA",
+        "location": "Food",
+        "barcode": "8941100150252",
+        "product_search_tag": "tea",
+        "product_type": "Local",
+        "unit": "400 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 210.0
+            }
+        ]
+    },
+    {
+        "product_name": "TATA TEA PREMIUM",
+        "Sub_catagory_1": "Tea",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "TATA",
+        "location": "Food",
+        "barcode": "8941100150245",
+        "product_search_tag": "tea",
+        "product_type": "Local",
+        "unit": "200 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 110.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PREMIUM NAJIRSHILE RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000842",
+        "product_search_tag": "najirshile rice",
+        "product_type": "Local",
+        "unit": "5 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 470.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PREMIUM NAJIRSHILE RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000743",
+        "product_search_tag": "najirshile rice",
+        "product_type": "Local",
+        "unit": "10 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 930.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PREMIUM NAJIRSHILE RICE AHAR",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "157814315400903",
+        "product_search_tag": "najirshile rice",
+        "product_type": "Local",
+        "unit": "25 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 1950.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PREMIUM NAJIRSHILE RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8169003007088",
+        "product_search_tag": "najirshile rice",
+        "product_type": "Local",
+        "unit": "20 kg",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 1500.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PREMIUM MINIKATE RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000750",
+        "product_search_tag": "minikate rice",
+        "product_type": "Local",
+        "unit": "5 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 450.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PREMIUM MINIKATE RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8169003005572",
+        "product_search_tag": "minikate rice",
+        "product_type": "Local",
+        "unit": "10 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 830.0
+            }
+        ]
+    },
+    {
+        "product_name": "AROMA AROMATIC RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "AROMA",
+        "location": "Food",
+        "barcode": "8169003006852",
+        "product_search_tag": "polao chal, aromatic rice",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 170.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI NUTRILIFE BROWN RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8169003009327",
+        "product_search_tag": "brown rice",
+        "product_type": "Local",
+        "unit": "5 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 600.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE DESHI BASMATI RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8169003007385",
+        "product_search_tag": "basmati rice",
+        "product_type": "Local",
+        "unit": "5 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 480.0
+            }
+        ]
+    },
+    {
+        "product_name": "AROMA PURE BASMATI RICE",
+        "Sub_catagory_1": "Rice",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "AROMA",
+        "location": "Food",
+        "barcode": "8169003006876",
+        "product_search_tag": "basmati rice",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 480.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE SUGAR",
+        "Sub_catagory_1": "Sugar",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "817903000019",
+        "product_search_tag": "sugar",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 95.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE SALT",
+        "Sub_catagory_1": "Salt",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8941196220037",
+        "product_search_tag": "salt",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 42.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE ATTA",
+        "Sub_catagory_1": "Atta",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000361",
+        "product_search_tag": "atta, aci atta",
+        "product_type": "Local",
+        "unit": "2 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 130.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE ATTA",
+        "Sub_catagory_1": "Atta",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000354",
+        "product_search_tag": "atta, aci atta",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 65.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI NUTRILIFE BROWN ATTA",
+        "Sub_catagory_1": "Atta",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003001085",
+        "product_search_tag": "brown atta",
+        "product_type": "Local",
+        "unit": "2 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 150.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI NUTRILIFE OATS PLUS ATTA",
+        "Sub_catagory_1": "Atta",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000880",
+        "product_search_tag": "atta, aci atta",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 90.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI NUTRILIFE BROWN ATTA",
+        "Sub_catagory_1": "Atta",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003001078",
+        "product_search_tag": "brown atta",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 72.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE MAIDA",
+        "Sub_catagory_1": "Maida",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003001122",
+        "product_search_tag": "maida, aci maida",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 80.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE MAIDA",
+        "Sub_catagory_1": "Maida",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000378",
+        "product_search_tag": "maida, aci maida",
+        "product_type": "Local",
+        "unit": "2 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 160.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE PARATA MAIDA",
+        "Sub_catagory_1": "Maida",
+        "category_name": "Food",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8153003000521",
+        "product_search_tag": "maida, aci maida",
+        "product_type": "Local",
+        "unit": "2 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 150.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE RED LENTIL",
+        "Sub_catagory_1": "Dal/Lentil",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "815300000007",
+        "product_search_tag": "dal, lentil",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 170.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE RED LENTIL DESHI",
+        "Sub_catagory_1": "Dal/Lentil",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "815300000205",
+        "product_search_tag": "dal, lentil",
+        "product_type": "Local",
+        "unit": "500 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 90.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI PURE MUNG DAAL",
+        "Sub_catagory_1": "Dal/Lentil",
+        "category_name": "Bazar Sodai",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Food",
+        "barcode": "8169003006401",
+        "product_search_tag": "dal, lentil, mug dal",
+        "product_type": "Local",
+        "unit": "1 KG",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 180.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI AEROSOL INSECT SPRAY",
+        "Sub_catagory_1": "Insect Killer",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Private Box",
+        "barcode": "813903000035",
+        "product_search_tag": "aerosol",
+        "product_type": "Local",
+        "unit": "475 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 415.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI AEROSOL INSECT SPRAY",
+        "Sub_catagory_1": "Insect Killer",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Private Box",
+        "barcode": "813903000042",
+        "product_search_tag": "aerosol",
+        "product_type": "Local",
+        "unit": "800 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 620.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI AEROSOL INSECT SPRAY",
+        "Sub_catagory_1": "Insect Killer",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Private Box",
+        "barcode": "813903000127",
+        "product_search_tag": "aerosol",
+        "product_type": "Local",
+        "unit": "250 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 250.0
+            }
+        ]
+    },
+    {
+        "product_name": "ACI AEROSOL INSECT SPRAY",
+        "Sub_catagory_1": "Insect Killer",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "ACI",
+        "location": "Private Box",
+        "barcode": "813903000028",
+        "product_search_tag": "aerosol",
+        "product_type": "Local",
+        "unit": "350 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 340.0
+            }
+        ]
+    },
+    {
+        "product_name": "FREEDOM COTTON SOFT PANTY SYSTEM SANITARY NAPKIN",
+        "Sub_catagory_1": "SANITARY NAPKIN",
+        "category_name": "Personal Care",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "FREEDOM",
+        "location": "Private Box",
+        "barcode": "8941196200121",
+        "product_search_tag": "sanitary napkin",
+        "product_type": "Local",
+        "unit": "15 PCS",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 130.0
+            }
+        ]
+    },
+    {
+        "product_name": "FREEDOM SANITARY NAPKIN HEAVY FLOW WINGS",
+        "Sub_catagory_1": "SANITARY NAPKIN",
+        "category_name": "Personal Care",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "FREEDOM",
+        "location": "Private Box",
+        "barcode": "8941196200015",
+        "product_search_tag": "sanitary napkin",
+        "product_type": "Local",
+        "unit": "8 PCS",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 110.0
+            }
+        ]
+    },
+    {
+        "product_name": "FREEDOM SANITARY NAPKIN HEAVY FLOW WINGS",
+        "Sub_catagory_1": "SANITARY NAPKIN",
+        "category_name": "Personal Care",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "FREEDOM",
+        "location": "Private Box",
+        "barcode": "8941196200022",
+        "product_search_tag": "sanitary napkin",
+        "product_type": "Local",
+        "unit": "16 PCS",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 200.0
+            }
+        ]
+    },
+    {
+        "product_name": "SAVLON ALOE VERA HAND WASH PUMP",
+        "Sub_catagory_1": "Handwash",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "SAVLON",
+        "location": "Private Box",
+        "barcode": "8139003005636",
+        "product_search_tag": "hand wash, handwash",
+        "product_type": "Local",
+        "unit": "200 ML",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 105.0
+            }
+        ]
+    },
+    {
+        "product_name": "COLGATE VISIBLE WHITE TOOTHPASTE",
+        "Sub_catagory_1": "Toothpaste",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COLGATE",
+        "location": "Private Box",
+        "barcode": "8901314077790",
+        "product_search_tag": "toothpaste",
+        "product_type": "Local",
+        "unit": "100 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 320.0
+            }
+        ]
+    },
+    {
+        "product_name": "COLGATE HERBAL WHITE TOOTHPASTE",
+        "Sub_catagory_1": "Toothpaste",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COLGATE",
+        "location": "Private Box",
+        "barcode": "8901314310033",
+        "product_search_tag": "toothpaste",
+        "product_type": "Local",
+        "unit": "200 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 220.0
+            }
+        ]
+    },
+    {
+        "product_name": "COLGATE STRONG TEETH TOOTHPASTE",
+        "Sub_catagory_1": "Toothpaste",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COLGATE",
+        "location": "Private Box",
+        "barcode": "8901314305541",
+        "product_search_tag": "toothpaste",
+        "product_type": "Local",
+        "unit": "100 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 115.0
+            }
+        ]
+    },
+    {
+        "product_name": "COLGATE STRONG TEETH DENTAL CREAM TOOTHPASTE",
+        "Sub_catagory_1": "Toothpaste",
+        "category_name": "Toiletries",
+        "supplier_name": "ACI CONSUMER BRANDS",
+        "supplier_product_category": "Non-Pharmacy",
+        "brand": "COLGATE",
+        "location": "Private Box",
+        "barcode": "8901314305602",
+        "product_search_tag": "toothpaste",
+        "product_type": "Local",
+        "unit": "200 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 215.0
+            }
+        ]
+    },
+    {
+        "product_name": "Sergel 20",
+        "image": "sergel-20",
+        "dosage_form": "Capsule",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Esomeprazole 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 7.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 70.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 700.0
+          }
+        ]
+      },
+      {
+        "product_name": "Bicozin",
+        "image": "bicozin",
+        "dosage_form": "Tablet Pot",
+        "strength": null,
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Vitamin B complex"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Box",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 90.0
+          }
+        ]
+      },
+      {
+        "product_name": "Napa Extend",
+        "image": "napa-extend",
+        "dosage_form": "Tablet",
+        "strength": "665 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Paracetamol 665 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 200.0
+          }
+        ]
+      },
+      {
+        "product_name": "Monas 10",
+        "image": "monas-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Montelukast Sodium 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 17.5
+          },
+          {
+            "product_variation_name": "1 Strip = 15 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 262.5
+          },
+          {
+            "product_variation_name": "1 Box = 2 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 525.0
+          }
+        ]
+      },
+      {
+        "product_name": "Algin",
+        "image": "algin",
+        "dosage_form": "Tablet",
+        "strength": "50 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Tiemonium Methylsulphate 50 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 85.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 850.0
+          }
+        ]
+      },
+      {
+        "product_name": "Napa 60 ml",
+        "image": "napa-60-ml",
+        "dosage_form": "Syrup",
+        "strength": "120 mg/5 ml",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Paracetamol 120 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 35.0
+          }
+        ]
+      },
+      {
+        "product_name": "Alcet 5",
+        "image": "alcet-5",
+        "dosage_form": "Tablet",
+        "strength": "5 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Levocetirizine Dihydrochloride 5 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 4.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 45.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 450.0
+          }
+        ]
+      },
+      {
+        "product_name": "Xinc 20 (100pcs Box)",
+        "image": "xinc-20-(100pcs-box)",
+        "dosage_form": "Tablet",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Zinc Sulfate Monohydrate 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 35.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 350.0
+          }
+        ]
+      },
+      {
+        "product_name": "Omidon 10",
+        "image": "omidon-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Domperidone Maleate 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 30.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 300.0
+          }
+        ]
+      },
+      {
+        "product_name": "Xinc B",
+        "image": "xinc-b",
+        "dosage_form": "Tablet Pot",
+        "strength": null,
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Zinc 0%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 105.0
+          }
+        ]
+      },
+      {
+        "product_name": "Fenadin 120",
+        "image": "fenadin-120",
+        "dosage_form": "Tablet",
+        "strength": "120 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Fexofenadine Hydrochloride 120 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 9.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 90.0
+          },
+          {
+            "product_variation_name": "1 Box = 5 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 450.0
+          }
+        ]
+      },
+      {
+        "product_name": "Ceevit",
+        "image": "ceevit",
+        "dosage_form": "Tablet",
+        "strength": "250 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Vitamin C [Ascorbic acid] 250 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 1.9
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 19.0
+          },
+          {
+            "product_variation_name": "1 Box = 25 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 475.0
+          }
+        ]
+      },
+      {
+        "product_name": "Myolax 50",
+        "image": "myolax-50",
+        "dosage_form": "Tablet",
+        "strength": "50 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Tolperisone Hydrochloride 50 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 80.0
+          },
+          {
+            "product_variation_name": "1 Box = 7 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 560.0
+          }
+        ]
+      },
+      {
+        "product_name": "Montene 10",
+        "image": "montene-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Montelukast Sodium 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 16.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 160.0
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 480.0
+          }
+        ]
+      },
+      {
+        "product_name": "Finix 20",
+        "image": "finix-20",
+        "dosage_form": "Tablet",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Rabeprazole Sodium 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Strip = 20 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 140.0
+          },
+          {
+            "product_variation_name": "1 Box = 7 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 980.0
+          }
+        ]
+      },
+      {
+        "product_name": "Maxpro 20",
+        "image": "maxpro-20",
+        "dosage_form": "Tablet",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Esomeprazole 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 7.0
+          },
+          {
+            "product_variation_name": "1 Strip = 14 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 98.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 980.0
+          }
+        ]
+      },
+      {
+        "product_name": "Pantonix 20",
+        "image": "pantonix-20",
+        "dosage_form": "Tablet",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Pantoprazole 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 7.0
+          },
+          {
+            "product_variation_name": "1 Strip = 14 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 98.0
+          },
+          {
+            "product_variation_name": "1 Box = 7 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 686.0
+          }
+        ]
+      },
+      {
+        "product_name": "Napa Rapid",
+        "image": "napa-rapid",
+        "dosage_form": "Tablet",
+        "strength": "500 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Paracetamol 500 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 1.3
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 13.0
+          },
+          {
+            "product_variation_name": "1 Box = 27 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 351.0
+          }
+        ]
+      },
+      {
+        "product_name": "Montela 10",
+        "image": "montela-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Montelukast Sodium 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 10.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 100.0
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 300.0
+          }
+        ]
+      },
+      {
+        "product_name": "Neurobest",
+        "image": "neurobest",
+        "dosage_form": "Tablet",
+        "strength": "100 mg+200 mg+200 mcg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Vitamin B1 100%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 10.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 100.0
+          },
+          {
+            "product_variation_name": "1 Box = 6 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 600.0
+          }
+        ]
+      },
+      {
+        "product_name": "Bextram Gold",
+        "image": "bextram-gold",
+        "dosage_form": "Tablet Pot",
+        "strength": null,
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Multivitamin 0%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 285.0
+          }
+        ]
+      },
+      {
+        "product_name": "Zimax 500",
+        "image": "zimax-500",
+        "dosage_form": "Tablet",
+        "strength": "500 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Azithromycin 500 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 35.11
+          },
+          {
+            "product_variation_name": "1 Strip = 6 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 210.66
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 631.98
+          }
+        ]
+      },
+      {
+        "product_name": "Fexo 120",
+        "image": "fexo-120",
+        "dosage_form": "Tablet",
+        "strength": "120 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Fexofenadine Hydrochloride 120 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 80.0
+          },
+          {
+            "product_variation_name": "1 Box = 5 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 400.0
+          }
+        ]
+      },
+      {
+        "product_name": "Rozith 500",
+        "image": "rozith-500",
+        "dosage_form": "Tablet",
+        "strength": "500 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Azithromycin 500 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 35.0
+          },
+          {
+            "product_variation_name": "1 Strip = 6 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 210.0
+          },
+          {
+            "product_variation_name": "1 Box = 2 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 420.0
+          }
+        ]
+      },
+      {
+        "product_name": "Emistat 8",
+        "image": "emistat-8",
+        "dosage_form": "Tablet",
+        "strength": "8 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Ondansetron 8 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 11.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 110.0
+          },
+          {
+            "product_variation_name": "1 Box = 5 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 550.0
+          }
+        ]
+      },
+      {
+        "product_name": "Rivotril 0.5",
+        "image": "rivotril-0.5",
+        "dosage_form": "Tablet",
+        "strength": "0.5 mg",
+        "brand": "Radiant Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Clonazepam 0.50 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 80.0
+          },
+          {
+            "product_variation_name": "1 Box = 8 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 640.0
+          }
+        ]
+      },
+      {
+        "product_name": "Coralcal-D",
+        "image": "coralcal-d",
+        "dosage_form": "Tablet",
+        "strength": "500 mg+200 IU",
+        "brand": "Radiant Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Calcium Carbonate [Coral source] 500 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 12.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 120.0
+          },
+          {
+            "product_variation_name": "1 Box = 6 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 720.0
+          }
+        ]
+      },
+      {
+        "product_name": "Rex 30",
+        "image": "rex-30",
+        "dosage_form": "Tablet Pot",
+        "strength": "6 mg+200 mg+50 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Betacarotene 6 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 90.3
+          }
+        ]
+      },
+      {
+        "product_name": "Floriz",
+        "image": "floriz",
+        "dosage_form": "Tablet",
+        "strength": "1000 mcg",
+        "brand": "Radiant Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Biotin 1000mcg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 200.0
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 600.0
+          }
+        ]
+      },
+      {
+        "product_name": "Famotack 20",
+        "image": "famotack-20",
+        "dosage_form": "Tablet",
+        "strength": "20 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Famotidine 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 2.0
+          },
+          {
+            "product_variation_name": "1 Strip = 15 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 30.0
+          },
+          {
+            "product_variation_name": "1 Box = 12 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 360.0
+          }
+        ]
+      },
+      {
+        "product_name": "Tofen 100 ml",
+        "image": "tofen-100-ml",
+        "dosage_form": "Syrup",
+        "strength": "1 mg/5 ml",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Ketotifen Fumarate (Oral) 1 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 75.0
+          }
+        ]
+      },
+      {
+        "product_name": "Exium 20",
+        "image": "exium-20",
+        "dosage_form": "Capsule",
+        "strength": "20 mg",
+        "brand": "Radiant Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Esomeprazole 20 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 85.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 850.0
+          }
+        ]
+      },
+      {
+        "product_name": "Avolac 100 ml",
+        "image": "avolac-100-ml",
+        "dosage_form": "Oral Solution",
+        "strength": "3.35 gm/5 ml",
+        "brand": "Aristopharma Ltd.",
+        "generic_name_info": {
+          "generic_name": "Lactulose 3.35gm/vial"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 160.0
+          }
+        ]
+      },
+      {
+        "product_name": "Bexidal",
+        "image": "bexidal",
+        "dosage_form": "Tablet",
+        "strength": "50 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Mebhydrolin Napadisylate 50 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 30.0
+          },
+          {
+            "product_variation_name": "1 Box = 20 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 600.0
+          }
+        ]
+      },
+      {
+        "product_name": "Napadol",
+        "image": "napadol",
+        "dosage_form": "Tablet",
+        "strength": "325 mg+37.5 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Paracetamol 325 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 8.0
+          },
+          {
+            "product_variation_name": "1 Strip = 12 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 96.0
+          },
+          {
+            "product_variation_name": "1 Box = 4 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 384.0
+          }
+        ]
+      },
+      {
+        "product_name": "Flacol 15 ml",
+        "image": "flacol-15-ml",
+        "dosage_form": "Pediatric Drops",
+        "strength": "67 mg/ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Simethicone 67mcg/ml"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 35.11
+          }
+        ]
+      },
+      {
+        "product_name": "Docopa 200",
+        "image": "docopa-200",
+        "dosage_form": "Tablet",
+        "strength": "200 mg",
+        "brand": "Aristopharma Ltd.",
+        "generic_name_info": {
+          "generic_name": "Doxophylline 200 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 6.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 65.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 650.0
+          }
+        ]
+      },
+      {
+        "product_name": "Afrin 0.05%-10 ml",
+        "image": "afrin-0.05%-10-ml",
+        "dosage_form": "Nasal Drop",
+        "strength": "0.05%",
+        "brand": "Aristopharma Ltd.",
+        "generic_name_info": {
+          "generic_name": "Oxymetazoline Hydrochloride (Nasal) 0.05%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 50.0
+          }
+        ]
+      },
+      {
+        "product_name": "Indever 10",
+        "image": "indever-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": "ACI Limited",
+        "generic_name_info": {
+          "generic_name": "Propranolol Hydrochloride 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 0.51
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 5.1
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 51.0
+          }
+        ]
+      },
+      {
+        "product_name": "Neuro-B",
+        "image": "neuro-b",
+        "dosage_form": "Tablet Pot",
+        "strength": "100 mg+200 mg+200 mcg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Vitamin B1 100 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 270.0
+          }
+        ]
+      },
+      {
+        "product_name": "Beklo 10",
+        "image": "beklo-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Baclofen 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 10.0
+          },
+          {
+            "product_variation_name": "1 Strip = 14 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 140.0
+          },
+          {
+            "product_variation_name": "1 Box = 4 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 560.0
+          }
+        ]
+      },
+      {
+        "product_name": "Rupa",
+        "image": "rupa",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": "Aristopharma Ltd.",
+        "generic_name_info": {
+          "generic_name": "Rupatadine Fumarate 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 12.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 120.0
+          },
+          {
+            "product_variation_name": "1 Box = 5 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 600.0
+          }
+        ]
+      },
+      {
+        "product_name": "Motigut",
+        "image": "motigut",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Domperidone Maleate 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.5
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 35.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 350.0
+          }
+        ]
+      },
+      {
+        "product_name": "Norsol 25 ml",
+        "image": "norsol-25-ml",
+        "dosage_form": "Nasal Drop",
+        "strength": "0.90%",
+        "brand": "Opso Saline Ltd.",
+        "generic_name_info": {
+          "generic_name": "Sodium Chloride 0.90%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 30.0
+          }
+        ]
+      },
+      {
+        "product_name": "Emistat  50 ml",
+        "image": "emistat--50-ml",
+        "dosage_form": "Oral Solution",
+        "strength": "4 mg/5 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Ondansetron 4 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 50.0
+          }
+        ]
+      },
+      {
+        "product_name": "Mirakof 100 ml",
+        "image": "mirakof-100-ml",
+        "dosage_form": "Syrup",
+        "strength": "7.5 mg/5 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Butamirate Citrate 7.5 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 80.24
+          }
+        ]
+      },
+      {
+        "product_name": "Folison 5",
+        "image": "folison-5",
+        "dosage_form": "Tablet",
+        "strength": "5 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Folic acid 5 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 5.0
+          },
+          {
+            "product_variation_name": "1 Box = 50 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 250.0
+          }
+        ]
+      },
+      {
+        "product_name": "Moxaclav 625",
+        "image": "moxaclav-625",
+        "dosage_form": "Tablet",
+        "strength": "500 mg+125 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Amoxicillin 500 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 32.0
+          },
+          {
+            "product_variation_name": "1 Strip = 6 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 192.0
+          },
+          {
+            "product_variation_name": "1 Box = 5 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 960.0
+          }
+        ]
+      },
+      {
+        "product_name": "Dexilend 30",
+        "image": "dexilend-30",
+        "dosage_form": "Capsule",
+        "strength": "30 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Dexlansoprazole 30 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 10.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 100.0
+          },
+          {
+            "product_variation_name": "1 Box = 6 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 600.0
+          }
+        ]
+      },
+      {
+        "product_name": "Gavisol 200 ml",
+        "image": "gavisol-200-ml",
+        "dosage_form": "Oral Suspension",
+        "strength": "(500 mg+267 mg+160 mg)/10 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Calcium Carbonate 160 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 250.0
+          }
+        ]
+      },
+      {
+        "product_name": "Clopirox 100 ml",
+        "image": "clopirox-100-ml",
+        "dosage_form": "Shampoo",
+        "strength": "1%",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Ciclopirox Olamine 1%"
+        },
+        "variations": []
+      },
+      {
+        "product_name": "Antazol 0.1%",
+        "image": "antazol-0.1%",
+        "dosage_form": "Nasal Drop",
+        "strength": "0.10%",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Xylometazoline 0.05%"
+        },
+        "variations": []
+      },
+      {
+        "product_name": "Fexo 180",
+        "image": "fexo-180",
+        "dosage_form": "Tablet",
+        "strength": "180 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Fexofenadine Hydrochloride 180 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 10.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 100.0
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 300.0
+          }
+        ]
+      },
+      {
+        "product_name": "Ambrox 100 ml",
+        "image": "ambrox-100-ml",
+        "dosage_form": "Syrup",
+        "strength": "15 mg/5 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Ambroxol Hydrochloride 15 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 50.0
+          }
+        ]
+      },
+      {
+        "product_name": "Bactrocin 2%",
+        "image": "bactrocin-2%",
+        "dosage_form": "Ointment",
+        "strength": "2% w/w",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Mupirocin 2%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 140.42
+          }
+        ]
+      },
+      {
+        "product_name": "Alatrol 15 ml",
+        "image": "alatrol-15-ml",
+        "dosage_form": "Pediatric Drop",
+        "strength": "2.5 mg/ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Cetirizine Hydrochloride 2.5 mg/ml"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 25.08
+          }
+        ]
+      },
+      {
+        "product_name": "E-Cap 400",
+        "image": "e-cap-400",
+        "dosage_form": "Capsule",
+        "strength": "400 IU",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Vitamin E [Alpha Tocopherol Acetate] 400IU"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 7.0
+          },
+          {
+            "product_variation_name": "1 Strip = 15 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 105.0
+          },
+          {
+            "product_variation_name": "1 Box = 4 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 420.0
+          }
+        ]
+      },
+      {
+        "product_name": "Afrin 0.025%-10 ml",
+        "image": "afrin-0.025%-10-ml",
+        "dosage_form": "P/D Nasal Drop",
+        "strength": "0.03%",
+        "brand": "Aristopharma Ltd.",
+        "generic_name_info": {
+          "generic_name": "Oxymetazoline Hydrochloride (Nasal) 0.03%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 45.0
+          }
+        ]
+      },
+      {
+        "product_name": "Pedeamin 100 ml",
+        "image": "pedeamin-100-ml",
+        "dosage_form": "Syrup",
+        "strength": "10 mg/5 ml",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Diphenhydramine Hydrochloride 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 45.0
+          }
+        ]
+      },
+      {
+        "product_name": "Norium 10",
+        "image": "norium-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Flunarizine 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 7.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 70.0
+          },
+          {
+            "product_variation_name": "1 Box = 6 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 420.0
+          }
+        ]
+      },
+      {
+        "product_name": "Deflux",
+        "image": "deflux",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Domperidone Maleate 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 4.0
+          },
+          {
+            "product_variation_name": "1 Strip = 15 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 60.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 600.0
+          }
+        ]
+      },
+      {
+        "product_name": "Napa One",
+        "image": "napa-one",
+        "dosage_form": "Tablet",
+        "strength": "1000 mg",
+        "brand": "Beximco Pharmaceuticals Ltd.",
+        "generic_name_info": {
+          "generic_name": "Paracetamol 1000 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 2.25
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 22.5
+          },
+          {
+            "product_variation_name": "1 Box = 20 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 450.0
+          }
+        ]
+      },
+      {
+        "product_name": "Montair 10",
+        "image": "montair-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Montelukast Sodium 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 16.0
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 160.0
+          },
+          {
+            "product_variation_name": "1 Box = 3 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 480.0
+          }
+        ]
+      },
+      {
+        "product_name": "Tryptin 10",
+        "image": "tryptin-10",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Amitriptyline hydrochloride 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 0.85
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 8.5
+          },
+          {
+            "product_variation_name": "1 Box = 20 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 170.0
+          }
+        ]
+      },
+      {
+        "product_name": "Lulizol 10",
+        "image": "lulizol-10",
+        "dosage_form": "Cream",
+        "strength": "1%",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Luliconazole 1%"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 100.0
+          }
+        ]
+      },
+      {
+        "product_name": "Doxicap 100",
+        "image": "doxicap-100",
+        "dosage_form": "Capsule",
+        "strength": "100 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Doxycycline Hydrochloride 100 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 2.2
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 22.0
+          },
+          {
+            "product_variation_name": "1 Box = 10 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 220.0
+          }
+        ]
+      },
+      {
+        "product_name": "Askorel 100 ml",
+        "image": "askorel-100-ml",
+        "dosage_form": "Syrup",
+        "strength": "7.5 mg/5 ml",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Butamirate Citrate 7.50 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Bottle",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Bottle"
+            ],
+            "product_variation_price": 80.0
+          }
+        ]
+      },
+      {
+        "product_name": "Alatrol",
+        "image": "alatrol",
+        "dosage_form": "Tablet",
+        "strength": "10 mg",
+        "brand": null,
+        "generic_name_info": {
+          "generic_name": "Cetirizine Hydrochloride [Oral] 10 mg"
+        },
+        "variations": [
+          {
+            "product_variation_name": "1 Pc",
+            "product_variation_is_default": 1,
+            "variation_attribute_value": [
+              "Pc"
+            ],
+            "product_variation_price": 3.01
+          },
+          {
+            "product_variation_name": "1 Strip = 10 Pcs",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Strip"
+            ],
+            "product_variation_price": 30.1
+          },
+          {
+            "product_variation_name": "1 Box = 15 Strips",
+            "product_variation_is_default": null,
+            "variation_attribute_value": [
+              "Box"
+            ],
+            "product_variation_price": 451.5
+          }
+        ]
+      }
+]

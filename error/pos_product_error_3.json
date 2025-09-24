@@ -1,0 +1,460 @@
+{
+  "status": 201,
+  "message": "Product Uploaded Successfully",
+  "client": "user",
+  "data": {
+    "invalid_product": [
+      {
+        "product": "LAFZ BRIGHTENING FACE WASH UPTAN",
+        "index": 1,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE JASMINE OIL",
+        "index": 2,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE LAVANDIN OIL",
+        "index": 3,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE LEMON OIL",
+        "index": 4,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE LEMON OIL",
+        "index": 5,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE LAVANDIN OIL",
+        "index": 6,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE FLORAL OIL",
+        "index": 7,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES FRESH AIR FRAGRANCE ANTI TOBACCO",
+        "index": 8,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ REFRESHING FACE WASH APPLE CIDER VINEGAR",
+        "index": 9,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ SHAMPOO HAIR COLOUR NATURAL BLACK",
+        "index": 10,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES GENTLE FOAMING HAND WASH REFILL ORCHID",
+        "index": 11,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES GENTLE FOAMING HAND WASH REFILL LAVENDER",
+        "index": 12,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR. RHAZES PRICKLY HEAT POWDER COOLING MENTHOL",
+        "index": 13,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ ETHNIC ANTI DANDRUFF HERBAL TEA TREE & LEMON SHAMPOO",
+        "index": 14,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ ETHNIC ANTI DANDRUFF HERBAL BHRINGARAJ & AMLA SHAMPOO",
+        "index": 15,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR.RHAZES FOOT SPRAY MULTI ACTION",
+        "index": 16,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR.RHAZES MOSQUITO REPELLENT SPRAY",
+        "index": 17,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR.RHAZES SENSO HEAL TOOTHPASTE GREEN TEA",
+        "index": 18,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR.RHAZES SENSO HEAL TOOTHPASTE CLOVE OIL",
+        "index": 19,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DR.RHAZES SENSITIVE BABY WIPES",
+        "index": 20,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ RADIANCE BOOST FACE SERUM HYALURONIC ACID",
+        "index": 21,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ LUMINOUS SKIN FACE SERUM NIACINAMIDE",
+        "index": 22,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LAFZ LUMINOUS SKIN FACE SERUM ALPHA ARBUTIN",
+        "index": 23,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION NAIL COLOR CREAM",
+        "index": 24,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION BLACK SEED OIL",
+        "index": 25,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION BLACK SEED WITH SESAME SEED",
+        "index": 26,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION HENNA PACK MEHEDI COLOR",
+        "index": 27,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION HENNA PACK MEHEDI COLOR",
+        "index": 28,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION MEHEDI POWDER",
+        "index": 29,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION HENNA PACK MEHEDI COLOR",
+        "index": 30,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION HERBAL MULTANI MATI",
+        "index": 31,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION HERBAL MULTANI MATI",
+        "index": 32,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION ACTIVE GOLD SYNTHETIC COLOUR PASTE",
+        "index": 33,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION ACTIVE CONE SYNTHETIC COLOUR PASTE",
+        "index": 34,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION KASHMIRI SYNTHETIC COLOUR PASTE",
+        "index": 35,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION DHAKAIYA SYNTHETIC COLOUR PASTE",
+        "index": 36,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION GLYCERINE",
+        "index": 37,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION GLYCERINE",
+        "index": 38,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION ROSE WATER GLYCERINE",
+        "index": 39,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "RAJASTHANI SYNTHETIC COLOR MEHEDI",
+        "index": 40,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "JAIPURI SYNTHETIC COLOR PASTE",
+        "index": 41,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION SANDAL PACK",
+        "index": 42,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION SANDAL CAKE",
+        "index": 43,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "LIGION LADIES UPTAN HERBAL PACK",
+        "index": 44,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "CANTON UMBRELLA PVC 22 INCH",
+        "index": 45,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "SANKARS UMBRELLA WORLD CLASS",
+        "index": 46,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "SANKARS UMBRELLA CLOSE AOAC",
+        "index": 47,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "MOON UMBRELLA UV PROTECTION",
+        "index": 48,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "MOON UMBRELLA WITH BAG",
+        "index": 49,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "BMW MOTORSPORT UMBRELLA WORLD CLASS",
+        "index": 50,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "RAHMAN UMBRELLA UV PROTECTION",
+        "index": 51,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "ANWAR UMBRELLA 16 SHIK",
+        "index": 52,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "FARLIN STANDARD NECK FEEDING BOTTLE",
+        "index": 53,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "FARLIN STANDARD NECK FEEDING BOTTLE",
+        "index": 54,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "FARLIN STANDARD NECK FEEDING BOTTLE",
+        "index": 55,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "FARLIN FEEDER",
+        "index": 56,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "FARLIN FEEDER",
+        "index": 57,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "FARLIN FEEDER",
+        "index": 58,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "JIMMY PANDA SURPRISE EGG TOYS",
+        "index": 146,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "CHUPA CHUPS CHOCOLATE",
+        "index": 268,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "KITKAT CHOCOLATE 4F",
+        "index": 501,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "COCACOLA CLASSIC CAN",
+        "index": 556,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "DAILY FRESH LOVE PLUM",
+        "index": 652,
+        "strength": null,
+        "error": {
+          "barcode": [
+            "product with this barcode already exists."
+          ]
+        }
+      },
+      {
+        "product": "AL SHAFI HONEY",
+        "index": 686,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "ITALIAN MOZZARELLA CHEESE",
+        "index": 895,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "TRIDENT GUM WATERMELON TWIST",
+        "index": 1039,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "PARACHUTE EXTRA CARE ANTI HAIRFALL OIL",
+        "index": 1385,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "PARACHUTE HAIR OIL",
+        "index": 1387,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "STUDIO X FACE WASH OIL CLEAR",
+        "index": 1417,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "WATER POT",
+        "index": 1542,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "AMBASSADOR OLIVE OIL",
+        "index": 1574,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "WILD STONE CODE CHROME BODY SPRAY",
+        "index": 1757,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "WILD STONE CODE IRIDIUM BODY SPRAY",
+        "index": 1766,
+        "strength": null,
+        "error": "product already exist"
+      },
+      {
+        "product": "WILD STONE CODE COPPER BODY SPRAY",
+        "index": 1768,
+        "strength": null,
+        "error": "product already exist"
+      }
+    ]
+  },
+  "links": {
+    "list": "/product//list/"
+  }
+}

@@ -1,0 +1,5024 @@
+[
+    {
+        "media_barcode": "100810100100102",
+        "purchase_price": 4.84,
+        "product_price": 5.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103200101",
+        "purchase_price": 3.41,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103200102",
+        "purchase_price": 6.6,
+        "product_price": 7.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810104400101",
+        "purchase_price": 22.07,
+        "product_price": 25.08,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001298278",
+        "purchase_price": 6.47,
+        "product_price": 7.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100500102",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100500104",
+        "purchase_price": 12.28,
+        "product_price": 14.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810126700101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101700101",
+        "purchase_price": 15.84,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100700101",
+        "purchase_price": 39.59,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100700201",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100800401",
+        "purchase_price": 105.61,
+        "product_price": 120.0,
+        "balance_qty": 5
+    },
+    {
+        "media_barcode": "100810102700101",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102700102",
+        "purchase_price": 13.24,
+        "product_price": 15.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810108601601",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810108601602",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810108601603",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911208101304",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101200102",
+        "purchase_price": 15.84,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911209500401",
+        "purchase_price": 1034.48,
+        "product_price": 1200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911209500402",
+        "purchase_price": 517.24,
+        "product_price": 600.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911209500403",
+        "purchase_price": 10.34,
+        "product_price": 12.0,
+        "balance_qty": 60
+    },
+    {
+        "media_barcode": "137911209500501",
+        "purchase_price": 17.24,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911209500601",
+        "purchase_price": 34.48,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911209500701",
+        "purchase_price": 64.66,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911210700201",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911210900501",
+        "purchase_price": 73.28,
+        "product_price": 85.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810116100701",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810116100702",
+        "purchase_price": 15.77,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101400102",
+        "purchase_price": 14.18,
+        "product_price": 16.11,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911212800401",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101100201",
+        "purchase_price": 6.18,
+        "product_price": 7.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101100202",
+        "purchase_price": 8.77,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810120101401",
+        "purchase_price": 181.03,
+        "product_price": 210.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810120101301",
+        "purchase_price": 310.34,
+        "product_price": 360.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102800101",
+        "purchase_price": 6.2,
+        "product_price": 7.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810141200101",
+        "purchase_price": 181.03,
+        "product_price": 210.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102200201",
+        "purchase_price": 6.81,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102200301",
+        "purchase_price": 12.32,
+        "product_price": 14.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101600101",
+        "purchase_price": 7.1,
+        "product_price": 8.07,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101600102",
+        "purchase_price": 19.49,
+        "product_price": 22.14,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101600103",
+        "purchase_price": 22.15,
+        "product_price": 25.17,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810108100201",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 2
+    },
+    {
+        "media_barcode": "100810104700101",
+        "purchase_price": 8.62,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810104700102",
+        "purchase_price": 12.93,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810126800101",
+        "purchase_price": 4.75,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911224200501",
+        "purchase_price": 66.0,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102400101",
+        "purchase_price": 13.29,
+        "product_price": 15.1,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102500101",
+        "purchase_price": 9.71,
+        "product_price": 11.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102600101",
+        "purchase_price": 5.32,
+        "product_price": 6.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810102300101",
+        "purchase_price": 0.88,
+        "product_price": 1.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810112300401",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911225300202",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103100101",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810104500101",
+        "purchase_price": 3.45,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810104200101",
+        "purchase_price": 17.66,
+        "product_price": 20.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103600101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103600102",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810104800101",
+        "purchase_price": 10.33,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103300101",
+        "purchase_price": 9.24,
+        "product_price": 11.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103300102",
+        "purchase_price": 13.19,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103300103",
+        "purchase_price": 16.72,
+        "product_price": 19.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810105200101",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911234200601",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911234800201",
+        "purchase_price": 13.79,
+        "product_price": 16.0,
+        "balance_qty": 24
+    },
+    {
+        "media_barcode": "100810134000401",
+        "purchase_price": 17.24,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911235500401",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810105300102",
+        "purchase_price": 8.62,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810105100101",
+        "purchase_price": 206.9,
+        "product_price": 240.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103000101",
+        "purchase_price": 10.56,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810117700701",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810103800101",
+        "purchase_price": 2.98,
+        "product_price": 3.39,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100200101",
+        "purchase_price": 7.1,
+        "product_price": 8.07,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100200102",
+        "purchase_price": 8.66,
+        "product_price": 12.09,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810101800101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911238700201",
+        "purchase_price": 17.24,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911238700301",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001298551",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810100400101",
+        "purchase_price": 1.54,
+        "product_price": 1.75,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810126400101",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810126600101",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810122000201",
+        "purchase_price": 2.83,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911244700201",
+        "purchase_price": 12.93,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911244800101",
+        "purchase_price": 12.92,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911246600101",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911246800101",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 10
+    },
+    {
+        "media_barcode": "137911247200101",
+        "purchase_price": 57.21,
+        "product_price": 65.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911247300101",
+        "purchase_price": 155.17,
+        "product_price": 180.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911247500101",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001298544",
+        "purchase_price": 12.93,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001286039",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137911248400301",
+        "purchase_price": 149.61,
+        "product_price": 170.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100825400100101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137950100200101",
+        "purchase_price": 517.24,
+        "product_price": 600.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137950100300201",
+        "purchase_price": 12.93,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137950100300202",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137950100300203",
+        "purchase_price": 30.05,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001298599",
+        "purchase_price": 43.1,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137950100400101",
+        "purchase_price": 79.21,
+        "product_price": 90.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137950100500101",
+        "purchase_price": 43.1,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814400200101",
+        "purchase_price": 5.74,
+        "product_price": 6.52,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814400200102",
+        "purchase_price": 14.96,
+        "product_price": 17.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814400200201",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814400300101",
+        "purchase_price": 281.82,
+        "product_price": 310.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814400100101",
+        "purchase_price": 2.21,
+        "product_price": 2.51,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912000400101",
+        "purchase_price": 61.6,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202500102",
+        "purchase_price": 61.45,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202500201",
+        "purchase_price": 61.6,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810206900501",
+        "purchase_price": 53.16,
+        "product_price": 60.4,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912101900501",
+        "purchase_price": 39.56,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912102100701",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912102900701",
+        "purchase_price": 39.24,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810201100101",
+        "purchase_price": 96.81,
+        "product_price": 110.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810201200102",
+        "purchase_price": 62.02,
+        "product_price": 70.48,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810206200101",
+        "purchase_price": 61.79,
+        "product_price": 70.21,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912104500302",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810201600101",
+        "purchase_price": 66.45,
+        "product_price": 75.51,
+        "balance_qty": 10
+    },
+    {
+        "media_barcode": "100810200200101",
+        "purchase_price": 30.9,
+        "product_price": 35.11,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810211400101",
+        "purchase_price": 31.02,
+        "product_price": 35.24,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810203900501",
+        "purchase_price": 39.6,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912107500302",
+        "purchase_price": 61.59,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810224500101",
+        "purchase_price": 1320.09,
+        "product_price": 1500.0,
+        "balance_qty": 1
+    },
+    {
+        "media_barcode": "100810216200101",
+        "purchase_price": 880.07,
+        "product_price": 1000.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810217200401",
+        "purchase_price": 176.02,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202400101",
+        "purchase_price": 79.74,
+        "product_price": 90.61,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810216400101",
+        "purchase_price": 110.0,
+        "product_price": 125.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912110900202",
+        "purchase_price": 140.81,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810201800101",
+        "purchase_price": 114.41,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810200600201",
+        "purchase_price": 35.31,
+        "product_price": 40.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912112000302",
+        "purchase_price": 61.58,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810211100101",
+        "purchase_price": 88.27,
+        "product_price": 100.3,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912114100401",
+        "purchase_price": 158.41,
+        "product_price": 180.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912114100402",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202100101",
+        "purchase_price": 48.4,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810201700101",
+        "purchase_price": 31.02,
+        "product_price": 35.24,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912115200202",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810209500201",
+        "purchase_price": 35.44,
+        "product_price": 40.27,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912115300502",
+        "purchase_price": 48.4,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202000101",
+        "purchase_price": 44.31,
+        "product_price": 50.35,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202200102",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810207500201",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810200400102",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810202600102",
+        "purchase_price": 70.41,
+        "product_price": 80.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810201500101",
+        "purchase_price": 26.58,
+        "product_price": 30.2,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912123600101",
+        "purchase_price": 220.02,
+        "product_price": 250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912123800101",
+        "purchase_price": 158.41,
+        "product_price": 180.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912123900101",
+        "purchase_price": 176.02,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "5016003180705",
+        "purchase_price": 1180.55,
+        "product_price": 1300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912601200601",
+        "purchase_price": 1750.0,
+        "product_price": 2000.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "5016003761805",
+        "purchase_price": 1298.0,
+        "product_price": 1400.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "5016003788703",
+        "purchase_price": 1890.0,
+        "product_price": 2250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810302700101",
+        "purchase_price": 264.02,
+        "product_price": 300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810300100201",
+        "purchase_price": 211.21,
+        "product_price": 240.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810300200101",
+        "purchase_price": 61.69,
+        "product_price": 70.21,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810300400101",
+        "purchase_price": 66.0,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810300500101",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137912801800101",
+        "purchase_price": 140.81,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812102500401",
+        "purchase_price": 440.03,
+        "product_price": 500.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812101100101",
+        "purchase_price": 79.21,
+        "product_price": 90.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100400101",
+        "purchase_price": 43.6,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100900101",
+        "purchase_price": 83.6,
+        "product_price": 95.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100200101",
+        "purchase_price": 88.27,
+        "product_price": 100.3,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812101000101",
+        "purchase_price": 61.79,
+        "product_price": 70.21,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100600101",
+        "purchase_price": 140.81,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100100101",
+        "purchase_price": 97.1,
+        "product_price": 110.34,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100100102",
+        "purchase_price": 215.62,
+        "product_price": 245.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812100100201",
+        "purchase_price": 154.01,
+        "product_price": 175.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813700200101",
+        "purchase_price": 30.36,
+        "product_price": 34.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810400200101",
+        "purchase_price": 70.89,
+        "product_price": 80.55,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810400300101",
+        "purchase_price": 141.23,
+        "product_price": 160.48,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810400100101",
+        "purchase_price": 132.91,
+        "product_price": 151.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810401000701",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137914402700801",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810401511201",
+        "purchase_price": 172.41,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137914408500101",
+        "purchase_price": 258.62,
+        "product_price": 300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814300200101",
+        "purchase_price": 193.62,
+        "product_price": 220.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814300100101",
+        "purchase_price": 203.02,
+        "product_price": 230.69,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810501700201",
+        "purchase_price": 282.46,
+        "product_price": 320.96,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810500100101",
+        "purchase_price": 238.33,
+        "product_price": 270.82,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810502000201",
+        "purchase_price": 698.78,
+        "product_price": 797.39,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001223577",
+        "purchase_price": 1044.05,
+        "product_price": 1200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137915601000201",
+        "purchase_price": 611.64,
+        "product_price": 695.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137915601000202",
+        "purchase_price": 787.65,
+        "product_price": 895.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810500200101",
+        "purchase_price": 220.68,
+        "product_price": 250.75,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810500500101",
+        "purchase_price": 220.02,
+        "product_price": 250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810500400101",
+        "purchase_price": 220.67,
+        "product_price": 250.75,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810500700101",
+        "purchase_price": 525.21,
+        "product_price": 596.79,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137915602200603",
+        "purchase_price": 611.64,
+        "product_price": 695.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137915602900101",
+        "purchase_price": 396.03,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811401200601",
+        "purchase_price": 116.17,
+        "product_price": 132.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137915806801301",
+        "purchase_price": 105.61,
+        "product_price": 120.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811400300101",
+        "purchase_price": 397.22,
+        "product_price": 451.36,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811400300102",
+        "purchase_price": 507.56,
+        "product_price": 576.73,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137915812800401",
+        "purchase_price": 616.05,
+        "product_price": 700.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811400700101",
+        "purchase_price": 42.53,
+        "product_price": 48.33,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811400600101",
+        "purchase_price": 17.55,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811426400101",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811700100101",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811700200101",
+        "purchase_price": 114.41,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811700200103",
+        "purchase_price": 220.03,
+        "product_price": 250.0,
+        "balance_qty": 3
+    },
+    {
+        "media_barcode": "100811700500101",
+        "purchase_price": 13.29,
+        "product_price": 15.1,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811501200102",
+        "purchase_price": 485.48,
+        "product_price": 551.65,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811501800101",
+        "purchase_price": 75.03,
+        "product_price": 85.26,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811501800102",
+        "purchase_price": 114.75,
+        "product_price": 130.39,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811500800101",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811501500101",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 2
+    },
+    {
+        "media_barcode": "100811601700101",
+        "purchase_price": 617.9,
+        "product_price": 702.11,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811700300101",
+        "purchase_price": 112.21,
+        "product_price": 120.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811700300102",
+        "purchase_price": 176.02,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811700300104",
+        "purchase_price": 352.02,
+        "product_price": 400.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137916101300605",
+        "purchase_price": 246.42,
+        "product_price": 280.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811600500201",
+        "purchase_price": 96.81,
+        "product_price": 110.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811601400102",
+        "purchase_price": 900.0,
+        "product_price": 1300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811601300101",
+        "purchase_price": 70.62,
+        "product_price": 80.24,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811601200101",
+        "purchase_price": 66.2,
+        "product_price": 75.22,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137916300400601",
+        "purchase_price": 482.72,
+        "product_price": 560.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137916300400602",
+        "purchase_price": 396.52,
+        "product_price": 460.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812601600201",
+        "purchase_price": 517.24,
+        "product_price": 600.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812601600301",
+        "purchase_price": 517.24,
+        "product_price": 600.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600400501",
+        "purchase_price": 168.09,
+        "product_price": 195.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100102",
+        "purchase_price": 357.73,
+        "product_price": 415.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100103",
+        "purchase_price": 191.38,
+        "product_price": 222.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100104",
+        "purchase_price": 357.73,
+        "product_price": 415.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100105",
+        "purchase_price": 191.38,
+        "product_price": 222.0,
+        "balance_qty": 1
+    },
+    {
+        "media_barcode": "100812600100107",
+        "purchase_price": 357.73,
+        "product_price": 415.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100109",
+        "purchase_price": 168.09,
+        "product_price": 195.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100110",
+        "purchase_price": 357.73,
+        "product_price": 415.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812600100111",
+        "purchase_price": 189.66,
+        "product_price": 220.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812601700101",
+        "purchase_price": 630.0,
+        "product_price": 700.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001223584",
+        "purchase_price": 387.9,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811600400101",
+        "purchase_price": 128.49,
+        "product_price": 146.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812500400101",
+        "purchase_price": 882.71,
+        "product_price": 1003.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813100600101",
+        "purchase_price": 10.25,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813100600102",
+        "purchase_price": 18.97,
+        "product_price": 22.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813100800101",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813100500101",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813100500201",
+        "purchase_price": 13.24,
+        "product_price": 15.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813100300101",
+        "purchase_price": 3.55,
+        "product_price": 4.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813500600201",
+        "purchase_price": 132.4,
+        "product_price": 150.45,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813500100101",
+        "purchase_price": 105.93,
+        "product_price": 120.37,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813503400101",
+        "purchase_price": 114.26,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813502900101",
+        "purchase_price": 118.81,
+        "product_price": 135.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813505500101",
+        "purchase_price": 220.02,
+        "product_price": 250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137917206500101",
+        "purchase_price": 211.21,
+        "product_price": 240.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814500900101",
+        "purchase_price": 75.03,
+        "product_price": 85.26,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814500900102",
+        "purchase_price": 132.4,
+        "product_price": 150.45,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814500800101",
+        "purchase_price": 70.62,
+        "product_price": 80.24,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814501000401",
+        "purchase_price": 176.01,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814500100101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812700500101",
+        "purchase_price": 35.31,
+        "product_price": 40.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812700500102",
+        "purchase_price": 39.72,
+        "product_price": 45.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812700400101",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812700100101",
+        "purchase_price": 15.84,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812700100102",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812900100101",
+        "purchase_price": 128.49,
+        "product_price": 146.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812900200101",
+        "purchase_price": 221.51,
+        "product_price": 251.7,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812900300101",
+        "purchase_price": 221.51,
+        "product_price": 251.7,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918101100201",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812900400101",
+        "purchase_price": 177.2,
+        "product_price": 201.35,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918200400102",
+        "purchase_price": 17.29,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918201000101",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811306900101",
+        "purchase_price": 38.89,
+        "product_price": 44.2,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918400501201",
+        "purchase_price": 42.24,
+        "product_price": 48.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300500101",
+        "purchase_price": 308.95,
+        "product_price": 351.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811305700101",
+        "purchase_price": 335.42,
+        "product_price": 381.14,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811303100201",
+        "purchase_price": 74.81,
+        "product_price": 85.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300300102",
+        "purchase_price": 66.45,
+        "product_price": 75.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918402600501",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811303000101",
+        "purchase_price": 66.2,
+        "product_price": 75.22,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918402700202",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300600101",
+        "purchase_price": 66.45,
+        "product_price": 75.51,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300700101",
+        "purchase_price": 10.64,
+        "product_price": 12.09,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300800102",
+        "purchase_price": 114.41,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300100101",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811305900101",
+        "purchase_price": 26.58,
+        "product_price": 30.2,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300900101",
+        "purchase_price": 57.6,
+        "product_price": 65.45,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811301200601",
+        "purchase_price": 48.17,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811307800101",
+        "purchase_price": 176.02,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811301000102",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811301000202",
+        "purchase_price": 316.83,
+        "product_price": 360.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811300200201",
+        "purchase_price": 44.31,
+        "product_price": 50.35,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137918410200101",
+        "purchase_price": 86.21,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813300300101",
+        "purchase_price": 83.86,
+        "product_price": 95.29,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813600100101",
+        "purchase_price": 61.6,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811900100101",
+        "purchase_price": 70.4,
+        "product_price": 80.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813900100101",
+        "purchase_price": 176.55,
+        "product_price": 200.61,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813900300101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813900200101",
+        "purchase_price": 140.81,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137919303100201",
+        "purchase_price": 510.43,
+        "product_price": 580.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137919303200101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137919303600201",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100814000100101",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811000300101",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811001100101",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811002700101",
+        "purchase_price": 43.99,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811000900101",
+        "purchase_price": 117.54,
+        "product_price": 135.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811000500101",
+        "purchase_price": 88.27,
+        "product_price": 100.3,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137919801100401",
+        "purchase_price": 220.02,
+        "product_price": 250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811001200101",
+        "purchase_price": 53.16,
+        "product_price": 60.4,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811000800101",
+        "purchase_price": 57.37,
+        "product_price": 65.19,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811000200101",
+        "purchase_price": 24.64,
+        "product_price": 28.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811001000101",
+        "purchase_price": 22.07,
+        "product_price": 25.08,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811000100102",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810802100201",
+        "purchase_price": 211.21,
+        "product_price": 240.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810801900201",
+        "purchase_price": 88.27,
+        "product_price": 100.3,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810802700102",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810803500101",
+        "purchase_price": 387.93,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137920203100201",
+        "purchase_price": 387.93,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137920601100301",
+        "purchase_price": 12.93,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137920601100601",
+        "purchase_price": 12.93,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812800600501",
+        "purchase_price": 21.55,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100812803300101",
+        "purchase_price": 127.61,
+        "product_price": 145.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137920603400201",
+        "purchase_price": 308.02,
+        "product_price": 350.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137920603900101",
+        "purchase_price": 1551.72,
+        "product_price": 1800.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100815900400201",
+        "purchase_price": 14.96,
+        "product_price": 17.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100815900400101",
+        "purchase_price": 220.02,
+        "product_price": 250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100815703100101",
+        "purchase_price": 308.02,
+        "product_price": 350.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813200100101",
+        "purchase_price": 176.55,
+        "product_price": 200.61,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813200400101",
+        "purchase_price": 115.18,
+        "product_price": 130.88,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813200600101",
+        "purchase_price": 140.81,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813200600102",
+        "purchase_price": 246.42,
+        "product_price": 280.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813206200101",
+        "purchase_price": 140.81,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813200700102",
+        "purchase_price": 526.42,
+        "product_price": 601.81,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813207700101",
+        "purchase_price": 105.61,
+        "product_price": 120.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137921505900102",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100813200800101",
+        "purchase_price": 106.33,
+        "product_price": 120.82,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137921508100101",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811202200101",
+        "purchase_price": 281.62,
+        "product_price": 320.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811201000301",
+        "purchase_price": 242.02,
+        "product_price": 275.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811200100102",
+        "purchase_price": 237.62,
+        "product_price": 270.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137921602900301",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811202100101",
+        "purchase_price": 114.41,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811101300101",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100300101",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100300103",
+        "purchase_price": 17.44,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100400101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100400102",
+        "purchase_price": 4.4,
+        "product_price": 5.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811101400101",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100100101",
+        "purchase_price": 4.68,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100100102",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100100103",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100811100200101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810603200101",
+        "purchase_price": 110.76,
+        "product_price": 125.85,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600300101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600300102",
+        "purchase_price": 20.24,
+        "product_price": 23.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810609400101",
+        "purchase_price": 56.68,
+        "product_price": 64.4,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810609500101",
+        "purchase_price": 79.21,
+        "product_price": 90.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810602100101",
+        "purchase_price": 61.6,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810602200102",
+        "purchase_price": 193.41,
+        "product_price": 220.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810602200202",
+        "purchase_price": 202.41,
+        "product_price": 230.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810603300101",
+        "purchase_price": 83.6,
+        "product_price": 95.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810603300102",
+        "purchase_price": 140.8,
+        "product_price": 160.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810603300103",
+        "purchase_price": 193.62,
+        "product_price": 220.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810609300101",
+        "purchase_price": 485.48,
+        "product_price": 551.65,
+        "balance_qty": 2
+    },
+    {
+        "media_barcode": "100810600500101",
+        "purchase_price": 264.81,
+        "product_price": 300.9,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601800101",
+        "purchase_price": 176.89,
+        "product_price": 201.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600700103",
+        "purchase_price": 202.25,
+        "product_price": 230.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600700104",
+        "purchase_price": 264.02,
+        "product_price": 300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600700105",
+        "purchase_price": 127.61,
+        "product_price": 145.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922503401706",
+        "purchase_price": 227.25,
+        "product_price": 260.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922503403701",
+        "purchase_price": 308.02,
+        "product_price": 350.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600800501",
+        "purchase_price": 422.43,
+        "product_price": 480.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810603800901",
+        "purchase_price": 250.81,
+        "product_price": 285.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601700101",
+        "purchase_price": 83.6,
+        "product_price": 95.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601700201",
+        "purchase_price": 123.21,
+        "product_price": 140.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810606700201",
+        "purchase_price": 347.63,
+        "product_price": 395.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810611600201",
+        "purchase_price": 176.02,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810602000101",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810604100601",
+        "purchase_price": 48.4,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601500301",
+        "purchase_price": 97.47,
+        "product_price": 110.75,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601500201",
+        "purchase_price": 70.4,
+        "product_price": 80.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601400101",
+        "purchase_price": 68.32,
+        "product_price": 78.53,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810609600101",
+        "purchase_price": 96.13,
+        "product_price": 110.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810600400101",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810603400101",
+        "purchase_price": 35.13,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810605000501",
+        "purchase_price": 41.22,
+        "product_price": 46.84,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922509600601",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810602500101",
+        "purchase_price": 74.3,
+        "product_price": 84.43,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810605800102",
+        "purchase_price": 132.0,
+        "product_price": 150.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922510800201",
+        "purchase_price": 352.02,
+        "product_price": 400.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810601300101",
+        "purchase_price": 19.04,
+        "product_price": 21.64,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922511600401",
+        "purchase_price": 264.01,
+        "product_price": 300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922512300101",
+        "purchase_price": 48.41,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001285674",
+        "purchase_price": 114.41,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810900500101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810903500101",
+        "purchase_price": 51.72,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810925200101",
+        "purchase_price": 96.81,
+        "product_price": 110.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810921600101",
+        "purchase_price": 66.0,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810903400101",
+        "purchase_price": 60.34,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810903400102",
+        "purchase_price": 94.83,
+        "product_price": 110.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810904000101",
+        "purchase_price": 68.97,
+        "product_price": 80.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902400101",
+        "purchase_price": 35.24,
+        "product_price": 40.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902300101",
+        "purchase_price": 70.62,
+        "product_price": 80.24,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810900400101",
+        "purchase_price": 30.69,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901000101",
+        "purchase_price": 26.36,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901300101",
+        "purchase_price": 35.31,
+        "product_price": 40.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922607900102",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901500101",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810900200101",
+        "purchase_price": 39.6,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901600101",
+        "purchase_price": 74.6,
+        "product_price": 84.76,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810923000201",
+        "purchase_price": 74.81,
+        "product_price": 85.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810904100101",
+        "purchase_price": 86.21,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922613600201",
+        "purchase_price": 163.79,
+        "product_price": 190.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810900300101",
+        "purchase_price": 66.0,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902100102",
+        "purchase_price": 39.72,
+        "product_price": 45.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810904200102",
+        "purchase_price": 112.07,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902200101",
+        "purchase_price": 79.74,
+        "product_price": 90.61,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902200102",
+        "purchase_price": 141.76,
+        "product_price": 161.08,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901800101",
+        "purchase_price": 88.0,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810900100101",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810900100102",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001286169",
+        "purchase_price": 30.8,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001286176",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001279352",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810903900101",
+        "purchase_price": 120.69,
+        "product_price": 140.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810911200201",
+        "purchase_price": 174.01,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902800101",
+        "purchase_price": 20.24,
+        "product_price": 23.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810903200101",
+        "purchase_price": 88.27,
+        "product_price": 100.3,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810902600101",
+        "purchase_price": 79.21,
+        "product_price": 90.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922622500102",
+        "purchase_price": 48.4,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922622700401",
+        "purchase_price": 110.0,
+        "product_price": 125.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901101201",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901100102",
+        "purchase_price": 54.73,
+        "product_price": 62.19,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901200101",
+        "purchase_price": 52.5,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810901200102",
+        "purchase_price": 96.81,
+        "product_price": 110.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001285704",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810903300101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922627000101",
+        "purchase_price": 387.93,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922627100101",
+        "purchase_price": 215.52,
+        "product_price": 250.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922627100102",
+        "purchase_price": 387.93,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810090000301",
+        "purchase_price": 158.49,
+        "product_price": 180.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810090000201",
+        "purchase_price": 158.49,
+        "product_price": 180.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010200101",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010200201",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024400101",
+        "purchase_price": 12.41,
+        "product_price": 14.1,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024400102",
+        "purchase_price": 19.49,
+        "product_price": 22.14,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000700101",
+        "purchase_price": 4.41,
+        "product_price": 5.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009200101",
+        "purchase_price": 3.55,
+        "product_price": 4.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011100101",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023400101",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810097600101",
+        "purchase_price": 2.2,
+        "product_price": 2.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000800101",
+        "purchase_price": 35.31,
+        "product_price": 40.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023500101",
+        "purchase_price": 0.75,
+        "product_price": 0.85,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023500102",
+        "purchase_price": 1.55,
+        "product_price": 1.76,
+        "balance_qty": 3
+    },
+    {
+        "media_barcode": "8940001285636",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004300101",
+        "purchase_price": 4.41,
+        "product_price": 5.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810087501001",
+        "purchase_price": 7.01,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810071100401",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014500104",
+        "purchase_price": 39.6,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014500105",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014500106",
+        "purchase_price": 28.16,
+        "product_price": 32.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003300101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003300103",
+        "purchase_price": 1.76,
+        "product_price": 2.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810066100501",
+        "purchase_price": 0.7,
+        "product_price": 0.8,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003200101",
+        "purchase_price": 10.56,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003200102",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003200103",
+        "purchase_price": 24.64,
+        "product_price": 28.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024700102",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010300101",
+        "purchase_price": 4.84,
+        "product_price": 5.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010300102",
+        "purchase_price": 8.66,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810039400201",
+        "purchase_price": 91.96,
+        "product_price": 105.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810013600101",
+        "purchase_price": 1.77,
+        "product_price": 2.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810002901701",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810002900201",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810002900202",
+        "purchase_price": 10.11,
+        "product_price": 11.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810061700101",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810061700202",
+        "purchase_price": 5.29,
+        "product_price": 6.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012300101",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003800101",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014100101",
+        "purchase_price": 8.86,
+        "product_price": 10.07,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810038400501",
+        "purchase_price": 70.4,
+        "product_price": 80.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003900101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003900102",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922711402601",
+        "purchase_price": 291.14,
+        "product_price": 330.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922711402801",
+        "purchase_price": 343.4,
+        "product_price": 390.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810061900101",
+        "purchase_price": 158.49,
+        "product_price": 180.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922711700601",
+        "purchase_price": 290.57,
+        "product_price": 330.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922712200301",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810022202001",
+        "purchase_price": 211.32,
+        "product_price": 240.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922713401701",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922713401702",
+        "purchase_price": 10.59,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004100301",
+        "purchase_price": 132.43,
+        "product_price": 150.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810072000501",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 10
+    },
+    {
+        "media_barcode": "100810001501001",
+        "purchase_price": 5.29,
+        "product_price": 6.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810067500301",
+        "purchase_price": 3.46,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922714600302",
+        "purchase_price": 4.37,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810005500102",
+        "purchase_price": 22.15,
+        "product_price": 25.17,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810005500103",
+        "purchase_price": 39.85,
+        "product_price": 45.29,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810005501602",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810005801101",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000600101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006100101",
+        "purchase_price": 10.64,
+        "product_price": 12.09,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006200101",
+        "purchase_price": 1.19,
+        "product_price": 1.35,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006300101",
+        "purchase_price": 1.76,
+        "product_price": 2.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006400101",
+        "purchase_price": 7.54,
+        "product_price": 8.56,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006400102",
+        "purchase_price": 13.12,
+        "product_price": 15.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006400103",
+        "purchase_price": 15.94,
+        "product_price": 18.12,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017900101",
+        "purchase_price": 39.59,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004800201",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004800202",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004800203",
+        "purchase_price": 10.75,
+        "product_price": 12.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001000101",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001100101",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007300101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004200201",
+        "purchase_price": 422.29,
+        "product_price": 480.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004200101",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020200101",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007900101",
+        "purchase_price": 8.36,
+        "product_price": 9.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007900102",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007900103",
+        "purchase_price": 28.16,
+        "product_price": 32.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922722200504",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810005001501",
+        "purchase_price": 2.19,
+        "product_price": 2.52,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024500102",
+        "purchase_price": 4.43,
+        "product_price": 5.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019500101",
+        "purchase_price": 0.61,
+        "product_price": 0.69,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007100101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007000101",
+        "purchase_price": 3.53,
+        "product_price": 4.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006900102",
+        "purchase_price": 1.76,
+        "product_price": 2.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007200101",
+        "purchase_price": 1.77,
+        "product_price": 2.01,
+        "balance_qty": 10
+    },
+    {
+        "media_barcode": "100810042100301",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810008300101",
+        "purchase_price": 4.95,
+        "product_price": 5.63,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011200101",
+        "purchase_price": 7.09,
+        "product_price": 8.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011200301",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014300101",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810042600301",
+        "purchase_price": 6.59,
+        "product_price": 7.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810042600302",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810027800201",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922726500601",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922727100701",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020400101",
+        "purchase_price": 5.29,
+        "product_price": 6.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810030700201",
+        "purchase_price": 79.44,
+        "product_price": 90.27,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810030700202",
+        "purchase_price": 42.37,
+        "product_price": 48.14,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014700101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009000201",
+        "purchase_price": 9.11,
+        "product_price": 10.35,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016200101",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016200102",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006502101",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006502102",
+        "purchase_price": 12.17,
+        "product_price": 14.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006700201",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006700202",
+        "purchase_price": 10.64,
+        "product_price": 12.09,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006700203",
+        "purchase_price": 12.42,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003400101",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009500101",
+        "purchase_price": 2.6,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009500102",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009700101",
+        "purchase_price": 105.61,
+        "product_price": 120.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922731900301",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004500101",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810029601101",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810005600801",
+        "purchase_price": 10.56,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017400101",
+        "purchase_price": 8.86,
+        "product_price": 10.07,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010400101",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010400102",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810013500101",
+        "purchase_price": 4.41,
+        "product_price": 5.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810098100101",
+        "purchase_price": 1.76,
+        "product_price": 2.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010600101",
+        "purchase_price": 0.88,
+        "product_price": 1.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010700201",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010700101",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010800101",
+        "purchase_price": 5.32,
+        "product_price": 6.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010800102",
+        "purchase_price": 14.18,
+        "product_price": 16.11,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009400101",
+        "purchase_price": 57.37,
+        "product_price": 65.19,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810008200101",
+        "purchase_price": 0.31,
+        "product_price": 0.35,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007500201",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007500202",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007500101",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019400101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019400102",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019400103",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019400104",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810082700801",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8941100962718",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004000101",
+        "purchase_price": 114.47,
+        "product_price": 130.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810073000301",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007700101",
+        "purchase_price": 7.09,
+        "product_price": 8.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014900101",
+        "purchase_price": 24.52,
+        "product_price": 28.19,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810008000101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018100101",
+        "purchase_price": 4.43,
+        "product_price": 5.03,
+        "balance_qty": 70
+    },
+    {
+        "media_barcode": "100810012000101",
+        "purchase_price": 21.77,
+        "product_price": 25.08,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012000102",
+        "purchase_price": 30.9,
+        "product_price": 35.11,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922743000201",
+        "purchase_price": 8.79,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922743000202",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012100101",
+        "purchase_price": 7.97,
+        "product_price": 9.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023200101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000500101",
+        "purchase_price": 2.64,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011300101",
+        "purchase_price": 22.15,
+        "product_price": 25.17,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810028600401",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810098000101",
+        "purchase_price": 48.5,
+        "product_price": 55.16,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012400101",
+        "purchase_price": 34.71,
+        "product_price": 40.27,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011800101",
+        "purchase_price": 14.08,
+        "product_price": 16.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011800102",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012500101",
+        "purchase_price": 4.43,
+        "product_price": 5.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810037600301",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810037600302",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020900201",
+        "purchase_price": 14.96,
+        "product_price": 17.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015700101",
+        "purchase_price": 60.34,
+        "product_price": 70.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012600101",
+        "purchase_price": 0.88,
+        "product_price": 1.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012600102",
+        "purchase_price": 1.76,
+        "product_price": 2.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020600102",
+        "purchase_price": 1.98,
+        "product_price": 2.25,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020600103",
+        "purchase_price": 0.97,
+        "product_price": 1.11,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922747700604",
+        "purchase_price": 2.72,
+        "product_price": 3.1,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012700101",
+        "purchase_price": 15.84,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922748101101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922748200701",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922748200702",
+        "purchase_price": 74.81,
+        "product_price": 85.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810012900101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001200101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001200102",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001200103",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001300101",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001300102",
+        "purchase_price": 10.45,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001300103",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810013200101",
+        "purchase_price": 29.67,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810013200102",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010900501",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810013800101",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024000101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810013700201",
+        "purchase_price": 3.55,
+        "product_price": 4.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922752400701",
+        "purchase_price": 68.96,
+        "product_price": 80.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810009800101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007400301",
+        "purchase_price": 7.95,
+        "product_price": 9.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007400101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007400102",
+        "purchase_price": 5.29,
+        "product_price": 6.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007400103",
+        "purchase_price": 6.18,
+        "product_price": 7.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007400201",
+        "purchase_price": 5.29,
+        "product_price": 6.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810059301101",
+        "purchase_price": 18.04,
+        "product_price": 20.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810059301103",
+        "purchase_price": 9.24,
+        "product_price": 10.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810059301104",
+        "purchase_price": 2.64,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000900201",
+        "purchase_price": 1.46,
+        "product_price": 1.7,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810008400101",
+        "purchase_price": 8.83,
+        "product_price": 10.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922756000701",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810029500901",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810029500902",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011900101",
+        "purchase_price": 13.29,
+        "product_price": 15.1,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011900102",
+        "purchase_price": 35.31,
+        "product_price": 40.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014200101",
+        "purchase_price": 6.15,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014200102",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014200103",
+        "purchase_price": 15.4,
+        "product_price": 17.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810028801101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810087000601",
+        "purchase_price": 316.98,
+        "product_price": 360.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010000101",
+        "purchase_price": 316.98,
+        "product_price": 360.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014600101",
+        "purchase_price": 65.86,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019900101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019900103",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810021600201",
+        "purchase_price": 11.45,
+        "product_price": 13.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810021600202",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015000101",
+        "purchase_price": 6.18,
+        "product_price": 7.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015000102",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015300101",
+        "purchase_price": 0.56,
+        "product_price": 0.64,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015400101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024800101",
+        "purchase_price": 8.86,
+        "product_price": 10.07,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001701901",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006600201",
+        "purchase_price": 5.73,
+        "product_price": 6.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018900101",
+        "purchase_price": 10.64,
+        "product_price": 12.09,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018900102",
+        "purchase_price": 19.04,
+        "product_price": 22.14,
+        "balance_qty": 4
+    },
+    {
+        "media_barcode": "100810008100101",
+        "purchase_price": 2.16,
+        "product_price": 2.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810008100102",
+        "purchase_price": 3.96,
+        "product_price": 4.51,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016000101",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016000102",
+        "purchase_price": 15.7,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922760800103",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810078300301",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019200801",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015900101",
+        "purchase_price": 9.69,
+        "product_price": 11.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018600101",
+        "purchase_price": 6.18,
+        "product_price": 7.02,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016500101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020300101",
+        "purchase_price": 3.09,
+        "product_price": 3.51,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023300101",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023300102",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000100201",
+        "purchase_price": 1.76,
+        "product_price": 2.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000300101",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000100101",
+        "purchase_price": 1.06,
+        "product_price": 1.2,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922763905901",
+        "purchase_price": 1.98,
+        "product_price": 2.25,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810000200101",
+        "purchase_price": 2.21,
+        "product_price": 2.51,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016300101",
+        "purchase_price": 10.42,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922764200102",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016400101",
+        "purchase_price": 6.2,
+        "product_price": 7.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016800101",
+        "purchase_price": 2.47,
+        "product_price": 2.8,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016800201",
+        "purchase_price": 4.84,
+        "product_price": 5.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015200101",
+        "purchase_price": 5.29,
+        "product_price": 6.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810008800101",
+        "purchase_price": 13.24,
+        "product_price": 15.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014000101",
+        "purchase_price": 2.65,
+        "product_price": 3.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810014000102",
+        "purchase_price": 6.2,
+        "product_price": 7.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810066500401",
+        "purchase_price": 3.52,
+        "product_price": 4.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810066500402",
+        "purchase_price": 5.51,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922767300801",
+        "purchase_price": 8.78,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922767300802",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922767501201",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922767501202",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017300101",
+        "purchase_price": 0.58,
+        "product_price": 0.65,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017000101",
+        "purchase_price": 1.1,
+        "product_price": 1.25,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922769400801",
+        "purchase_price": 2.64,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922769400901",
+        "purchase_price": 2.64,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017700101",
+        "purchase_price": 6.16,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018300102",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018300103",
+        "purchase_price": 7.04,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017800101",
+        "purchase_price": 14.12,
+        "product_price": 16.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810028201301",
+        "purchase_price": 39.6,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810028201302",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810022800401",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017100101",
+        "purchase_price": 1.75,
+        "product_price": 2.01,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810017100102",
+        "purchase_price": 5.32,
+        "product_price": 6.04,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004900201",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004900202",
+        "purchase_price": 19.35,
+        "product_price": 22.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810004900203",
+        "purchase_price": 28.16,
+        "product_price": 32.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018700101",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020100201",
+        "purchase_price": 0.81,
+        "product_price": 0.92,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019300101",
+        "purchase_price": 17.45,
+        "product_price": 20.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024300101",
+        "purchase_price": 17.69,
+        "product_price": 20.06,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024300102",
+        "purchase_price": 26.49,
+        "product_price": 30.1,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024300103",
+        "purchase_price": 44.13,
+        "product_price": 50.15,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810010100101",
+        "purchase_price": 2.64,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019700101",
+        "purchase_price": 11.45,
+        "product_price": 13.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810083000301",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019600101",
+        "purchase_price": 14.04,
+        "product_price": 16.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019600301",
+        "purchase_price": 14.08,
+        "product_price": 16.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019600401",
+        "purchase_price": 15.84,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019600201",
+        "purchase_price": 15.73,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810016100103",
+        "purchase_price": 26.58,
+        "product_price": 30.2,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810061600102",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810075400101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810075400102",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810075400103",
+        "purchase_price": 10.59,
+        "product_price": 12.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810064800301",
+        "purchase_price": 14.96,
+        "product_price": 17.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810064800302",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810019000101",
+        "purchase_price": 13.24,
+        "product_price": 15.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007800101",
+        "purchase_price": 1.31,
+        "product_price": 1.49,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810007800201",
+        "purchase_price": 2.34,
+        "product_price": 2.66,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011700101",
+        "purchase_price": 15.67,
+        "product_price": 18.05,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011700102",
+        "purchase_price": 31.67,
+        "product_price": 36.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810011700103",
+        "purchase_price": 51.71,
+        "product_price": 60.18,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922780501301",
+        "purchase_price": 11.0,
+        "product_price": 12.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922780501302",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922780700601",
+        "purchase_price": 11.0,
+        "product_price": 12.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024600101",
+        "purchase_price": 7.07,
+        "product_price": 8.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810021400501",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018000101",
+        "purchase_price": 17.71,
+        "product_price": 20.13,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810080500201",
+        "purchase_price": 63.8,
+        "product_price": 75.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015800101",
+        "purchase_price": 7.48,
+        "product_price": 8.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922783300801",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023700101",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810080000401",
+        "purchase_price": 14.9,
+        "product_price": 17.0,
+        "balance_qty": 60
+    },
+    {
+        "media_barcode": "137922784300601",
+        "purchase_price": 20.24,
+        "product_price": 23.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023100101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810001400101",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810023600502",
+        "purchase_price": 47.96,
+        "product_price": 54.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810037801201",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810037801202",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018200101",
+        "purchase_price": 35.44,
+        "product_price": 40.27,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810018200102",
+        "purchase_price": 66.2,
+        "product_price": 75.22,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922786500201",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922786500202",
+        "purchase_price": 52.81,
+        "product_price": 60.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024200101",
+        "purchase_price": 14.08,
+        "product_price": 16.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024100101",
+        "purchase_price": 17.55,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024100102",
+        "purchase_price": 19.3,
+        "product_price": 22.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810006000101",
+        "purchase_price": 3.5,
+        "product_price": 4.03,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810003600101",
+        "purchase_price": 79.25,
+        "product_price": 90.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810097800101",
+        "purchase_price": 264.15,
+        "product_price": 300.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810078700401",
+        "purchase_price": 161.89,
+        "product_price": 184.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810078700201",
+        "purchase_price": 1.67,
+        "product_price": 1.9,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922788300402",
+        "purchase_price": 1.66,
+        "product_price": 1.9,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810078700301",
+        "purchase_price": 3.08,
+        "product_price": 3.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922789300801",
+        "purchase_price": 87.92,
+        "product_price": 100.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922789300802",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810024900101",
+        "purchase_price": 25.86,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810020000101",
+        "purchase_price": 3.08,
+        "product_price": 3.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100810015600101",
+        "purchase_price": 22.15,
+        "product_price": 25.17,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922790600601",
+        "purchase_price": 13.19,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922790600901",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922791200301",
+        "purchase_price": 21.99,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922791400201",
+        "purchase_price": 24.64,
+        "product_price": 28.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922792000601",
+        "purchase_price": 12.32,
+        "product_price": 14.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922792000701",
+        "purchase_price": 21.12,
+        "product_price": 24.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922793100201",
+        "purchase_price": 2.64,
+        "product_price": 3.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922793600401",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922794000201",
+        "purchase_price": 22.01,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922794000202",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922794000701",
+        "purchase_price": 35.21,
+        "product_price": 40.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922794000702",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922794500601",
+        "purchase_price": 395.87,
+        "product_price": 450.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922797200201",
+        "purchase_price": 15.84,
+        "product_price": 18.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922797500301",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001285865",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922798400401",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922798800101",
+        "purchase_price": 79.21,
+        "product_price": 90.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922799200101",
+        "purchase_price": 11.0,
+        "product_price": 12.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922799200102",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922799600201",
+        "purchase_price": 3.08,
+        "product_price": 3.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820215000201",
+        "purchase_price": 175.98,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820222800101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820222900101",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820229000101",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820235100101",
+        "purchase_price": 237.74,
+        "product_price": 270.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820235100102",
+        "purchase_price": 184.91,
+        "product_price": 210.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922819500201",
+        "purchase_price": 7.92,
+        "product_price": 9.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922821500301",
+        "purchase_price": 351.97,
+        "product_price": 400.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922823200301",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820237700101",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820241400101",
+        "purchase_price": 11.34,
+        "product_price": 13.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820241400102",
+        "purchase_price": 13.18,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922827800801",
+        "purchase_price": 4.4,
+        "product_price": 5.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820204200801",
+        "purchase_price": 105.58,
+        "product_price": 120.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820236300101",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922834200401",
+        "purchase_price": 48.37,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922834200402",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820242000101",
+        "purchase_price": 48.4,
+        "product_price": 55.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820244000201",
+        "purchase_price": 17.6,
+        "product_price": 20.0,
+        "balance_qty": 30
+    },
+    {
+        "media_barcode": "100820244000202",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820223000101",
+        "purchase_price": 10.34,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922838800301",
+        "purchase_price": 74.81,
+        "product_price": 85.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922838800401",
+        "purchase_price": 39.6,
+        "product_price": 45.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922839600701",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922842201201",
+        "purchase_price": 30.81,
+        "product_price": 35.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820249700101",
+        "purchase_price": 5.28,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "100820249700102",
+        "purchase_price": 7.01,
+        "product_price": 8.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922842800201",
+        "purchase_price": 4.84,
+        "product_price": 5.5,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922842800301",
+        "purchase_price": 10.45,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922846900101",
+        "purchase_price": 8.62,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922847100101",
+        "purchase_price": 12.33,
+        "product_price": 14.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922847100301",
+        "purchase_price": 21.13,
+        "product_price": 24.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922847500101",
+        "purchase_price": 176.02,
+        "product_price": 200.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922848300201",
+        "purchase_price": 13.18,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922848600101",
+        "purchase_price": 19.36,
+        "product_price": 22.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922848600201",
+        "purchase_price": 26.4,
+        "product_price": 30.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922849200101",
+        "purchase_price": 1339.2,
+        "product_price": 1340.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922849400101",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922850200101",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922850200102",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922850600101",
+        "purchase_price": 44.0,
+        "product_price": 50.0,
+        "balance_qty": 80
+    },
+    {
+        "media_barcode": "137922852000101",
+        "purchase_price": 5.17,
+        "product_price": 6.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922852700101",
+        "purchase_price": 12.9,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922852800501",
+        "purchase_price": 13.2,
+        "product_price": 15.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8940001286015",
+        "purchase_price": 12.21,
+        "product_price": 14.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922853000202",
+        "purchase_price": 19.36,
+        "product_price": 22.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922853700201",
+        "purchase_price": 8.81,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922853700202",
+        "purchase_price": 6.17,
+        "product_price": 7.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922854001101",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922854500401",
+        "purchase_price": 10.57,
+        "product_price": 12.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "8941100963326",
+        "purchase_price": 8.8,
+        "product_price": 10.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922855900101",
+        "purchase_price": 17.24,
+        "product_price": 20.0,
+        "balance_qty": 0
+    },
+    {
+        "media_barcode": "137922858500101",
+        "purchase_price": 22.0,
+        "product_price": 25.0,
+        "balance_qty": 0
+    }
+]

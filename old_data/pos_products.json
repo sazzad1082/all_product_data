@@ -1,0 +1,212 @@
+[
+    {
+        "product_name": "COCOLA EGG NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013502",
+        "product_search_tag": "noodles, egg noodles",
+        "product_type": "Local",
+        "unit": "120 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 20.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA EGG & CHICKEN NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013632",
+        "product_search_tag": "noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "150 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155003442",
+        "product_search_tag": "noodles",
+        "product_type": "Local",
+        "unit": "300 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 50.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA BOWL BEEF BHUNA NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155032701",
+        "product_search_tag": "beef noodles, cup noodles",
+        "product_type": "Local",
+        "unit": "70 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 50.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA JUNIOR CUP CHICKEN CURRY NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155001097",
+        "product_search_tag": "noodles, cup noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "40 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 30.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA SUPER EGG AND CHICKEN NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013731",
+        "product_search_tag": "noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "500 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 70.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA MR. CHICKEN NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013687",
+        "product_search_tag": "noodles, chicken noodles",
+        "product_type": "Local",
+        "unit": "180 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 25.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA BIG BAZAR NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155013571",
+        "product_search_tag": "noodles",
+        "product_type": "Local",
+        "unit": "600 GM-14 PCS",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 110.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA FROOTI LOOPS",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155003664",
+        "product_search_tag": "fruity chocolate, chocolate",
+        "product_type": "Local",
+        "unit": "70 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 50.0
+            }
+        ]
+    },
+    {
+        "product_name": "COCOLA WAFER ROLL",
+        "Sub_catagory_1": "Wafer",
+        "supplier_name": 315,
+        "brand": "COCOLA",
+        "location": "Food",
+        "barcode": "8941155008188",
+        "product_search_tag": "wafer, chocolate wafer",
+        "product_type": "Local",
+        "unit": "280 GM",
+        "variations": [
+            {
+                "product_variation_name": "1 Pcs",
+                "product_variation_is_default": 1,
+                "variation_attribute_value": [
+                    "Pc"
+                ],
+                "product_variation_price": 70.0
+            }
+        ]
+    }
+]

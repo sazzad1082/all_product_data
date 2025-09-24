@@ -1,0 +1,62 @@
+[
+     {
+        "product_name": "HEXISOL",
+        "image": "https://d32fnoxec4byl9.cloudfront.net/media/product_medicine/care-box-medicine-default-image.webp",
+        "dosage_form": "Hand Rub",
+        "strength": "60 ML",
+        "mediasoft_barcode": 100815000100304,
+        "brand": "ACI LIMITED",
+        "manufacturer": "ACI LIMITED",
+        "generic_name_info": {
+            "generic_name": "Chlorhexidine Gluconate + Isopropyl alcohol"
+        },
+        "variations": [],
+        "local_file_path": "/home/sazzad-hossen/Desktop/product_data/medicine_images/care-box-medicine-default-image.webp",
+        "barcode": null,
+        "unit": "60 ML",
+        "supplier_name": "ACI LIMITED",
+        "supplier_product_category": "Pharmacy",
+        "location": "Medicare",
+        "image_alt_name": "/media/product_medicine/care-box-medicine-default-image.webp"
+    },
+    {
+        "product_name": "DOPAIR",
+        "image": "https://d32fnoxec4byl9.cloudfront.net/media/product_medicine/care-box-medicine-default-image.webp",
+        "dosage_form": "Tab",
+        "strength": "100 MG +10 MG",
+        "mediasoft_barcode": 100822746201101,
+        "brand": "ACI LIMITED",
+        "manufacturer": "ACI LIMITED",
+        "generic_name_info": {
+            "generic_name": "Levodopa + Carbidopa"
+        },
+        "variations": [],
+        "local_file_path": "/home/sazzad-hossen/Desktop/product_data/medicine_images/care-box-medicine-default-image.webp",
+        "barcode": null,
+        "unit": "100 MG +10 MG",
+        "supplier_name": "ACI LIMITED",
+        "supplier_product_category": "Pharmacy",
+        "location": "Medicare",
+        "image_alt_name": "/media/product_medicine/care-box-medicine-default-image.webp"
+    },
+    {
+        "product_name": "GAVISUS DX",
+        "image": "https://d32fnoxec4byl9.cloudfront.net/media/product_medicine/care-box-medicine-default-image.webp",
+        "dosage_form": "Suspension",
+        "strength": "200 ML",
+        "mediasoft_barcode": 100922511601201,
+        "brand": "ACME LABORATORIES LTD.",
+        "manufacturer": "ACME LABORATORIES LTD.",
+        "generic_name_info": {
+            "generic_name": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate"
+        },
+        "variations": [],
+        "local_file_path": "/home/sazzad-hossen/Desktop/product_data/medicine_images/care-box-medicine-default-image.webp",
+        "barcode": null,
+        "unit": "200 ML",
+        "supplier_name": "ACME LABORATORIES LTD.",
+        "supplier_product_category": "Pharmacy",
+        "location": "Medicare",
+        "image_alt_name": "/media/product_medicine/care-box-medicine-default-image.webp"
+    }
+]

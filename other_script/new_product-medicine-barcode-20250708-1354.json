@@ -1,0 +1,3181 @@
+[
+    {
+        "mediasoft_barcode": 100815000100304,
+        "product_name": "HEXISOL",
+        "dosage_form": "Hand Rub",
+        "strength": "60 ML",
+        "brand": "ACI LIMITED",
+        "manufacturer": "ACI LIMITED",
+        "generic_name_info": {
+            "generic_name": "Chlorhexidine Gluconate + Isopropyl alcohol"
+        }
+    },
+    {
+        "mediasoft_barcode": 100822746201101,
+        "product_name": "DOPAIR",
+        "dosage_form": "Tab",
+        "strength": "100 MG +10 MG",
+        "brand": "ACI LIMITED",
+        "manufacturer": "ACI LIMITED",
+        "generic_name_info": {
+            "generic_name": "Levodopa + Carbidopa"
+        }
+    },
+    {
+        "mediasoft_barcode": 100922511601201,
+        "product_name": "GAVISUS DX",
+        "dosage_form": "Suspension",
+        "strength": "200 ML",
+        "brand": "ACME LABORATORIES LTD.",
+        "manufacturer": "ACME LABORATORIES LTD.",
+        "generic_name_info": {
+            "generic_name": "Sodium Alginate + Sodium Bicarbonate + Calcium Carbonate"
+        }
+    },
+    {
+        "mediasoft_barcode": 102912600100401,
+        "product_name": "AROHALER",
+        "dosage_form": "Inhaler",
+        "strength": null,
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Inhaler device"
+        }
+    },
+    {
+        "mediasoft_barcode": 102913515400401,
+        "product_name": "OLPADIN 7 SUD",
+        "dosage_form": "Eye Drop",
+        "strength": "VIALS 0.2 ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Olopatadine Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 102913516200501,
+        "product_name": "SYSTEAR SUD",
+        "dosage_form": "Eye Drop",
+        "strength": "5 PCS PACK",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Polyethylene Glycol + Propylene Glycol"
+        }
+    },
+    {
+        "mediasoft_barcode": 102913517700401,
+        "product_name": "DAILY FRESH SUD",
+        "dosage_form": "Eye Drop",
+        "strength": "5 PCS PACK",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Sodium Hyaluronate"
+        }
+    },
+    {
+        "mediasoft_barcode": 102913517900201,
+        "product_name": "TAFLAN SUD",
+        "dosage_form": "Eye Drop",
+        "strength": ".02 ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Tafluprost"
+        }
+    },
+    {
+        "mediasoft_barcode": 102913520800101,
+        "product_name": "ZULTAN",
+        "dosage_form": "Eye Drop",
+        "strength": "3 ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Latanoprostene Bunod"
+        }
+    },
+    {
+        "mediasoft_barcode": 102915805701101,
+        "product_name": "ZAVICEF",
+        "dosage_form": "Infusion",
+        "strength": "IV-2.5 GM",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Ceftazidime + Avibactam"
+        }
+    },
+    {
+        "mediasoft_barcode": 106411413300101,
+        "product_name": "INSULET ASP",
+        "dosage_form": "Injection",
+        "strength": "100IU",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Insulin Aspart [Protamine Crystallised]"
+        }
+    },
+    {
+        "mediasoft_barcode": 106411001000401,
+        "product_name": "APULDON",
+        "dosage_form": "Paediatric Drops",
+        "strength": "15ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Domperidone Maleate"
+        }
+    },
+    {
+        "mediasoft_barcode": 106413203400101,
+        "product_name": "XISOL HAND RUB",
+        "dosage_form": "Hand Rub",
+        "strength": "50ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Chlorhexidine Gluconate + Isopropyl alcohol"
+        }
+    },
+    {
+        "mediasoft_barcode": 106410900500301,
+        "product_name": "NEXOL",
+        "dosage_form": "Syrup",
+        "strength": "100ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Ambroxol Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 102922627000401,
+        "product_name": "PEPELIF",
+        "dosage_form": "Syrup",
+        "strength": "200Ml",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Carica Papaya Leaf Extract"
+        }
+    },
+    {
+        "mediasoft_barcode": 106410021000201,
+        "product_name": "LINAGLIP PLUS",
+        "dosage_form": "Tab",
+        "strength": "500MG",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "LINAGLIPTIN+METFORMIN"
+        }
+    },
+    {
+        "mediasoft_barcode": 106410021000202,
+        "product_name": "LINAGLIP PLUS",
+        "dosage_form": "Tab",
+        "strength": "850 MG",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "LINAGLIPTIN+METFORMIN"
+        }
+    },
+    {
+        "mediasoft_barcode": 102922798600301,
+        "product_name": "LINAGLIP-M",
+        "dosage_form": "Tab",
+        "strength": "2.5 MG+1000 MG",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Linagliptin + Metformin Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 102922859000101,
+        "product_name": "JOINFLEX - M",
+        "dosage_form": "Tab",
+        "strength": "20 MG+750 MG+50 MG+0.75 MG",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Undenatured Type II Collagen + Glucosamine sulfate + Boswellia serrata + Boron"
+        }
+    },
+    {
+        "mediasoft_barcode": 104522756600601,
+        "product_name": "MONTINEX - R ",
+        "dosage_form": "Tab",
+        "strength": "10 MG",
+        "brand": "BEACON PHARMACEUTICALS LIMITED",
+        "manufacturer": "BEACON PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Montelukast Sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 138718400292601,
+        "product_name": "TYSON BIO EVOLVE STRIPS",
+        "dosage_form": "SURGICAL",
+        "strength": "25 STRIP",
+        "brand": "FAME TRADING",
+        "manufacturer": "FAME TRADING",
+        "generic_name_info": {
+            "generic_name": "Strip"
+        }
+    },
+    {
+        "mediasoft_barcode": 113122625000101,
+        "product_name": "COFINIL PLUS ",
+        "dosage_form": "Syrup",
+        "strength": "100 ML",
+        "brand": "GENERAL PHARMACEUTICALS LTD.",
+        "manufacturer": "GENERAL PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "Guaifenesin + Dextromethorphan + Menthol"
+        }
+    },
+    {
+        "mediasoft_barcode": 106617200700101,
+        "product_name": "ROTARIX",
+        "dosage_form": "VACCINE",
+        "strength": "1.5 ML",
+        "brand": "GSK BANGLADESH LTD",
+        "manufacturer": "GSK BANGLADESH LTD",
+        "generic_name_info": {
+            "generic_name": "HUMAN ROTA VIRUS, LIVE ATTENUATED"
+        }
+    },
+    {
+        "mediasoft_barcode": 115811249400101,
+        "product_name": "D-ACT",
+        "dosage_form": "Cap",
+        "strength": "0.25 MCG",
+        "brand": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "CALCITRIOL BP 0.25 MCG"
+        }
+    },
+    {
+        "mediasoft_barcode": 115822794200201,
+        "product_name": "BONDROVA PRO",
+        "dosage_form": "Tab",
+        "strength": "1*6*10*1",
+        "brand": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Ibandronic Acid + Coral Calcium + Vitamin D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 115822858800101,
+        "product_name": "LYRIC CR ",
+        "dosage_form": "Tab",
+        "strength": "165 MG",
+        "brand": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Pregabalin"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901012133064,
+        "product_name": "LISTERINE COOL MINT",
+        "dosage_form": "Mouth Wash",
+        "strength": "INDIA- 500 ML",
+        "brand": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "manufacturer": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "generic_name_info": {
+            "generic_name": "Menthol + Thymol + Eucalyptol + Methyl Salicylate"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901012133040,
+        "product_name": "LISTERINE COOL MINT",
+        "dosage_form": "Mouth Wash",
+        "strength": "INDIA-50 ML",
+        "brand": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "manufacturer": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "generic_name_info": {
+            "generic_name": "Menthol + Thymol + Eucalyptol + Methyl Salicylate"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901012133057,
+        "product_name": "LISTERINE COOL MINT",
+        "dosage_form": "Mouth Wash",
+        "strength": "INDIA-250 ML",
+        "brand": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "manufacturer": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "generic_name_info": {
+            "generic_name": "Menthol + Thymol + Eucalyptol + Methyl Salicylate"
+        }
+    },
+    {
+        "mediasoft_barcode": 118011224900301,
+        "product_name": "LACTOCARD",
+        "dosage_form": "Cap",
+        "strength": "2 BILLION",
+        "brand": "INCEPTA PHARMACEUTICALS LTD.",
+        "manufacturer": "INCEPTA PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "Probiotic Combination [2 Billion]"
+        }
+    },
+    {
+        "mediasoft_barcode": 118012114100302,
+        "product_name": "LUCAZOL",
+        "dosage_form": "Cream",
+        "strength": "30 GM",
+        "brand": "INCEPTA PHARMACEUTICALS LTD.",
+        "manufacturer": "INCEPTA PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "Luliconazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 119511245500101,
+        "product_name": "REUMAC",
+        "dosage_form": "Cap",
+        "strength": null,
+        "brand": "JAYSON PHARMACEUTICALS LTD",
+        "manufacturer": "JAYSON PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "Awjayee"
+        }
+    },
+    {
+        "mediasoft_barcode": 128122797100901,
+        "product_name": "BILFAST KIDS",
+        "dosage_form": "Tab",
+        "strength": "10MG",
+        "brand": "NIPRO JMI PHARMA LIMITED",
+        "manufacturer": "NIPRO JMI PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Bilastine"
+        }
+    },
+    {
+        "mediasoft_barcode": 129211224401301,
+        "product_name": "AZONOX ULTRA",
+        "dosage_form": "Cap",
+        "strength": "65 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Itraconazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 129216104300301,
+        "product_name": "OMETID",
+        "dosage_form": "Injection",
+        "strength": "40 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Omeprazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 102510602200601,
+        "product_name": "CLAMOX",
+        "dosage_form": "Suspension",
+        "strength": "PFS 100 ML",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Amoxicillin + Clavulanic Acid"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222510800401,
+        "product_name": "RALFATE",
+        "dosage_form": "Suspension",
+        "strength": "200Ml",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Sucralfate"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222512400201,
+        "product_name": "PEPTID",
+        "dosage_form": "Suspension",
+        "strength": "50 ML",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Famotidine"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222709902202,
+        "product_name": "BISLOL",
+        "dosage_form": "Tab",
+        "strength": "7.5 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Bisoprolol Fumarate"
+        }
+    },
+    {
+        "mediasoft_barcode": 102510089300601,
+        "product_name": "CLONTAS",
+        "dosage_form": "Tab",
+        "strength": "150 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Clopidogrel + Aspirin"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222769901401,
+        "product_name": "FINIX MUPS",
+        "dosage_form": "Tab",
+        "strength": "20 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Rabeprazole Sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222773302204,
+        "product_name": "ROPITOR",
+        "dosage_form": "Tab",
+        "strength": "40 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Rosuvastatin Calcium"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222778000401,
+        "product_name": "RALFATE",
+        "dosage_form": "Tab",
+        "strength": "1000 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Sucralfate"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222778000402,
+        "product_name": "RALFATE",
+        "dosage_form": "Tab",
+        "strength": "500 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Sucralfate"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222793600503,
+        "product_name": "EMPADUS M",
+        "dosage_form": "Tab",
+        "strength": "5/850 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Empagliflozin + Metformin Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 129250102000101,
+        "product_name": "CRANBAC-D",
+        "dosage_form": "Cap",
+        "strength": "400 MG & 100 MG",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Cranberry + D-mannose"
+        }
+    },
+    {
+        "mediasoft_barcode": 129422858700101,
+        "product_name": "CORALMAX -D",
+        "dosage_form": "Tab",
+        "strength": "1250 MG& USP 200 IU",
+        "brand": "ORION PHARMA LTD",
+        "manufacturer": "ORION PHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "CALCIUM CARBONATE (FROM CORAL SOURCE)UPS 1250 MG & VITAMIN D3 USP 200IU"
+        }
+    },
+    {
+        "mediasoft_barcode": 106710602001101,
+        "product_name": "DOMAR",
+        "dosage_form": "Suspension",
+        "strength": "60 ML",
+        "brand": "PACIFIC PHARMACEUTICALS LTD",
+        "manufacturer": "PACIFIC PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "Domperidone Maleate"
+        }
+    },
+    {
+        "mediasoft_barcode": 130522711601101,
+        "product_name": "XTRACAL",
+        "dosage_form": "Tab",
+        "strength": "D-500/200 MG",
+        "brand": "PHARMASIA LTD",
+        "manufacturer": "PHARMASIA LTD",
+        "generic_name_info": {
+            "generic_name": "Elemental Calcium + Vitamin D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 130550102100101,
+        "product_name": "FERIFIX",
+        "dosage_form": "Cap",
+        "strength": "30 MG",
+        "brand": "PHARMASIA LTD",
+        "manufacturer": "PHARMASIA LTD",
+        "generic_name_info": {
+            "generic_name": "Ferric Maltol"
+        }
+    },
+    {
+        "mediasoft_barcode": 103312104500101,
+        "product_name": "LOPADOL",
+        "dosage_form": "Eye Drop",
+        "strength": "5 ML",
+        "brand": "POPULAR PHARMACEUTICALS LIMITED",
+        "manufacturer": "POPULAR PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Ketorolac Tromethamine"
+        }
+    },
+    {
+        "mediasoft_barcode": 103310603300602,
+        "product_name": "ZIBAC",
+        "dosage_form": "Suspension",
+        "strength": "15 ML",
+        "brand": "POPULAR PHARMACEUTICALS LIMITED",
+        "manufacturer": "POPULAR PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Azithromycin Dihydrate"
+        }
+    },
+    {
+        "mediasoft_barcode": 101013203200202,
+        "product_name": "KABIVEN CENTRAL",
+        "dosage_form": "Infusion",
+        "strength": "1026 ML",
+        "brand": "RADIANT PHARMACEUTICALS LIMITED",
+        "manufacturer": "RADIANT PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Glucose 19% + Vamin 18 Novum + Intralipid 20%"
+        }
+    },
+    {
+        "mediasoft_barcode": 132222506001501,
+        "product_name": "EFODIO",
+        "dosage_form": "Suspension",
+        "strength": "60 ML",
+        "brand": "RADIANT PHARMACEUTICALS LIMITED",
+        "manufacturer": "RADIANT PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Domperidone Maleate"
+        }
+    },
+    {
+        "mediasoft_barcode": 132250101300101,
+        "product_name": "AFFROX",
+        "dosage_form": "Cap",
+        "strength": "30 MG",
+        "brand": "RADIANT PHARMACEUTICALS LIMITED",
+        "manufacturer": "RADIANT PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Saffron"
+        }
+    },
+    {
+        "mediasoft_barcode": 132250101800101,
+        "product_name": "ASTRIVIT",
+        "dosage_form": "Cap",
+        "strength": "4 MG,10 MG&60 MG",
+        "brand": "RADIANT PHARMACEUTICALS LIMITED",
+        "manufacturer": "RADIANT PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Astaxanthin + Vitamin E + Vitamin C"
+        }
+    },
+    {
+        "mediasoft_barcode": 133311224401501,
+        "product_name": "SUBAZOL 65 MG",
+        "dosage_form": "Cap",
+        "strength": "65 MG",
+        "brand": "RENATA LIMITED",
+        "manufacturer": "RENATA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Itraconazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 793572350520,
+        "product_name": "PURNAVA MOSQUITO REPELLENT75 ML",
+        "dosage_form": "Spary",
+        "strength": "75Ml",
+        "brand": "Purnava Limited",
+        "manufacturer": "Purnava Limited",
+        "generic_name_info": {
+            "generic_name": "Mosquito Repellent Citronella, Eucalyptus oil, Peppermint oil"
+        }
+    },
+    {
+        "mediasoft_barcode": 133322724901001,
+        "product_name": "NORMANAL DS900 MG & 100 MG",
+        "dosage_form": "Tab",
+        "strength": "900MG+100Mg",
+        "brand": "RENATA LIMITED",
+        "manufacturer": "RENATA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Diosmin + Hesperidin"
+        }
+    },
+    {
+        "mediasoft_barcode": 133322785601701,
+        "product_name": "URSOREN 300 MG",
+        "dosage_form": "Tab",
+        "strength": "300 MG",
+        "brand": "RENATA LIMITED",
+        "manufacturer": "RENATA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Ursodeoxycholic Acid"
+        }
+    },
+    {
+        "mediasoft_barcode": 137912115300502,
+        "product_name": "FUNGIDAL-HC15 GM",
+        "dosage_form": "Cream",
+        "strength": "15 GM",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Miconazole Nitrate + Hydrocortisone"
+        }
+    },
+    {
+        "mediasoft_barcode": 137912123800401,
+        "product_name": "COMBICARD CREAM 15 GM15 GM",
+        "dosage_form": "Cream",
+        "strength": "15 GM",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "CLOBETASOL PROPIONATE + OFLOXACIN + ORNIDAZOLE + TERBINAFINE HYDROCHLORIDE "
+        }
+    },
+    {
+        "mediasoft_barcode": 100810028600401,
+        "product_name": "LAMICET50 MG",
+        "dosage_form": "Tab",
+        "strength": "50 MG",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Lamotrigine"
+        }
+    },
+    {
+        "mediasoft_barcode": 112910141900101,
+        "product_name": "CRANMAX500 MG",
+        "dosage_form": "Cap",
+        "strength": "500 MG",
+        "brand": "Total Pharma",
+        "manufacturer": "Total Pharma",
+        "generic_name_info": {
+            "generic_name": "Cranberry [Vaccinium macrocarpon]"
+        }
+    },
+    {
+        "mediasoft_barcode": 140812128300101,
+        "product_name": "ITCHNIL20 GM",
+        "dosage_form": "Cream",
+        "strength": "20 GM",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Pramoxine Hydrochloride + Calamine"
+        }
+    },
+    {
+        "mediasoft_barcode": 140812706600101,
+        "product_name": "ALADAYMAX 5 ML",
+        "dosage_form": "Eye Drop",
+        "strength": "5 ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Olopatadine Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 140812801700101,
+        "product_name": "RETEARS LIQUIGEL10 ML",
+        "dosage_form": "Eye Drop",
+        "strength": "10 ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Carboxymethylcellulose Sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 105412102200101,
+        "product_name": "ALPHAGAN P5ML",
+        "dosage_form": "Eye Drop",
+        "strength": "5ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Brimonidine Tartrate"
+        }
+    },
+    {
+        "mediasoft_barcode": 140813504100201,
+        "product_name": "RETEARS10 ML",
+        "dosage_form": "Eye Drop",
+        "strength": "10 ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Carboxymethylcellulose Sodium 0.5%"
+        }
+    },
+    {
+        "mediasoft_barcode": 140813516100501,
+        "product_name": "RESIGHT2.5 ML",
+        "dosage_form": "Eye Drop",
+        "strength": "2.5 ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Pilocarpine Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 140819302200901,
+        "product_name": "PIKOS100 ML",
+        "dosage_form": "Oral Solution",
+        "strength": "100 ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Sodium Picosulfate"
+        }
+    },
+    {
+        "mediasoft_barcode": 105411000500201,
+        "product_name": "ROXIM15ML",
+        "dosage_form": "Pediatric Drops",
+        "strength": "15ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Cefixime Trihydrate"
+        }
+    },
+    {
+        "mediasoft_barcode": 105412800300101,
+        "product_name": "LUMONA4MG",
+        "dosage_form": "SACHET",
+        "strength": "4MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "MONTELUKAST"
+        }
+    },
+    {
+        "mediasoft_barcode": 105413200300101,
+        "product_name": "JUCI500GM",
+        "dosage_form": "Powder",
+        "strength": "500GM",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Vitamin C [Ascorbic acid]"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410600700501,
+        "product_name": "ROXIM S30ML",
+        "dosage_form": "Suspension",
+        "strength": "30ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "CEFIXIME"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410600700301,
+        "product_name": "ROXIM L75ML",
+        "dosage_form": "Suspension",
+        "strength": "75ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "CEFIXIME"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410600700201,
+        "product_name": "ROXIM M50ML",
+        "dosage_form": "Suspension",
+        "strength": "50ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "CEFIXIME"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822626700102,
+        "product_name": "BILTIN60 ML",
+        "dosage_form": "Oral Solution",
+        "strength": "60 ML",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Bilastine"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410060900201,
+        "product_name": "OSTOCAL DPOT 20 P",
+        "dosage_form": "Tab",
+        "strength": "POT 20 P",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Elemental Calcium + Vitamin D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822756600501,
+        "product_name": "LUMONA 5 FT5 MG",
+        "dosage_form": "Tab",
+        "strength": "5 MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Montelukast Sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410001700201,
+        "product_name": "GTN2.5MG",
+        "dosage_form": "Tab",
+        "strength": "2.5MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "NITROGLYCERIN"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410022800201,
+        "product_name": "RIVAROX FC15MG",
+        "dosage_form": "Tab",
+        "strength": "15MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Rivaroxaban"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410026902101,
+        "product_name": "SOLBION (POT ).",
+        "dosage_form": "Tab",
+        "strength": null,
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Vitamin B1, B6 & B12"
+        }
+    },
+    {
+        "mediasoft_barcode": 105420220500102,
+        "product_name": "CARDOBIS PLUS2.5/6.25",
+        "dosage_form": "Tab",
+        "strength": "2.5/6.25",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Bisoprolol Fumarate + Hydrochlorothiazide"
+        }
+    },
+    {
+        "mediasoft_barcode": 105420219600301,
+        "product_name": "VITOCAL-D.",
+        "dosage_form": "Tab",
+        "strength": "600 mg+400 IU",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Elemental Calcium + Vitamin D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 105420232200102,
+        "product_name": "ZEEFOL-AZ..",
+        "dosage_form": "Tab",
+        "strength": null,
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Iron Polymaltose Complex + Folic Acid + Zinc + Vitamin B-Complex"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822824401201,
+        "product_name": "INDUS50 MG",
+        "dosage_form": "Tab",
+        "strength": "50 MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Itopride Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 105420234900101,
+        "product_name": "TOJAK5 MG",
+        "dosage_form": "Tab",
+        "strength": "5 MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Tofacitinib"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822856600101,
+        "product_name": "BEMPID180 MG",
+        "dosage_form": "Tab",
+        "strength": "180 MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Bempedoic acid"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822856800101,
+        "product_name": "FOLIMAX5 MG",
+        "dosage_form": "Tab",
+        "strength": "5 MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Folinic Acid"
+        }
+    },
+    {
+        "mediasoft_barcode": 3571940000179,
+        "product_name": "NOREVA TRIO WHITE XP ANTI-DARK SPOT CARE30 ML",
+        "dosage_form": "Cream",
+        "strength": "30 ML",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "CREAM"
+        }
+    },
+    {
+        "mediasoft_barcode": 4975479417252,
+        "product_name": "OMRON UPPER ARM BLOOD PRESSURE MONITORHEM-7121 J",
+        "dosage_form": "SURGICAL",
+        "strength": "HEM-7121 J",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "BLOOD PRESSURE MONITOR"
+        }
+    },
+    {
+        "mediasoft_barcode": 3282770074734,
+        "product_name": "AVENE TRIXERA NUTRITION200 ML",
+        "dosage_form": "Lotion",
+        "strength": "200 ML",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "LOTION"
+        }
+    },
+    {
+        "mediasoft_barcode": 144521202100402,
+        "product_name": "SCALPE PLUS75 ML",
+        "dosage_form": "Shampoo",
+        "strength": "75 ML",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "Ketoconazole + Zinc Pyrithione + Aleovera"
+        }
+    },
+    {
+        "mediasoft_barcode": 111416101400801,
+        "product_name": "KETOZOLE100 G",
+        "dosage_form": "Soap",
+        "strength": "100 G",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "Ketoconazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 111416101400901,
+        "product_name": "PSORIALIN100 G",
+        "dosage_form": "Soap",
+        "strength": "100 G",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "MEDICATED SOAP"
+        }
+    },
+    {
+        "mediasoft_barcode": 5034593045006,
+        "product_name": "SAVOY SULPHUR SOAP100 G",
+        "dosage_form": "Soap",
+        "strength": "100 G",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "SULPHAR SOAP"
+        }
+    },
+    {
+        "mediasoft_barcode": 3282770112634,
+        "product_name": "AVENE CLEANANCE SPF 5050 ML",
+        "dosage_form": "SUNSCREEN",
+        "strength": "50 ML",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "SUN PROTECTION"
+        }
+    },
+    {
+        "mediasoft_barcode": 4015672108592,
+        "product_name": "OMRON DIGITAL PERSONAL SCALEHN 289",
+        "dosage_form": "SURGICAL",
+        "strength": "HN 289",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "WET SCALE"
+        }
+    },
+    {
+        "mediasoft_barcode": 144522851900201,
+        "product_name": "P-COSTENE1100+300+20+4 MG",
+        "dosage_form": "Tab",
+        "strength": "1100+300+20+4 MG",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "MYO INOSITOL, FOLIC ACID, V D3,D12"
+        }
+    },
+    {
+        "mediasoft_barcode": 3571940001206,
+        "product_name": "NOREVA SEBODIANE DS150 ML",
+        "dosage_form": "SHAMPOO",
+        "strength": "150 ML",
+        "brand": "ZAS DISTRIBUTION CO",
+        "manufacturer": "ZAS DISTRIBUTION CO",
+        "generic_name_info": {
+            "generic_name": "SHAMPOO"
+        }
+    },
+    {
+        "mediasoft_barcode": 148212600700101,
+        "product_name": "SINOCARE SAFE AQ SMARTCE0123",
+        "dosage_form": "SURGICAL",
+        "strength": "CE0123",
+        "brand": "TRANSCOM DITRIBUTION CO. LTD",
+        "manufacturer": "TRANSCOM DITRIBUTION CO. LTD",
+        "generic_name_info": {
+            "generic_name": "BLOOD GLUCOSE METER"
+        }
+    },
+    {
+        "mediasoft_barcode": 148212600800101,
+        "product_name": "SINOCARE SAFE AQSTRIP-25 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "STRIP-25 PCS",
+        "brand": "TRANSCOM DITRIBUTION CO. LTD",
+        "manufacturer": "TRANSCOM DITRIBUTION CO. LTD",
+        "generic_name_info": {
+            "generic_name": "TEST STRIP"
+        }
+    },
+    {
+        "mediasoft_barcode": 148212600900101,
+        "product_name": "MICROLIFE STANDARD -BPCE0044",
+        "dosage_form": "SURGICAL",
+        "strength": "CE0044",
+        "brand": "TRANSCOM DITRIBUTION CO. LTD",
+        "manufacturer": "TRANSCOM DITRIBUTION CO. LTD",
+        "generic_name_info": {
+            "generic_name": "BLOOD PRESSURE MACHINE"
+        }
+    },
+    {
+        "mediasoft_barcode": 148212601000201,
+        "product_name": "MICROLIFE BLOOD PRESSURE MONITOR WITH PAD20210309",
+        "dosage_form": "SURGICAL",
+        "strength": "20210309",
+        "brand": "TRANSCOM DITRIBUTION CO. LTD",
+        "manufacturer": "TRANSCOM DITRIBUTION CO. LTD",
+        "generic_name_info": {
+            "generic_name": "BLOOD PRESSURE MONITOR"
+        }
+    },
+    {
+        "mediasoft_barcode": 155511800105601,
+        "product_name": "CORAL CONDOMBLACK-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "BLACK-3 PCS",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 155522406103001,
+        "product_name": "SURU EXTENSION LINE200 CM",
+        "dosage_form": "SURGICAL",
+        "strength": "200 CM",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "MEDICAL EQUIPMENT"
+        }
+    },
+    {
+        "mediasoft_barcode": 155522408300501,
+        "product_name": "EUROCARE FACE MASK3 PLY DISPOSABLE",
+        "dosage_form": "SURGICAL",
+        "strength": "3 PLY  DISPOSABLE",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "3 LAYER MASK"
+        }
+    },
+    {
+        "mediasoft_barcode": 6971352287088,
+        "product_name": "YESO-MED FACE MASKMEDICAL FACE MASK",
+        "dosage_form": "SURGICAL",
+        "strength": "MEDICAL FACE MASK",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "FACE MASK"
+        }
+    },
+    {
+        "mediasoft_barcode": 155522411900301,
+        "product_name": "DISPOSABLE CHILD PROTECTIVE MASKCHILD MASK",
+        "dosage_form": "SURGICAL",
+        "strength": "CHILD MASK",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "FACE MASK"
+        }
+    },
+    {
+        "mediasoft_barcode": 155522734507101,
+        "product_name": "BIOTIN NATURES BOUNTY1000 MCG",
+        "dosage_form": "Tab",
+        "strength": "1000 MCG",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "FOOD SUPPLEMENT"
+        }
+    },
+    {
+        "mediasoft_barcode": 74312134302,
+        "product_name": "BIOTIN NATURES BOUNTY5000 MCG",
+        "dosage_form": "Tab",
+        "strength": "5000 MCG",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "FOOD SUPPLEMENT"
+        }
+    },
+    {
+        "mediasoft_barcode": 8854596002106,
+        "product_name": "SODIUM CHLORIDE300 MG POT",
+        "dosage_form": "Tab",
+        "strength": "300 MG POT",
+        "brand": "SAJEDA MEDICAL HALL",
+        "manufacturer": "SAJEDA MEDICAL HALL",
+        "generic_name_info": {
+            "generic_name": "SODIUM CHLORIDE"
+        }
+    },
+    {
+        "mediasoft_barcode": 6951740500203,
+        "product_name": "JUMPER PLUSE OXIMETERJPD 500D",
+        "dosage_form": "SURGICAL",
+        "strength": "JPD 500D",
+        "brand": "NABA HEALTHCARE BD",
+        "manufacturer": "NABA HEALTHCARE BD",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 6951740538374,
+        "product_name": "JUMPER PLUSE OXIMETERJPD-500G",
+        "dosage_form": "SURGICAL",
+        "strength": "JPD-500G",
+        "brand": "NABA HEALTHCARE BD",
+        "manufacturer": "NABA HEALTHCARE BD",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 156522407300102,
+        "product_name": "JUMPER FOREHEAD THERMOMETERJPD-FR301",
+        "dosage_form": "SURGICAL",
+        "strength": "JPD-FR301",
+        "brand": "NABA HEALTHCARE BD",
+        "manufacturer": "NABA HEALTHCARE BD",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 6934985738013,
+        "product_name": "SURGICAL MASKDYCROL-10 PCS PACK",
+        "dosage_form": "SURGICAL",
+        "strength": "DYCROL-10 PCS PACK",
+        "brand": "NABA HEALTHCARE BD",
+        "manufacturer": "NABA HEALTHCARE BD",
+        "generic_name_info": {
+            "generic_name": "3 LAYER MASK"
+        }
+    },
+    {
+        "mediasoft_barcode": 156522408300106,
+        "product_name": "SURGICAL MASKRMI-10 PCS POLY PACK",
+        "dosage_form": "SURGICAL",
+        "strength": "RMI-10 PCS POLY PACK",
+        "brand": "NABA HEALTHCARE BD",
+        "manufacturer": "NABA HEALTHCARE BD",
+        "generic_name_info": {
+            "generic_name": "3 LAYER MASK"
+        }
+    },
+    {
+        "mediasoft_barcode": 6920030300014,
+        "product_name": "SURGICAL MASKRMI-MULTI COLOR",
+        "dosage_form": "SURGICAL",
+        "strength": "RMI-MULTI COLOR",
+        "brand": "NABA HEALTHCARE BD",
+        "manufacturer": "NABA HEALTHCARE BD",
+        "generic_name_info": {
+            "generic_name": "3 LAYER MASK"
+        }
+    },
+    {
+        "mediasoft_barcode": 156911224401401,
+        "product_name": "ITRADER SB65 MG",
+        "dosage_form": "Cap",
+        "strength": "65MG",
+        "brand": "UNIMED UNIHEALTH PHARMACEUTICALS LTD",
+        "manufacturer": "UNIMED UNIHEALTH PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "Itraconazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 156911234200303,
+        "product_name": "DEMELON4.5 MG",
+        "dosage_form": "Cap",
+        "strength": "4.5MG",
+        "brand": "UNIMED UNIHEALTH PHARMACEUTICALS LTD",
+        "manufacturer": "UNIMED UNIHEALTH PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "Rivastigmine Tartrate"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103320077,
+        "product_name": "MAN FORCESUNNY-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "SUNNY-3 PCS",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103307627,
+        "product_name": "MAN FORCEGAME-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "GAME-3 PCS",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103330823,
+        "product_name": "MAN FORCESTRAWBERRY-10 N",
+        "dosage_form": "SURGICAL",
+        "strength": "STRAWBERRY-10 N",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103320084,
+        "product_name": "MAN FORCESUNNY EDITION",
+        "dosage_form": "SURGICAL",
+        "strength": "SUNNY EDITION",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103322514,
+        "product_name": "MAN FORCESTAMINA",
+        "dosage_form": "SURGICAL",
+        "strength": "STAMINA",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103306972,
+        "product_name": "MAN FORCESTRAWBERRY",
+        "dosage_form": "SURGICAL",
+        "strength": "STRAWBERRY",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 18904103320104,
+        "product_name": "MAN FORCEPREMIUM - 3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "PREMIUM - 3 PCS",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103309706,
+        "product_name": "MAN FORCELITCHI-10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "LITCHI-10 PCS",
+        "brand": "ICON DISTRIBUTION LTD.",
+        "manufacturer": "ICON DISTRIBUTION LTD.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 159017204900102,
+        "product_name": "UV NILSERUM-50 ML",
+        "dosage_form": "Serum",
+        "strength": "50 ML",
+        "brand": "MAXCARE INTERNATION LIMITED",
+        "manufacturer": "MAXCARE INTERNATION LIMITED",
+        "generic_name_info": {
+            "generic_name": "SUNSCREEN"
+        }
+    },
+    {
+        "mediasoft_barcode": 159021202605702,
+        "product_name": "D-NIL PLUS100 GM",
+        "dosage_form": "SHAMPOO",
+        "strength": "100 GM",
+        "brand": "MAXCARE INTERNATION LIMITED",
+        "manufacturer": "MAXCARE INTERNATION LIMITED",
+        "generic_name_info": {
+            "generic_name": "SHAMPOO"
+        }
+    },
+    {
+        "mediasoft_barcode": 159023046700101,
+        "product_name": "LUMINOUS XY FACIAL SERUMREDUCE WRIN & DARK SPOT-50 ML",
+        "dosage_form": "Serum",
+        "strength": "REDUCE WRIN & DARK SPOT-50 ML",
+        "brand": "MAXCARE INTERNATION LIMITED",
+        "manufacturer": "MAXCARE INTERNATION LIMITED",
+        "generic_name_info": {
+            "generic_name": "FACIAL SERUM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8903424143068,
+        "product_name": "HOT&COLD GEL PACK - RBCULTRA AT-0043",
+        "dosage_form": "SURGICAL",
+        "strength": "ULTRA AT-0043",
+        "brand": "VERSATILE PHARMA & SURGICAL.",
+        "manufacturer": "VERSATILE PHARMA & SURGICAL.",
+        "generic_name_info": {
+            "generic_name": "GEL"
+        }
+    },
+    {
+        "mediasoft_barcode": 159515817700401,
+        "product_name": "OVENOX 4000 ANTI-XA IU/0.4 ML40 ML/04 ML",
+        "dosage_form": "Injection",
+        "strength": "40 ML/04 ML",
+        "brand": "CARE BOX",
+        "manufacturer": "CARE BOX",
+        "generic_name_info": {
+            "generic_name": "Enoxaparin Sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 658342004608,
+        "product_name": "SWEAT SLIM BELTPLUS-XXL",
+        "dosage_form": "SURGICAL",
+        "strength": "PLUS-XXL",
+        "brand": "CARE BOX",
+        "manufacturer": "CARE BOX",
+        "generic_name_info": {
+            "generic_name": "MEDICAL EQUIPMENT"
+        }
+    },
+    {
+        "mediasoft_barcode": 159522408800701,
+        "product_name": "CHEAST LIST1 GM",
+        "dosage_form": "SURGICAL",
+        "strength": "1 GM",
+        "brand": "CARE BOX",
+        "manufacturer": "CARE BOX",
+        "generic_name_info": {
+            "generic_name": "BANDAGE"
+        }
+    },
+    {
+        "mediasoft_barcode": 4987176077059,
+        "product_name": "VICKS BABYRUB25 ML",
+        "dosage_form": "BABY RUB",
+        "strength": "25 ML",
+        "brand": "RIPON TRADERS",
+        "manufacturer": "RIPON TRADERS",
+        "generic_name_info": {
+            "generic_name": "BABY RUB"
+        }
+    },
+    {
+        "mediasoft_barcode": 4987176168399,
+        "product_name": "VICKS BABYRUB50 ML",
+        "dosage_form": "BABY RUB",
+        "strength": "50 ML",
+        "brand": "NAHAR ENTERPRISE",
+        "manufacturer": "NAHAR ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "BABY RUB"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396704706,
+        "product_name": "DUREX CONDOMEXTRA RIBBED - 3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "EXTRA RIBBED - 3 PCS",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396705109,
+        "product_name": "DUREX CONDOMEXTRA DOTS- 3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "EXTRA DOTS- 3 PCS",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396704607,
+        "product_name": "DUREX CONDOMEXTRA RIBBED-10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "EXTRA RIBBED-10 PCS",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904068501290,
+        "product_name": "MOODS CONDOMSCHOCO-12 DOTTED",
+        "dosage_form": "SURGICAL",
+        "strength": "CHOCO-12 DOTTED",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483364345,
+        "product_name": "DUREX PLAYSENSITIVE - 50 ML",
+        "dosage_form": "SURGICAL",
+        "strength": "SENSITIVE - 50 ML",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "GEL"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296016961,
+        "product_name": "VOLINI GEL50 GM",
+        "dosage_form": "GEL",
+        "strength": "50 GM",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296016831,
+        "product_name": "VOLINI GEL30 GM",
+        "dosage_form": "GEl",
+        "strength": "30 GM",
+        "brand": "RED ROSE SHIKDAR ENTERPRISE.",
+        "manufacturer": "RED ROSE SHIKDAR ENTERPRISE.",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine"
+        }
+    },
+    {
+        "mediasoft_barcode": 100110006500301,
+        "product_name": "ESOMEP",
+        "dosage_form": "Tab",
+        "strength": "20 MG",
+        "brand": "ACI LIMITED",
+        "manufacturer": "ACI LIMITED",
+        "generic_name_info": {
+            "generic_name": "ESOMEPRAZOLE"
+        }
+    },
+    {
+        "mediasoft_barcode": 100922855100101,
+        "product_name": "IMEGLI",
+        "dosage_form": "Tab",
+        "strength": "500 MG",
+        "brand": "ACME LABORATORIES LTD.",
+        "manufacturer": "ACME LABORATORIES LTD.",
+        "generic_name_info": {
+            "generic_name": "IMEGLIMIN HYDROCHLORIDE"
+        }
+    },
+    {
+        "mediasoft_barcode": 106412114300202,
+        "product_name": "TROPICAM 1%",
+        "dosage_form": "Eye Drop",
+        "strength": "5ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "TROPICAMIDE"
+        }
+    },
+    {
+        "mediasoft_barcode": 106413202800201,
+        "product_name": "ARODIN",
+        "dosage_form": "Solution",
+        "strength": "100ML",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "Povidone Iodine"
+        }
+    },
+    {
+        "mediasoft_barcode": 106410026601402,
+        "product_name": "ARISTO GOLD",
+        "dosage_form": "Tab",
+        "strength": "Pot",
+        "brand": "ARISTOPHARMA LTD",
+        "manufacturer": "ARISTOPHARMA LTD",
+        "generic_name_info": {
+            "generic_name": "MULTIVITAMIN + MULTIMINERALS"
+        }
+    },
+    {
+        "mediasoft_barcode": 100410500700501,
+        "product_name": "BEXITROL F BEXICAP",
+        "dosage_form": "Inhaler",
+        "strength": "50/250 BEXICAP",
+        "brand": "BEXIMCO PHARMACEUTICALS LTD",
+        "manufacturer": "BEXIMCO PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "SALMETEROL + FLUTICASONE"
+        }
+    },
+    {
+        "mediasoft_barcode": 100412500900101,
+        "product_name": "ARLIN",
+        "dosage_form": "IV INFUSION",
+        "strength": "1",
+        "brand": "BEXIMCO PHARMACEUTICALS LTD",
+        "manufacturer": "BEXIMCO PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "LINEZOLID"
+        }
+    },
+    {
+        "mediasoft_barcode": 104510101101502,
+        "product_name": "PRONEX",
+        "dosage_form": "Cap",
+        "strength": "40 MG",
+        "brand": "DRUG INTERNATIONAL LIMITED",
+        "manufacturer": "DRUG INTERNATIONAL LIMITED",
+        "generic_name_info": {
+            "generic_name": "ESOMEPRAZOLE"
+        }
+    },
+    {
+        "mediasoft_barcode": 110711242800401,
+        "product_name": "DSEC-",
+        "dosage_form": "Cap",
+        "strength": "30 MG",
+        "brand": "DRUG INTERNATIONAL LIMITED",
+        "manufacturer": "DRUG INTERNATIONAL LIMITED",
+        "generic_name_info": {
+            "generic_name": "Dexlansoprazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 111412601600102,
+        "product_name": "PLUSMED PISTON COMPRESSOR NEBULIZER",
+        "dosage_form": "SURGICAL",
+        "strength": "BR-CN168",
+        "brand": "FAHAT TRADE INTERNATIONAL",
+        "manufacturer": "FAHAT TRADE INTERNATIONAL",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 109012201600201,
+        "product_name": "METHASOL-N",
+        "dosage_form": "Eye Ointment",
+        "strength": "5 GM",
+        "brand": "GACO PHARMACEUTICALS",
+        "manufacturer": "GACO PHARMACEUTICALS",
+        "generic_name_info": {
+            "generic_name": "Betamethasone + Neomycin Sulphate"
+        }
+    },
+    {
+        "mediasoft_barcode": 109011305400101,
+        "product_name": "METHOVATE-N",
+        "dosage_form": "Ointment",
+        "strength": "5 GM",
+        "brand": "GACO PHARMACEUTICALS",
+        "manufacturer": "GACO PHARMACEUTICALS",
+        "generic_name_info": {
+            "generic_name": "Betamethasone + Neomycin Sulphate"
+        }
+    },
+    {
+        "mediasoft_barcode": 106110205100101,
+        "product_name": "CUTISONE",
+        "dosage_form": "Cream",
+        "strength": "10 G",
+        "brand": "GENERAL PHARMACEUTICALS LTD.",
+        "manufacturer": "GENERAL PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "Fluticasone Propionate"
+        }
+    },
+    {
+        "mediasoft_barcode": 104910015901001,
+        "product_name": "EMISTAT",
+        "dosage_form": "Tab",
+        "strength": "4 MG",
+        "brand": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "HEALTHCARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "ONDANSETRON"
+        }
+    },
+    {
+        "mediasoft_barcode": 117122707103801,
+        "product_name": "COLOSTAT",
+        "dosage_form": "Tab",
+        "strength": "20 MG",
+        "brand": "IBN SINA PHARMACEUTICALS IND. LTD",
+        "manufacturer": "IBN SINA PHARMACEUTICALS IND. LTD",
+        "generic_name_info": {
+            "generic_name": "ATORVASTATIN"
+        }
+    },
+    {
+        "mediasoft_barcode": 102118400248304,
+        "product_name": "DISPOSABLE SYRINGE",
+        "dosage_form": "SURGICAL",
+        "strength": "50 ML",
+        "brand": "JMI SYRINGES&MEDICAL DEVICES",
+        "manufacturer": "JMI SYRINGES&MEDICAL DEVICES",
+        "generic_name_info": {
+            "generic_name": "SYRINGE"
+        }
+    },
+    {
+        "mediasoft_barcode": 111111412200301,
+        "product_name": "VITAMIN D3 BON",
+        "dosage_form": "Injection",
+        "strength": "2000 IU",
+        "brand": "MAISHA HEALTHCARE",
+        "manufacturer": "MAISHA HEALTHCARE",
+        "generic_name_info": {
+            "generic_name": "VITAMIN D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 103312104100101,
+        "product_name": "AQUAFRESH",
+        "dosage_form": "Eye Drop",
+        "strength": "10 ML",
+        "brand": "POPULAR PHARMACEUTICALS LIMITED",
+        "manufacturer": "POPULAR PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Carboxymethylcellulose Sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 103312105100801,
+        "product_name": "ORBIDEX T",
+        "dosage_form": "Eye Drop",
+        "strength": "5 ML",
+        "brand": "POPULAR PHARMACEUTICALS LIMITED",
+        "manufacturer": "POPULAR PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Dexamethasone + Tobramycin"
+        }
+    },
+    {
+        "mediasoft_barcode": 130813600500201,
+        "product_name": "LOTENOL",
+        "dosage_form": "Eye Gel",
+        "strength": "5 ML",
+        "brand": "POPULAR PHARMACEUTICALS LIMITED",
+        "manufacturer": "POPULAR PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Loteprednol Etabonate"
+        }
+    },
+    {
+        "mediasoft_barcode": 100813207700101,
+        "product_name": "VIODIN 10%",
+        "dosage_form": "Solution",
+        "strength": "100 ML",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Povidone Iodine"
+        }
+    },
+    {
+        "mediasoft_barcode": 100810007400103,
+        "product_name": "COMET",
+        "dosage_form": "Tab",
+        "strength": "1 GM",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "METFORMIN"
+        }
+    },
+    {
+        "mediasoft_barcode": 137922784300601,
+        "product_name": "FRABEX",
+        "dosage_form": "Tab",
+        "strength": "500 MG",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "TRANEXAMIC ACID"
+        }
+    },
+    {
+        "mediasoft_barcode": 101810206200201,
+        "product_name": "XENODERM",
+        "dosage_form": "Cream",
+        "strength": "30G",
+        "brand": "SQUARE PHARMACEUTICALS LIMITED",
+        "manufacturer": "SQUARE PHARMACEUTICALS LIMITED",
+        "generic_name_info": {
+            "generic_name": "Clobetasol Propionate + Neomycin Sulphate + Nystatin"
+        }
+    },
+    {
+        "mediasoft_barcode": 101810500701002,
+        "product_name": "PROTIDE HFA",
+        "dosage_form": "Inhaler",
+        "strength": "25/250",
+        "brand": "UNIMED&UNIHEALTH MFG.LTD",
+        "manufacturer": "UNIMED&UNIHEALTH MFG.LTD",
+        "generic_name_info": {
+            "generic_name": "SALMETEROL + FLUTICASONE"
+        }
+    },
+    {
+        "mediasoft_barcode": 101810911200101,
+        "product_name": "CITRA-K",
+        "dosage_form": "Syrup",
+        "strength": "200 ML",
+        "brand": "UNIMED&UNIHEALTH MFG.LTD",
+        "manufacturer": "UNIMED&UNIHEALTH MFG.LTD",
+        "generic_name_info": {
+            "generic_name": "POTASSIUM CITRATE AND CITRIC ACID"
+        }
+    },
+    {
+        "mediasoft_barcode": 101810033600301,
+        "product_name": "CO-DOPA",
+        "dosage_form": "Tab",
+        "strength": "10 MG+100 MG",
+        "brand": "UNIMED&UNIHEALTH MFG.LTD",
+        "manufacturer": "UNIMED&UNIHEALTH MFG.LTD",
+        "generic_name_info": {
+            "generic_name": "Levodopa + Carbidopa"
+        }
+    },
+    {
+        "mediasoft_barcode": 8850007814214,
+        "product_name": "LISTERINE ORIGINAL250 ML",
+        "dosage_form": "MOUTH WASH",
+        "strength": "250ML",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "Menthol + Thymol + Eucalyptol + Methyl Salicylate"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007130820,
+        "product_name": "SKORE CONDOMSSTRAWBERRY 10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "STRAWBERRY 10 PCS",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007131285,
+        "product_name": "SKORE CONDOMSCHERRY 10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "CHERRY 10 PCS",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007130967,
+        "product_name": "SKORE CONDOMSSHADES 10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "SHADES 10 PCS",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007131308,
+        "product_name": "SKORE CONDOMSPINA COLADA-10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "PINA COLADA-10 PCS",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396704201,
+        "product_name": "DUREX CONDOMAIR-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "AIR-3 PCS",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396704508,
+        "product_name": "DUREX CONDOMEXTRA TIME-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "EXTRA TIME-3 PCS",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396387169,
+        "product_name": "DUREX CONDOMINVISIBLE 10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "INVISIBLE 10 PCS",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483432846,
+        "product_name": "DUREX INTENSE VIBE RING1 PCS PACK",
+        "dosage_form": "SURGICAL",
+        "strength": "1 PCS PACK",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906000420201,
+        "product_name": "BURNOL CRAM10 GM",
+        "dosage_form": "Cream",
+        "strength": "10 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "Silver Sulfadiazine"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906132696598,
+        "product_name": "BURNOL CRAM15 GM",
+        "dosage_form": "Cream",
+        "strength": "15GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "Silver Sulfadiazine"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901177800221,
+        "product_name": "RING GUARD CREAM12 GM",
+        "dosage_form": "Cream",
+        "strength": "12 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "clotrimazole"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901177103605,
+        "product_name": "ITCH GUARD+12 GM",
+        "dosage_form": "Cream",
+        "strength": "12 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": NaN
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396389460,
+        "product_name": "MOOVE20 GM",
+        "dosage_form": "Cream",
+        "strength": "20 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "PAIN RELIFE SPCIALIST"
+        }
+    },
+    {
+        "mediasoft_barcode": 9556111992440,
+        "product_name": "DUREX PLAYH2O-50 ML",
+        "dosage_form": "SURGICAL",
+        "strength": null,
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901138505578,
+        "product_name": "HIMALAYA HIMCOLIN",
+        "dosage_form": "Gel",
+        "strength": "30 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "GEL"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296013939,
+        "product_name": "VOLINI GEL",
+        "dosage_form": "Gel",
+        "strength": "15 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "PAIN RELIEF"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296026793,
+        "product_name": "VOLINI GEL",
+        "dosage_form": "Gel",
+        "strength": "75 GM",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "PAIN RELIEF"
+        }
+    },
+    {
+        "mediasoft_barcode": 4987176168405,
+        "product_name": "VICKS BABYRUB",
+        "dosage_form": "LIQUID",
+        "strength": "25 ML",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "LIQUID"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904026607453,
+        "product_name": "I-CAN",
+        "dosage_form": "PREGNANCY TEST",
+        "strength": "PIRAMAL",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "PREGNANCY TEST"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901148251465,
+        "product_name": "PRACTIN SYRUP",
+        "dosage_form": "Syrup",
+        "strength": "200 ML",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "Syrup"
+        }
+    },
+    {
+        "mediasoft_barcode": 154722775201701,
+        "product_name": "MANFORCE",
+        "dosage_form": "Tab",
+        "strength": "SILDENAFIL",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "100 MG"
+        }
+    },
+    {
+        "mediasoft_barcode": 681131749336,
+        "product_name": "IRON SPRING VALLEY",
+        "dosage_form": "Tab",
+        "strength": "65 MG+ 325 MG",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "DIETARY SUPPLEMENT"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483158364,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "FETHERLITE-12 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396704300,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "AIR-10 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396704805,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "EXTRA THIN-10 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483151648,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "KINGTEX-3 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 5010232955233,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "PERFORMA-3 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8850163000100,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "FETHERLITE-3 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483234198,
+        "product_name": "DUREX CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "PLEASUREMAX-3 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 9556564010234,
+        "product_name": "ULTRA CONDOM",
+        "dosage_form": "SURGICAL",
+        "strength": "VANILLA-12 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 3401564695546,
+        "product_name": "BIODERMA CICABIO CREAM",
+        "dosage_form": "Cream",
+        "strength": "SPF-50 +/30 ML",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "SUN BLOCK CREAM"
+        }
+    },
+    {
+        "mediasoft_barcode": 7613427022765,
+        "product_name": "ONETOUCH SELECT",
+        "dosage_form": "SURGICAL",
+        "strength": "25 STRIP",
+        "brand": "MF CONSUMERS LTD",
+        "manufacturer": "MF CONSUMERS LTD",
+        "generic_name_info": {
+            "generic_name": "Blood Glucose Test Strips"
+        }
+    },
+    {
+        "mediasoft_barcode": 7613427016603,
+        "product_name": "ONETOUCH ULTRA",
+        "dosage_form": "SURGICAL",
+        "strength": "25 STRIP",
+        "brand": "MF CONSUMERS LTD",
+        "manufacturer": "MF CONSUMERS LTD",
+        "generic_name_info": {
+            "generic_name": "Blood Glucose Test Strips"
+        }
+    },
+    {
+        "mediasoft_barcode": 7613427022970,
+        "product_name": "ONETOUCH ULTRA",
+        "dosage_form": "SURGICAL",
+        "strength": "50 STRIPS",
+        "brand": "MF CONSUMERS LTD",
+        "manufacturer": "MF CONSUMERS LTD",
+        "generic_name_info": {
+            "generic_name": "Blood Glucose Test Strips"
+        }
+    },
+    {
+        "mediasoft_barcode": 138218400299401,
+        "product_name": "ONE TOUCH SELECT STRIP",
+        "dosage_form": "SURGICAL",
+        "strength": "25  Strips",
+        "brand": "MF CONSUMERS LTD",
+        "manufacturer": "MF CONSUMERS LTD",
+        "generic_name_info": {
+            "generic_name": "Blood Glucose Test Strips"
+        }
+    },
+    {
+        "mediasoft_barcode": 138218400299402,
+        "product_name": "ONE TOUCH SELECT STRIP ",
+        "dosage_form": "SURGICAL",
+        "strength": "25  Strips",
+        "brand": "MF CONSUMERS LTD",
+        "manufacturer": "MF CONSUMERS LTD",
+        "generic_name_info": {
+            "generic_name": "Blood Glucose Test Strips"
+        }
+    },
+    {
+        "mediasoft_barcode": 110610214000201,
+        "product_name": "OBRIL",
+        "dosage_form": "Cream",
+        "strength": "20 GM",
+        "brand": "MOLE TRADING",
+        "manufacturer": "MOLE TRADING",
+        "generic_name_info": {
+            "generic_name": "Tacrolimus topical"
+        }
+    },
+    {
+        "mediasoft_barcode": 119710136100101,
+        "product_name": "RIGENFORTE",
+        "dosage_form": "Capsule",
+        "strength": null,
+        "brand": "PHARMATECH CORPORATION",
+        "manufacturer": "PHARMATECH CORPORATION",
+        "generic_name_info": {
+            "generic_name": "Biotin, Zinc, Amino Acids, and Multivitamin Supplement"
+        }
+    },
+    {
+        "mediasoft_barcode": 142312105908601,
+        "product_name": "NOVOPHANE NAIL CREAM",
+        "dosage_form": "Cream",
+        "strength": "15 ML",
+        "brand": "UNIMED LIMITED",
+        "manufacturer": "UNIMED LIMITED",
+        "generic_name_info": {
+            "generic_name": "Biotin, Silicon, and Sulfur Amino Acids"
+        }
+    },
+    {
+        "mediasoft_barcode": 3760095250205,
+        "product_name": "ACM DEPIWHITE EYE CONTOUR GEL",
+        "dosage_form": "Gel",
+        "strength": "15 ML",
+        "brand": "UNIMED LIMITED",
+        "manufacturer": "UNIMED LIMITED",
+        "generic_name_info": {
+            "generic_name": "Lightening Agents, Peptides, and Moisturizers"
+        }
+    },
+    {
+        "mediasoft_barcode": 111918400203601,
+        "product_name": "BORIC ACID",
+        "dosage_form": "SURGICAL",
+        "strength": "100 GM",
+        "brand": "CENTRAL SURGICAL",
+        "manufacturer": "CENTRAL SURGICAL",
+        "generic_name_info": {
+            "generic_name": "Hydrogen borate, orthoboric acid"
+        }
+    },
+    {
+        "mediasoft_barcode": 111918402300201,
+        "product_name": "Smart Care Underpad",
+        "dosage_form": "SURGICAL",
+        "strength": "60 cm Ã— 90 cm",
+        "brand": "CENTRAL SURGICAL",
+        "manufacturer": "CENTRAL SURGICAL",
+        "generic_name_info": {
+            "generic_name": "Underpad"
+        }
+    },
+    {
+        "mediasoft_barcode": 106110052400102,
+        "product_name": "CADMIN",
+        "dosage_form": "Tablet",
+        "strength": "500+200 IU",
+        "brand": "GENERAL PHARMACEUTICALS LTD.",
+        "manufacturer": "GENERAL PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "Calcium Carbonate + Vitaminâ€¯Dâ‚ƒ"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901216405998,
+        "product_name": "KamaSutra Dotted Condoms-Chocolate",
+        "dosage_form": "Condoms",
+        "strength": "3 Pcs (Per Pack)",
+        "brand": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "manufacturer": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901216100121,
+        "product_name": "KamaSutra Dotted Condoms",
+        "dosage_form": "Condoms",
+        "strength": "3 Pcs (Per Pack)",
+        "brand": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "manufacturer": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901216406919,
+        "product_name": "KamaSutra Dotted Condoms-MANGO",
+        "dosage_form": "Condoms",
+        "strength": "3 Pcs (Per Pack)",
+        "brand": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "manufacturer": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901216406001,
+        "product_name": "KamaSutra Dotted Condoms-STRAWBERRY",
+        "dosage_form": "Condoms",
+        "strength": "3 Pcs (Per Pack)",
+        "brand": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "manufacturer": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901216405691,
+        "product_name": "KamaSutra Dotted Condoms-SUPERTHIN",
+        "dosage_form": "Condoms",
+        "strength": "3 Pcs (Per Pack)",
+        "brand": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "manufacturer": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 124310139600101,
+        "product_name": "SUPER GOLD KOSTURI",
+        "dosage_form": "Capsule",
+        "strength": null,
+        "brand": "MODERN FODD LTD",
+        "manufacturer": "MODERN FODD LTD",
+        "generic_name_info": {
+            "generic_name": "Herbal Ayurvedic Vitality Supplement"
+        }
+    },
+    {
+        "mediasoft_barcode": 128112104700201,
+        "product_name": "DERMOVA",
+        "dosage_form": "Cream",
+        "strength": "10 gm",
+        "brand": "NIPRO JMI PHARMA LIMITED",
+        "manufacturer": "NIPRO JMI PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Clobetasol Propionate 0.05% (Topical Corticosteroid)"
+        }
+    },
+    {
+        "mediasoft_barcode": 129222731301301,
+        "product_name": "FEBUXIT",
+        "dosage_form": "Tablet",
+        "strength": "40 GM",
+        "brand": "OPSONIN PHARMA LIMITED",
+        "manufacturer": "OPSONIN PHARMA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Febuxostat"
+        }
+    },
+    {
+        "mediasoft_barcode": 114015700202401,
+        "product_name": "NP-TAR",
+        "dosage_form": "SHAMPOO",
+        "strength": "150ml",
+        "brand": "S.D TRADING CORPORATION",
+        "manufacturer": "S.D TRADING CORPORATION",
+        "generic_name_info": {
+            "generic_name": "oal tar (Â± salicylic acid)"
+        }
+    },
+    {
+        "mediasoft_barcode": 114016100206001,
+        "product_name": "Derma Baby Soap",
+        "dosage_form": "SOAP",
+        "strength": "75 GM",
+        "brand": "S.D TRADING CORPORATION",
+        "manufacturer": "S.D TRADING CORPORATION",
+        "generic_name_info": {
+            "generic_name": "Mild & moisturising baby cleansing bar"
+        }
+    },
+    {
+        "mediasoft_barcode": 135412114200601,
+        "product_name": "LUZOL CREAM",
+        "dosage_form": "Cream",
+        "strength": "30 GM",
+        "brand": "SANOFI BANGLADESH LTD",
+        "manufacturer": "SANOFI BANGLADESH LTD",
+        "generic_name_info": {
+            "generic_name": "Luliconazole at 1% w/w"
+        }
+    },
+    {
+        "mediasoft_barcode": 106810906200201,
+        "product_name": "FLAGYL",
+        "dosage_form": "Syrup",
+        "strength": "60 ML",
+        "brand": "SANOFI BANGLADESH LTD",
+        "manufacturer": "SANOFI BANGLADESH LTD",
+        "generic_name_info": {
+            "generic_name": "METRONIDAZOLE"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904103307634,
+        "product_name": "Manforce Game",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396705000,
+        "product_name": "Durex Extra Dots",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396388425,
+        "product_name": "Durex Extra Thin - Bubblegum",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396388487,
+        "product_name": "Durex Extra Thin - Intense Chocolate",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396388463,
+        "product_name": "Durex Extra Thin - Wild Strawberry",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396388470,
+        "product_name": "Durex Extra Thin - Chocolate",
+        "dosage_form": "Condoms",
+        "strength": "3 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904068505816,
+        "product_name": "Moods  All Night Extended Time",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007130844,
+        "product_name": "Skore Banana",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ADNAN ENTERPRISE",
+        "manufacturer": "ADNAN ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Flavoured Dotted Latex Condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901177100505,
+        "product_name": "Moov Fast/Rapid Relief Cream",
+        "dosage_form": "Cream",
+        "strength": "50 GM",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "diclofenac sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901177101014,
+        "product_name": "Moov Fast/Rapid Relief Cream",
+        "dosage_form": "Cream",
+        "strength": "100 GM",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "diclofenac sodium"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901396389705,
+        "product_name": "Moov Pain Relief Spray",
+        "dosage_form": "Spray",
+        "strength": "35 GM",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "Wintergreen, Menthol, Eucalyptus, Turpentine, Cinnamon oils"
+        }
+    },
+    {
+        "mediasoft_barcode": 8006540139592,
+        "product_name": "Vicks VapoRub",
+        "dosage_form": "CREAM",
+        "strength": "100 GM",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "Camphor (synthetic), Eucalyptus oil, and Menthol ointment"
+        }
+    },
+    {
+        "mediasoft_barcode": 8006540139530,
+        "product_name": "Vicks VapoRub",
+        "dosage_form": "CREAM",
+        "strength": "50 GM",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "Camphor (synthetic), Eucalyptus oil, and Menthol ointment"
+        }
+    },
+    {
+        "mediasoft_barcode": 5052197037678,
+        "product_name": "Durex KY Jelly Personal Lubricant",
+        "dosage_form": "lubricating jelly",
+        "strength": "100 GM",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "waterâ€‘based lubricating jelly"
+        }
+    },
+    {
+        "mediasoft_barcode": 8850007814177,
+        "product_name": "Listerine Cool Mint Mouthwash",
+        "dosage_form": "MOUTH WASH",
+        "strength": "100 ML",
+        "brand": "J.S TRADING",
+        "manufacturer": "J.S TRADING",
+        "generic_name_info": {
+            "generic_name": "menthol, thymol, eucalyptol, and methyl salicylate"
+        }
+    },
+    {
+        "mediasoft_barcode": 159013902000101,
+        "product_name": "Rejuglow Skin Rejuvenating Face Wash",
+        "dosage_form": "Face Wash",
+        "strength": "100 ML",
+        "brand": "MAXCARE INTERNATION LIMITED",
+        "manufacturer": "MAXCARE INTERNATION LIMITED",
+        "generic_name_info": {
+            "generic_name": "Glycolic acid + Salicylic acid + Aloe vera + Vitamin E + Witch hazel"
+        }
+    },
+    {
+        "mediasoft_barcode": 158211227100201,
+        "product_name": "BLISS",
+        "dosage_form": "Capsule",
+        "strength": "140 mg",
+        "brand": "PURNAVA LIMITED",
+        "manufacturer": "PURNAVA LIMITED",
+        "generic_name_info": {
+            "generic_name": "Standardized Silymarin (Milk thistle)"
+        }
+    },
+    {
+        "mediasoft_barcode": 5011417576922,
+        "product_name": "Durex Play Warming Lubricant Gel",
+        "dosage_form": "lubricating jelly",
+        "strength": "100 mL bottles",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Water-based personal lubricant gel"
+        }
+    },
+    {
+        "mediasoft_barcode": 8992725910202,
+        "product_name": "Listerine Cool Mint Mouthwash",
+        "dosage_form": "MOUTH WASH",
+        "strength": "500 ML",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "menthol, thymol, eucalyptol, and methyl salicylate"
+        }
+    },
+    {
+        "mediasoft_barcode": 681131087117,
+        "product_name": "Magnesium 250 mg",
+        "dosage_form": "Tablet",
+        "strength": "250 mg",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "magnesium supplement"
+        }
+    },
+    {
+        "mediasoft_barcode": 155322734502203,
+        "product_name": "Magnesium 500 mg",
+        "dosage_form": "Tablet",
+        "strength": "500 mg",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "magnesium supplement"
+        }
+    },
+    {
+        "mediasoft_barcode": 9556108211349,
+        "product_name": "Strepsils Cool Lozenges",
+        "dosage_form": "Lozenges",
+        "strength": "1 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "Dichlorobenzyl Alcohol"
+        }
+    },
+    {
+        "mediasoft_barcode": 9556108211356,
+        "product_name": "Strepsils Orange Lozenges",
+        "dosage_form": "Lozenges",
+        "strength": "1 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "ASCORBIC ACID + SODIUM ASCOBET=VITAMIN -C"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007130936,
+        "product_name": "Skore Not Out Condoms",
+        "dosage_form": "Condoms",
+        "strength": "10 pcs",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "Climax Delay Dotted Condom"
+        }
+    },
+    {
+        "mediasoft_barcode": 681131071642,
+        "product_name": "Spring Valley Folate",
+        "dosage_form": "Tablet",
+        "strength": "1333 MCG+800 MCG",
+        "brand": "Spring Valley",
+        "manufacturer": "Spring Valley",
+        "generic_name_info": {
+            "generic_name": "Folic acid (synthetic form of vitamin Bâ‚‰) Nutricity.com.au+12"
+        }
+    },
+    {
+        "mediasoft_barcode": 154712124200201,
+        "product_name": "Photoderm Max Cream SPF 50+",
+        "dosage_form": "Cream",
+        "strength": "40 ml",
+        "brand": "Photoderm",
+        "manufacturer": "Photoderm",
+        "generic_name_info": {
+            "generic_name": "Richer, non-greasy creamy finish"
+        }
+    },
+    {
+        "mediasoft_barcode": 154712126100101,
+        "product_name": "Vicks VapoRub",
+        "dosage_form": "Cream",
+        "strength": "25 ML",
+        "brand": "Vicks",
+        "manufacturer": "Vicks",
+        "generic_name_info": {
+            "generic_name": "Camphor + Menthol + Eucalyptus oil + Thymol + Nutmeg oil + Turpentine oil in petroleum jelly"
+        }
+    },
+    {
+        "mediasoft_barcode": 4987176191199,
+        "product_name": "Vicks VapoRub",
+        "dosage_form": "Cream",
+        "strength": "50 ML",
+        "brand": "Vicks",
+        "manufacturer": "Vicks",
+        "generic_name_info": {
+            "generic_name": "Camphor + Menthol + Eucalyptus oil + Thymol + Nutmeg oil + Turpentine oil in petroleum jelly"
+        }
+    },
+    {
+        "mediasoft_barcode": 154714403410401,
+        "product_name": "CLINIQUE GEL",
+        "dosage_form": "Gel",
+        "strength": "125 ML",
+        "brand": "CLINIQUE",
+        "manufacturer": "CLINIQUE",
+        "generic_name_info": {
+            "generic_name": "Humectants & Moisture-Boosters"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483218600,
+        "product_name": "Durex Play Tingling Lubricant Gel",
+        "dosage_form": "Lubricant Gel",
+        "strength": "50 ML",
+        "brand": "Durex",
+        "manufacturer": "Durex",
+        "generic_name_info": {
+            "generic_name": "Water-based personal lubricant gel"
+        }
+    },
+    {
+        "mediasoft_barcode": 5997321773629,
+        "product_name": "Durex Play Sensual Massage 2â€‘inâ€‘1 Lubricant Gel with Ylang Ylang",
+        "dosage_form": "Lubricant Gel",
+        "strength": "200 ML",
+        "brand": "Durex",
+        "manufacturer": "Durex",
+        "generic_name_info": {
+            "generic_name": "Water-based personal lubricant gel"
+        }
+    },
+    {
+        "mediasoft_barcode": 22600926207,
+        "product_name": "Trojan Ultra Thin Condoms",
+        "dosage_form": "Condoms",
+        "strength": "3 PCS",
+        "brand": "TROJAN",
+        "manufacturer": "TROJAN",
+        "generic_name_info": {
+            "generic_name": "Ultra-thin lubricated latex condoms"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296067307,
+        "product_name": "Volini Spray",
+        "dosage_form": "Spray",
+        "strength": "40 GM",
+        "brand": "VOLINI",
+        "manufacturer": "VOLINI",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine + Methyl salicylate + Menthol + Virgin linseed oil"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296038567,
+        "product_name": "Volini Spray",
+        "dosage_form": "Spray",
+        "strength": "60 gm",
+        "brand": "VOLINI",
+        "manufacturer": "VOLINI",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine + Methyl salicylate + Menthol + Virgin linseed oil"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901296026649,
+        "product_name": "Volini Spray",
+        "dosage_form": "Spray",
+        "strength": "100 gm",
+        "brand": "VOLINI",
+        "manufacturer": "VOLINI",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine + Methyl salicylate + Menthol + Virgin linseed oil"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901177101502,
+        "product_name": "MOOV SPRAY",
+        "dosage_form": "Spray",
+        "strength": "150 ML",
+        "brand": "Moov",
+        "manufacturer": "Moov",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine + Methyl salicylate + Menthol + Virgin linseed oil"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901177101519,
+        "product_name": "MOOV SPRAY",
+        "dosage_form": "Spray",
+        "strength": "80 gm",
+        "brand": "Moov",
+        "manufacturer": "Moov",
+        "generic_name_info": {
+            "generic_name": "Diclofenac diethylamine + Methyl salicylate + Menthol + Virgin linseed oil"
+        }
+    },
+    {
+        "mediasoft_barcode": 154722734507201,
+        "product_name": "Natureâ€™s Bounty Vitamin B-12",
+        "dosage_form": "Tablet",
+        "strength": "1000 MCG / 100 PCS",
+        "brand": "NATURES BOUNTY",
+        "manufacturer": "NATURES BOUNTY",
+        "generic_name_info": {
+            "generic_name": "Vitamin B12"
+        }
+    },
+    {
+        "mediasoft_barcode": 5038483976395,
+        "product_name": "DUREX PLAY MASSAGE 2 IN 1YLANG-200 ML",
+        "dosage_form": "Gel",
+        "strength": "YLANG-200 ML",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "HARMLESS SEXUL TONIC TO INCRASE LIBIDO"
+        }
+    },
+    {
+        "mediasoft_barcode": 5052197050233,
+        "product_name": "DUREX CONDOMINVISIBLE-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "INVISIBLE-3 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 22600931508,
+        "product_name": "TROJAN CONDOMENZ-3 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "ENZ-3 PCS",
+        "brand": "SHAHADAT ENTERPRISE",
+        "manufacturer": "SHAHADAT ENTERPRISE",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 158211245200101,
+        "product_name": "SALMON FISH OIL80 MG + 120 MG",
+        "dosage_form": "Cap",
+        "strength": "80 MG + 120 MG",
+        "brand": "PURNAVA LIMITED",
+        "manufacturer": "PURNAVA LIMITED",
+        "generic_name_info": {
+            "generic_name": "EICOSAPENTAENOIC ACID+DOCOSAHEXAENOIC"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007130868,
+        "product_name": "SKORE CONDOMSALL FLV 10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "ALL FLV 10 PCS",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 154711800100601,
+        "product_name": "MAN FORCEALL FLAVOUR-10 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "ALL FLAVOUR-10 PCS",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 154711800104802,
+        "product_name": "CAREX CONDOMALL-12 PCS",
+        "dosage_form": "SURGICAL",
+        "strength": "ALL-12 PCS",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 8906007130882,
+        "product_name": "SKORE CONDOMSCHOCOLATE",
+        "dosage_form": "SURGICAL",
+        "strength": "CHOCOLATE",
+        "brand": "ANNA PLAZA",
+        "manufacturer": "ANNA PLAZA",
+        "generic_name_info": {
+            "generic_name": "CONDOM"
+        }
+    },
+    {
+        "mediasoft_barcode": 150550101900101,
+        "product_name": "FOLIVE - 400 MCG400 MCG",
+        "dosage_form": "Cap",
+        "strength": "400 MCG",
+        "brand": "ACME LABORATORIES LTD",
+        "manufacturer": "ACME LABORATORIES LTD",
+        "generic_name_info": {
+            "generic_name": "FOLATE (6S-5-METHYLTETRAHYDROFOLATE) 400 MCG"
+        }
+    },
+    {
+        "mediasoft_barcode": 148212601000101,
+        "product_name": "MICROLIFE ANEROID BLOOD PRESSURE KITAG1 20",
+        "dosage_form": "SURGICAL",
+        "strength": "AG1 20",
+        "brand": "TRANSCOM DITRIBUTION CO. LTD",
+        "manufacturer": "TRANSCOM DITRIBUTION CO. LTD",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 6933257913004,
+        "product_name": "YUWELL BP MACHINEYE660D",
+        "dosage_form": "SURGICAL",
+        "strength": "YE660D",
+        "brand": "PHARMA SOLUTIONS BD LTD",
+        "manufacturer": "PHARMA SOLUTIONS BD LTD",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 146212601600201,
+        "product_name": "YUWELL MESH NEBULIZERM102",
+        "dosage_form": "SURGICAL",
+        "strength": "M102",
+        "brand": "PHARMA SOLUTIONS BD LTD",
+        "manufacturer": "PHARMA SOLUTIONS BD LTD",
+        "generic_name_info": {
+            "generic_name": "MEDICAL DEVICE"
+        }
+    },
+    {
+        "mediasoft_barcode": 146419302201001,
+        "product_name": "LAXJOY ORAL SOLUTION100 ML",
+        "dosage_form": "Oral Solution",
+        "strength": "100 ML",
+        "brand": "BEXIMCO PHARMACEUTICALS LTD.",
+        "manufacturer": "BEXIMCO PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "SODIUM PICOSULFATE"
+        }
+    },
+    {
+        "mediasoft_barcode": 146422849400701,
+        "product_name": "LAXJOY 10 MG TABLET10 MG",
+        "dosage_form": "Tab",
+        "strength": "10 MG",
+        "brand": "BEXIMCO PHARMACEUTICALS LTD.",
+        "manufacturer": "BEXIMCO PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "SODIUM PICOSULFATE BP 10 MG"
+        }
+    },
+    {
+        "mediasoft_barcode": 146422854001401,
+        "product_name": "NUMIRA 5 5 MG",
+        "dosage_form": "Tab",
+        "strength": "5 MG",
+        "brand": "BEXIMCO PHARMACEUTICALS LTD.",
+        "manufacturer": "BEXIMCO PHARMACEUTICALS LTD.",
+        "generic_name_info": {
+            "generic_name": "MIROGABALIN"
+        }
+    },
+    {
+        "mediasoft_barcode": 8901248104159,
+        "product_name": "NAVRATNA OIL100 ML",
+        "dosage_form": "OIL",
+        "strength": "100 ML",
+        "brand": "ZUELLIG PHARMA",
+        "manufacturer": "ZUELLIG PHARMA",
+        "generic_name_info": {
+            "generic_name": "OIL"
+        }
+    },
+    {
+        "mediasoft_barcode": 145822858900101,
+        "product_name": "RAMOS 2.5 MCG2.5 MCG",
+        "dosage_form": "TABLET",
+        "strength": "2.5 MCG",
+        "brand": "BEACON PHARMACEUTICALS LTD",
+        "manufacturer": "BEACON PHARMACEUTICALS LTD",
+        "generic_name_info": {
+            "generic_name": "RAMOSETRON HYDROCHORIDE INN"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410022100201,
+        "product_name": "OSTOCAL DX600IU/200IU",
+        "dosage_form": "Tab",
+        "strength": "600IU/200IU",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "CALCIUM CARBONATE&VITAMINE D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822797800201,
+        "product_name": "OSTOCAL D 600 IU / 200 IU",
+        "dosage_form": "Tab",
+        "strength": "POT - 30 PCS",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "CALCIUM & VITAMIN-C"
+        }
+    },
+    {
+        "mediasoft_barcode": 140812120600702,
+        "product_name": "MYCOFIN",
+        "dosage_form": "Cream",
+        "strength": "10 GM",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Terbinafine Hydrochloride"
+        }
+    },
+    {
+        "mediasoft_barcode": 105410073401601,
+        "product_name": "CARDO PLUS",
+        "dosage_form": "Tab",
+        "strength": "50MG",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Losartan Potassium + Hydrochlorothiazide"
+        }
+    },
+    {
+        "mediasoft_barcode": 140822797400101,
+        "product_name": "OSTOCAL VITA",
+        "dosage_form": "Tab",
+        "strength": "400 IU",
+        "brand": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "manufacturer": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "generic_name_info": {
+            "generic_name": "Calcium Lactate Gluconate + Calcium Carbonate + Vitamin D3"
+        }
+    },
+    {
+        "mediasoft_barcode": 8904026606302,
+        "product_name": "I-PILL",
+        "dosage_form": "Tab",
+        "strength": "1.5 MG",
+        "brand": "DCC MARKETS",
+        "manufacturer": "DCC MARKETS",
+        "generic_name_info": {
+            "generic_name": "LEVONORGESTREL"
+        }
+    }
+]

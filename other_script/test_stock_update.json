@@ -1,0 +1,3992 @@
+[
+     {
+        "media_barcode": "142418406100102",
+        "purchase_price": 134.93,
+        "cpu": 158.41,
+        "vat_amount": 23.48,
+        "product_price": 180.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101811300100602",
+        "purchase_price": 134.93,
+        "cpu": 158.41,
+        "vat_amount": 23.48,
+        "product_price": 180.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-01"
+    },
+    {
+        "media_barcode": "101811301000501",
+        "purchase_price": 749.63,
+        "cpu": 880.07,
+        "vat_amount": 130.44,
+        "product_price": 1000.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101811301000502",
+        "purchase_price": 337.33,
+        "cpu": 396.03,
+        "vat_amount": 58.7,
+        "product_price": 450.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-01"
+    },
+    {
+        "media_barcode": "101811002300101",
+        "purchase_price": 292.35,
+        "cpu": 343.22,
+        "vat_amount": 50.87,
+        "product_price": 390.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101815700300201",
+        "purchase_price": 224.89,
+        "cpu": 264.02,
+        "vat_amount": 39.13,
+        "product_price": 300.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "3701129800997",
+        "purchase_price": 1629.51,
+        "cpu": 1913.04,
+        "vat_amount": 283.53,
+        "product_price": 2200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-12-01"
+    },
+    {
+        "media_barcode": "3701129800119",
+        "purchase_price": 2584.33,
+        "cpu": 3034.0,
+        "vat_amount": 449.67,
+        "product_price": 3500.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "101813207000201",
+        "purchase_price": 187.41,
+        "cpu": 220.02,
+        "vat_amount": 32.61,
+        "product_price": 250.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "3760095253657",
+        "purchase_price": 1851.64,
+        "cpu": 2173.83,
+        "vat_amount": 322.19,
+        "product_price": 2500.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101811100200301",
+        "purchase_price": 18.74,
+        "cpu": 22.0,
+        "vat_amount": 3.26,
+        "product_price": 25.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810600702002",
+        "purchase_price": 157.42,
+        "cpu": 184.81,
+        "vat_amount": 27.39,
+        "product_price": 210.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-01"
+    },
+    {
+        "media_barcode": "101810605800301",
+        "purchase_price": 134.93,
+        "cpu": 158.41,
+        "vat_amount": 23.48,
+        "product_price": 180.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "142422511600301",
+        "purchase_price": 187.41,
+        "cpu": 220.02,
+        "vat_amount": 32.61,
+        "product_price": 250.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "101810906000301",
+        "purchase_price": 82.46,
+        "cpu": 96.81,
+        "vat_amount": 14.35,
+        "product_price": 110.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "101810911200101",
+        "purchase_price": 149.93,
+        "cpu": 176.02,
+        "vat_amount": 26.09,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "101810920300201",
+        "purchase_price": 299.85,
+        "cpu": 352.02,
+        "vat_amount": 52.17,
+        "product_price": 400.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "101810045700301",
+        "purchase_price": 149.92,
+        "cpu": 176.01,
+        "vat_amount": 26.09,
+        "product_price": 200.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "101810023800301",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 80,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810023000801",
+        "purchase_price": 5.62,
+        "cpu": 6.6,
+        "vat_amount": 0.98,
+        "product_price": 7.5,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-01"
+    },
+    {
+        "media_barcode": "101810035600201",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 120,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810035600202",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810024701701",
+        "purchase_price": 37.48,
+        "cpu": 44.0,
+        "vat_amount": 6.52,
+        "product_price": 50.0,
+        "balance_qty": 19,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "101810080200101",
+        "purchase_price": 3.75,
+        "cpu": 4.4,
+        "vat_amount": 0.65,
+        "product_price": 5.0,
+        "balance_qty": 202,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "101810080200102",
+        "purchase_price": 2.25,
+        "cpu": 2.64,
+        "vat_amount": 0.39,
+        "product_price": 3.0,
+        "balance_qty": 120,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "142422709601601",
+        "purchase_price": 434.41,
+        "cpu": 510.0,
+        "vat_amount": 75.59,
+        "product_price": 600.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "101810002900701",
+        "purchase_price": 5.25,
+        "cpu": 6.16,
+        "vat_amount": 0.91,
+        "product_price": 7.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2028-01-01"
+    },
+    {
+        "media_barcode": "101810002900702",
+        "purchase_price": 8.62,
+        "cpu": 10.12,
+        "vat_amount": 1.5,
+        "product_price": 11.5,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2028-01-01"
+    },
+    {
+        "media_barcode": "101810079200101",
+        "purchase_price": 37.48,
+        "cpu": 44.0,
+        "vat_amount": 6.52,
+        "product_price": 50.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "101810003901701",
+        "purchase_price": 11.24,
+        "cpu": 13.2,
+        "vat_amount": 1.96,
+        "product_price": 15.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "101810003901601",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810035801203",
+        "purchase_price": 2.25,
+        "cpu": 2.64,
+        "vat_amount": 0.39,
+        "product_price": 3.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "101810005501902",
+        "purchase_price": 33.73,
+        "cpu": 39.6,
+        "vat_amount": 5.87,
+        "product_price": 45.0,
+        "balance_qty": 19,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-03-01"
+    },
+    {
+        "media_barcode": "101810089300701",
+        "purchase_price": 9.37,
+        "cpu": 11.0,
+        "vat_amount": 1.63,
+        "product_price": 12.5,
+        "balance_qty": 95,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "101810005700301",
+        "purchase_price": 22.49,
+        "cpu": 26.4,
+        "vat_amount": 3.91,
+        "product_price": 30.0,
+        "balance_qty": 21,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "101810014301401",
+        "purchase_price": 2.62,
+        "cpu": 3.08,
+        "vat_amount": 0.46,
+        "product_price": 3.5,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810027900301",
+        "purchase_price": 6.0,
+        "cpu": 7.04,
+        "vat_amount": 1.04,
+        "product_price": 8.0,
+        "balance_qty": 90,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "101810027900302",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-02-01"
+    },
+    {
+        "media_barcode": "142422727100901",
+        "purchase_price": 1264.12,
+        "cpu": 1484.08,
+        "vat_amount": 219.96,
+        "product_price": 1680.0,
+        "balance_qty": 7,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "142422727101001",
+        "purchase_price": 49.66,
+        "cpu": 58.3,
+        "vat_amount": 8.64,
+        "product_price": 66.0,
+        "balance_qty": 56,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "101810042200301",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 320,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "101810013500801",
+        "purchase_price": 3.71,
+        "cpu": 4.35,
+        "vat_amount": 0.64,
+        "product_price": 5.0,
+        "balance_qty": 70,
+        "purchase_vat": 17.4,
+        "expire_date": "2028-01-01"
+    },
+    {
+        "media_barcode": "101810005200601",
+        "purchase_price": 5.25,
+        "cpu": 6.16,
+        "vat_amount": 0.91,
+        "product_price": 7.0,
+        "balance_qty": 90,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-01"
+    },
+    {
+        "media_barcode": "101810072800201",
+        "purchase_price": 6.37,
+        "cpu": 7.48,
+        "vat_amount": 1.11,
+        "product_price": 8.5,
+        "balance_qty": 120,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-09-01"
+    },
+    {
+        "media_barcode": "101810072800202",
+        "purchase_price": 22.49,
+        "cpu": 26.4,
+        "vat_amount": 3.91,
+        "product_price": 30.0,
+        "balance_qty": 210,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810079600101",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-01"
+    },
+    {
+        "media_barcode": "101810011500201",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810077800101",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-01"
+    },
+    {
+        "media_barcode": "101810029200501",
+        "purchase_price": 1.5,
+        "cpu": 1.76,
+        "vat_amount": 0.26,
+        "product_price": 2.0,
+        "balance_qty": 80,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-01"
+    },
+    {
+        "media_barcode": "101810012700901",
+        "purchase_price": 16.38,
+        "cpu": 19.23,
+        "vat_amount": 2.85,
+        "product_price": 22.0,
+        "balance_qty": 80,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "101810073100402",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2028-01-01"
+    },
+    {
+        "media_barcode": "101810073100403",
+        "purchase_price": 10.49,
+        "cpu": 12.32,
+        "vat_amount": 1.83,
+        "product_price": 14.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-01"
+    },
+    {
+        "media_barcode": "101810053001001",
+        "purchase_price": 3.0,
+        "cpu": 3.52,
+        "vat_amount": 0.52,
+        "product_price": 4.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810053000902",
+        "purchase_price": 4.5,
+        "cpu": 5.28,
+        "vat_amount": 0.78,
+        "product_price": 6.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "101810059300301",
+        "purchase_price": 17.99,
+        "cpu": 21.12,
+        "vat_amount": 3.13,
+        "product_price": 24.0,
+        "balance_qty": 24,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810059300302",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 26,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-01"
+    },
+    {
+        "media_barcode": "101810025700701",
+        "purchase_price": 1.12,
+        "cpu": 1.32,
+        "vat_amount": 0.2,
+        "product_price": 1.5,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-01"
+    },
+    {
+        "media_barcode": "101810025700801",
+        "purchase_price": 3.0,
+        "cpu": 3.52,
+        "vat_amount": 0.52,
+        "product_price": 4.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "101810021601401",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 34,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "101810015000401",
+        "purchase_price": 5.25,
+        "cpu": 6.16,
+        "vat_amount": 0.91,
+        "product_price": 7.0,
+        "balance_qty": 160,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810015000402",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 70,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "101810077900101",
+        "purchase_price": 4.5,
+        "cpu": 5.28,
+        "vat_amount": 0.78,
+        "product_price": 6.0,
+        "balance_qty": 179,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810001701101",
+        "purchase_price": 3.75,
+        "cpu": 4.4,
+        "vat_amount": 0.65,
+        "product_price": 5.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "101810066500201",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 125,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810066500202",
+        "purchase_price": 12.74,
+        "cpu": 14.96,
+        "vat_amount": 2.22,
+        "product_price": 17.0,
+        "balance_qty": 270,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810066500302",
+        "purchase_price": 4.5,
+        "cpu": 5.28,
+        "vat_amount": 0.78,
+        "product_price": 6.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-01"
+    },
+    {
+        "media_barcode": "142422772300204",
+        "purchase_price": 41.23,
+        "cpu": 48.4,
+        "vat_amount": 7.17,
+        "product_price": 55.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2028-01-01"
+    },
+    {
+        "media_barcode": "101810030300902",
+        "purchase_price": 3.75,
+        "cpu": 4.4,
+        "vat_amount": 0.65,
+        "product_price": 5.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810030300903",
+        "purchase_price": 6.75,
+        "cpu": 7.92,
+        "vat_amount": 1.17,
+        "product_price": 9.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810013000301",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-01"
+    },
+    {
+        "media_barcode": "101810004901001",
+        "purchase_price": 18.74,
+        "cpu": 22.0,
+        "vat_amount": 3.26,
+        "product_price": 25.0,
+        "balance_qty": 70,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "101810004901002",
+        "purchase_price": 9.27,
+        "cpu": 10.88,
+        "vat_amount": 1.61,
+        "product_price": 12.5,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "101810004901003",
+        "purchase_price": 37.48,
+        "cpu": 44.0,
+        "vat_amount": 6.52,
+        "product_price": 50.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-01"
+    },
+    {
+        "media_barcode": "101810079300101",
+        "purchase_price": 44.97,
+        "cpu": 52.8,
+        "vat_amount": 7.83,
+        "product_price": 60.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810064800201",
+        "purchase_price": 22.49,
+        "cpu": 26.4,
+        "vat_amount": 3.91,
+        "product_price": 30.0,
+        "balance_qty": 23,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810064800202",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 25,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "101810033600201",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "101810033600301",
+        "purchase_price": 5.25,
+        "cpu": 6.16,
+        "vat_amount": 0.91,
+        "product_price": 7.0,
+        "balance_qty": 260,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "101810033600302",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810011700801",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 133,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810011700802",
+        "purchase_price": 28.48,
+        "cpu": 33.44,
+        "vat_amount": 4.96,
+        "product_price": 38.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "101810011700803",
+        "purchase_price": 44.97,
+        "cpu": 52.8,
+        "vat_amount": 7.83,
+        "product_price": 60.0,
+        "balance_qty": 18,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "101810011700804",
+        "purchase_price": 13.49,
+        "cpu": 15.84,
+        "vat_amount": 2.35,
+        "product_price": 18.0,
+        "balance_qty": 70,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "101810034700202",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 90,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-01"
+    },
+    {
+        "media_barcode": "101810079700101",
+        "purchase_price": 9.36,
+        "cpu": 10.99,
+        "vat_amount": 1.63,
+        "product_price": 12.5,
+        "balance_qty": 90,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "101810034800201",
+        "purchase_price": 9.37,
+        "cpu": 11.0,
+        "vat_amount": 1.63,
+        "product_price": 12.5,
+        "balance_qty": 70,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "101810034800202",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "101810069300301",
+        "purchase_price": 3.75,
+        "cpu": 4.4,
+        "vat_amount": 0.65,
+        "product_price": 5.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "101810069300302",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "101810026300202",
+        "purchase_price": 26.98,
+        "cpu": 31.68,
+        "vat_amount": 4.7,
+        "product_price": 36.0,
+        "balance_qty": 36,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "101810026901401",
+        "purchase_price": 6.75,
+        "cpu": 7.92,
+        "vat_amount": 1.17,
+        "product_price": 9.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "142422804000301",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-01"
+    },
+    {
+        "media_barcode": "101820234100101",
+        "purchase_price": 14.99,
+        "cpu": 17.6,
+        "vat_amount": 2.61,
+        "product_price": 20.0,
+        "balance_qty": 14,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-01"
+    },
+    {
+        "media_barcode": "101820234100201",
+        "purchase_price": 26.24,
+        "cpu": 30.8,
+        "vat_amount": 4.56,
+        "product_price": 35.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "101820226600901",
+        "purchase_price": 18.74,
+        "cpu": 22.0,
+        "vat_amount": 3.26,
+        "product_price": 25.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "142422818900301",
+        "purchase_price": 6.75,
+        "cpu": 7.92,
+        "vat_amount": 1.17,
+        "product_price": 9.0,
+        "balance_qty": 22,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-01"
+    },
+    {
+        "media_barcode": "142422818900302",
+        "purchase_price": 7.5,
+        "cpu": 8.8,
+        "vat_amount": 1.3,
+        "product_price": 10.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "101820232000202",
+        "purchase_price": 18.74,
+        "cpu": 22.0,
+        "vat_amount": 3.26,
+        "product_price": 25.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-01"
+    },
+    {
+        "media_barcode": "142422831100201",
+        "purchase_price": 5.25,
+        "cpu": 6.16,
+        "vat_amount": 0.91,
+        "product_price": 7.0,
+        "balance_qty": 31,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "142422831100202",
+        "purchase_price": 6.75,
+        "cpu": 7.92,
+        "vat_amount": 1.17,
+        "product_price": 9.0,
+        "balance_qty": 65,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "101820206600202",
+        "purchase_price": 33.73,
+        "cpu": 39.6,
+        "vat_amount": 5.87,
+        "product_price": 45.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "614514771426",
+        "purchase_price": 332.2,
+        "cpu": 390.0,
+        "vat_amount": 57.8,
+        "product_price": 495.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-28"
+    },
+    {
+        "media_barcode": "614514771419",
+        "purchase_price": 332.2,
+        "cpu": 390.0,
+        "vat_amount": 57.8,
+        "product_price": 495.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-28"
+    },
+    {
+        "media_barcode": "8901277016584",
+        "purchase_price": 88.59,
+        "cpu": 104.0,
+        "vat_amount": 15.41,
+        "product_price": 130.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-10-30"
+    },
+    {
+        "media_barcode": "614514060209",
+        "purchase_price": 332.2,
+        "cpu": 390.0,
+        "vat_amount": 57.8,
+        "product_price": 495.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-30"
+    },
+    {
+        "media_barcode": "614514060056",
+        "purchase_price": 332.2,
+        "cpu": 390.0,
+        "vat_amount": 57.8,
+        "product_price": 495.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-30"
+    },
+    {
+        "media_barcode": "8901277016997",
+        "purchase_price": 272.57,
+        "cpu": 320.0,
+        "vat_amount": 47.43,
+        "product_price": 400.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "614514060308",
+        "purchase_price": 332.2,
+        "cpu": 390.0,
+        "vat_amount": 57.8,
+        "product_price": 495.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "614514060049",
+        "purchase_price": 332.2,
+        "cpu": 390.0,
+        "vat_amount": 57.8,
+        "product_price": 495.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "8901277019707",
+        "purchase_price": 340.72,
+        "cpu": 400.0,
+        "vat_amount": 59.28,
+        "product_price": 500.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-30"
+    },
+    {
+        "media_barcode": "8857101158985",
+        "purchase_price": 262.35,
+        "cpu": 308.0,
+        "vat_amount": 45.65,
+        "product_price": 385.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-28"
+    },
+    {
+        "media_barcode": "8857101158961",
+        "purchase_price": 262.35,
+        "cpu": 308.0,
+        "vat_amount": 45.65,
+        "product_price": 385.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-28"
+    },
+    {
+        "media_barcode": "8901526202928",
+        "purchase_price": 235.19,
+        "cpu": 276.11,
+        "vat_amount": 40.92,
+        "product_price": 330.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-30"
+    },
+    {
+        "media_barcode": "8901526005277",
+        "purchase_price": 305.29,
+        "cpu": 358.41,
+        "vat_amount": 53.12,
+        "product_price": 405.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-30"
+    },
+    {
+        "media_barcode": "8901526005192",
+        "purchase_price": 174.12,
+        "cpu": 204.42,
+        "vat_amount": 30.3,
+        "product_price": 235.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526005208",
+        "purchase_price": 310.95,
+        "cpu": 365.05,
+        "vat_amount": 54.1,
+        "product_price": 415.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526006328",
+        "purchase_price": 293.98,
+        "cpu": 345.13,
+        "vat_amount": 51.15,
+        "product_price": 390.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "8901526006342",
+        "purchase_price": 184.68,
+        "cpu": 216.81,
+        "vat_amount": 32.13,
+        "product_price": 245.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-28"
+    },
+    {
+        "media_barcode": "40111490",
+        "purchase_price": 115.31,
+        "cpu": 135.37,
+        "vat_amount": 20.06,
+        "product_price": 190.0,
+        "balance_qty": 11,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-11-28"
+    },
+    {
+        "media_barcode": "40111445",
+        "purchase_price": 115.06,
+        "cpu": 135.08,
+        "vat_amount": 20.02,
+        "product_price": 190.0,
+        "balance_qty": 12,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-01-28"
+    },
+    {
+        "media_barcode": "5000159558280",
+        "purchase_price": 93.7,
+        "cpu": 110.0,
+        "vat_amount": 16.3,
+        "product_price": 140.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-01-28"
+    },
+    {
+        "media_barcode": "5900951311321",
+        "purchase_price": 83.91,
+        "cpu": 98.51,
+        "vat_amount": 14.6,
+        "product_price": 120.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-10-29"
+    },
+    {
+        "media_barcode": "5900951311505",
+        "purchase_price": 72.76,
+        "cpu": 85.42,
+        "vat_amount": 12.66,
+        "product_price": 110.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-01"
+    },
+    {
+        "media_barcode": "8906002484003",
+        "purchase_price": 19.33,
+        "cpu": 22.69,
+        "vat_amount": 3.36,
+        "product_price": 30.0,
+        "balance_qty": 22,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-02-28"
+    },
+    {
+        "media_barcode": "8901030083891",
+        "purchase_price": 306.64,
+        "cpu": 360.0,
+        "vat_amount": 53.36,
+        "product_price": 450.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-10-30"
+    },
+    {
+        "media_barcode": "8901542003295",
+        "purchase_price": 184.68,
+        "cpu": 216.82,
+        "vat_amount": 32.14,
+        "product_price": 280.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8886451006011",
+        "purchase_price": 2599.66,
+        "cpu": 3052.0,
+        "vat_amount": 452.34,
+        "product_price": 3480.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-10-30"
+    },
+    {
+        "media_barcode": "6940103976663",
+        "purchase_price": 325.28,
+        "cpu": 381.88,
+        "vat_amount": 56.6,
+        "product_price": 420.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-02-28"
+    },
+    {
+        "media_barcode": "8888021200157",
+        "purchase_price": 169.74,
+        "cpu": 199.28,
+        "vat_amount": 29.54,
+        "product_price": 285.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-30"
+    },
+    {
+        "media_barcode": "8888021200119",
+        "purchase_price": 179.27,
+        "cpu": 210.46,
+        "vat_amount": 31.19,
+        "product_price": 285.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-01-30"
+    },
+    {
+        "media_barcode": "8901526102358",
+        "purchase_price": 418.99,
+        "cpu": 491.89,
+        "vat_amount": 72.9,
+        "product_price": 590.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-30"
+    },
+    {
+        "media_barcode": "8901248459099",
+        "purchase_price": 89.97,
+        "cpu": 105.62,
+        "vat_amount": 15.65,
+        "product_price": 125.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-30"
+    },
+    {
+        "media_barcode": "8901526005253",
+        "purchase_price": 218.6,
+        "cpu": 256.64,
+        "vat_amount": 38.04,
+        "product_price": 290.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "8901526005260",
+        "purchase_price": 331.67,
+        "cpu": 389.38,
+        "vat_amount": 57.71,
+        "product_price": 440.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "8901526005178",
+        "purchase_price": 233.68,
+        "cpu": 274.34,
+        "vat_amount": 40.66,
+        "product_price": 310.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-30"
+    },
+    {
+        "media_barcode": "8901526005161",
+        "purchase_price": 139.45,
+        "cpu": 163.72,
+        "vat_amount": 24.27,
+        "product_price": 185.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-28"
+    },
+    {
+        "media_barcode": "8901120143726",
+        "purchase_price": 86.93,
+        "cpu": 102.06,
+        "vat_amount": 15.13,
+        "product_price": 120.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-30"
+    },
+    {
+        "media_barcode": "8901120143771",
+        "purchase_price": 199.32,
+        "cpu": 234.0,
+        "vat_amount": 34.68,
+        "product_price": 272.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "8901526204731",
+        "purchase_price": 199.75,
+        "cpu": 234.51,
+        "vat_amount": 34.76,
+        "product_price": 265.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526204748",
+        "purchase_price": 199.75,
+        "cpu": 234.51,
+        "vat_amount": 34.76,
+        "product_price": 265.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-28"
+    },
+    {
+        "media_barcode": "8901526206377",
+        "purchase_price": 199.75,
+        "cpu": 234.51,
+        "vat_amount": 34.76,
+        "product_price": 265.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526209910",
+        "purchase_price": 82.94,
+        "cpu": 97.37,
+        "vat_amount": 14.43,
+        "product_price": 110.0,
+        "balance_qty": 11,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-28"
+    },
+    {
+        "media_barcode": "8901526100569",
+        "purchase_price": 851.79,
+        "cpu": 1000.0,
+        "vat_amount": 148.21,
+        "product_price": 1200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-28"
+    },
+    {
+        "media_barcode": "8901526100552",
+        "purchase_price": 851.79,
+        "cpu": 1000.0,
+        "vat_amount": 148.21,
+        "product_price": 1200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "8901526100545",
+        "purchase_price": 851.79,
+        "cpu": 1000.0,
+        "vat_amount": 148.21,
+        "product_price": 1200.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-28"
+    },
+    {
+        "media_barcode": "8901526101122",
+        "purchase_price": 791.48,
+        "cpu": 929.2,
+        "vat_amount": 137.72,
+        "product_price": 1050.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "8901526100606",
+        "purchase_price": 851.79,
+        "cpu": 1000.0,
+        "vat_amount": 148.21,
+        "product_price": 1200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "8901526100576",
+        "purchase_price": 851.79,
+        "cpu": 1000.0,
+        "vat_amount": 148.21,
+        "product_price": 1200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "8901526592302",
+        "purchase_price": 135.69,
+        "cpu": 159.3,
+        "vat_amount": 23.61,
+        "product_price": 180.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-30"
+    },
+    {
+        "media_barcode": "8901526592340",
+        "purchase_price": 143.22,
+        "cpu": 168.14,
+        "vat_amount": 24.92,
+        "product_price": 190.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "8901526592326",
+        "purchase_price": 143.22,
+        "cpu": 168.14,
+        "vat_amount": 24.92,
+        "product_price": 190.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-30"
+    },
+    {
+        "media_barcode": "8904238300630",
+        "purchase_price": 337.31,
+        "cpu": 396.0,
+        "vat_amount": 58.69,
+        "product_price": 480.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-28"
+    },
+    {
+        "media_barcode": "8901526592616",
+        "purchase_price": 361.82,
+        "cpu": 424.78,
+        "vat_amount": 62.96,
+        "product_price": 480.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-28"
+    },
+    {
+        "media_barcode": "8901526102334",
+        "purchase_price": 742.74,
+        "cpu": 871.98,
+        "vat_amount": 129.24,
+        "product_price": 1050.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "8901526101238",
+        "purchase_price": 369.11,
+        "cpu": 433.33,
+        "vat_amount": 64.22,
+        "product_price": 520.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "8901526101498",
+        "purchase_price": 369.05,
+        "cpu": 433.27,
+        "vat_amount": 64.22,
+        "product_price": 520.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-30"
+    },
+    {
+        "media_barcode": "8901526101245",
+        "purchase_price": 709.82,
+        "cpu": 833.33,
+        "vat_amount": 123.51,
+        "product_price": 1000.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-30"
+    },
+    {
+        "media_barcode": "8901526573561",
+        "purchase_price": 82.91,
+        "cpu": 97.34,
+        "vat_amount": 14.43,
+        "product_price": 110.0,
+        "balance_qty": 26,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "8901526573547",
+        "purchase_price": 82.92,
+        "cpu": 97.35,
+        "vat_amount": 14.43,
+        "product_price": 110.0,
+        "balance_qty": 19,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526573554",
+        "purchase_price": 80.66,
+        "cpu": 94.69,
+        "vat_amount": 14.03,
+        "product_price": 110.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526103409",
+        "purchase_price": 369.11,
+        "cpu": 433.33,
+        "vat_amount": 64.22,
+        "product_price": 520.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "8901526103454",
+        "purchase_price": 743.07,
+        "cpu": 872.36,
+        "vat_amount": 129.29,
+        "product_price": 1050.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "8901526101504",
+        "purchase_price": 692.52,
+        "cpu": 813.02,
+        "vat_amount": 120.5,
+        "product_price": 1000.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "8901526592494",
+        "purchase_price": 753.41,
+        "cpu": 884.5,
+        "vat_amount": 131.09,
+        "product_price": 1000.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-30"
+    },
+    {
+        "media_barcode": "8901526592470",
+        "purchase_price": 369.11,
+        "cpu": 433.33,
+        "vat_amount": 64.22,
+        "product_price": 520.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-28"
+    },
+    {
+        "media_barcode": "8901526603459",
+        "purchase_price": 709.82,
+        "cpu": 833.33,
+        "vat_amount": 123.51,
+        "product_price": 1000.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "8901526006427",
+        "purchase_price": 271.36,
+        "cpu": 318.58,
+        "vat_amount": 47.22,
+        "product_price": 360.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "8901526207473",
+        "purchase_price": 308.12,
+        "cpu": 361.73,
+        "vat_amount": 53.61,
+        "product_price": 415.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8901526209620",
+        "purchase_price": 195.66,
+        "cpu": 229.71,
+        "vat_amount": 34.05,
+        "product_price": 260.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-28"
+    },
+    {
+        "media_barcode": "8901526209637",
+        "purchase_price": 311.39,
+        "cpu": 365.57,
+        "vat_amount": 54.18,
+        "product_price": 415.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "8901526211067",
+        "purchase_price": 293.98,
+        "cpu": 345.13,
+        "vat_amount": 51.15,
+        "product_price": 390.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "5063305007377",
+        "purchase_price": 81.76,
+        "cpu": 95.99,
+        "vat_amount": 14.23,
+        "product_price": 110.0,
+        "balance_qty": 23,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "5063305007391",
+        "purchase_price": 202.01,
+        "cpu": 237.16,
+        "vat_amount": 35.15,
+        "product_price": 270.0,
+        "balance_qty": 23,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "5063305007384",
+        "purchase_price": 160.84,
+        "cpu": 188.83,
+        "vat_amount": 27.99,
+        "product_price": 220.0,
+        "balance_qty": 23,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "6001087379267",
+        "purchase_price": 252.26,
+        "cpu": 296.15,
+        "vat_amount": 43.89,
+        "product_price": 385.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8941102311804",
+        "purchase_price": 132.61,
+        "cpu": 155.68,
+        "vat_amount": 23.07,
+        "product_price": 180.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-30"
+    },
+    {
+        "media_barcode": "7791293048574",
+        "purchase_price": 294.85,
+        "cpu": 346.15,
+        "vat_amount": 51.3,
+        "product_price": 450.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-01"
+    },
+    {
+        "media_barcode": "7791293048550",
+        "purchase_price": 294.85,
+        "cpu": 346.15,
+        "vat_amount": 51.3,
+        "product_price": 450.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "8851932399524",
+        "purchase_price": 445.11,
+        "cpu": 522.56,
+        "vat_amount": 77.45,
+        "product_price": 695.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-11-30"
+    },
+    {
+        "media_barcode": "8901030005015",
+        "purchase_price": 112.44,
+        "cpu": 132.0,
+        "vat_amount": 19.56,
+        "product_price": 165.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-02-28"
+    },
+    {
+        "media_barcode": "8941102316649",
+        "purchase_price": 39.12,
+        "cpu": 45.93,
+        "vat_amount": 6.81,
+        "product_price": 50.0,
+        "balance_qty": 12,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-10"
+    },
+    {
+        "media_barcode": "8941102463237",
+        "purchase_price": 42.44,
+        "cpu": 49.83,
+        "vat_amount": 7.39,
+        "product_price": 55.0,
+        "balance_qty": 116,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-30"
+    },
+    {
+        "media_barcode": "8712561538077",
+        "purchase_price": 116.27,
+        "cpu": 136.5,
+        "vat_amount": 20.23,
+        "product_price": 195.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-30"
+    },
+    {
+        "media_barcode": "8934839125424",
+        "purchase_price": 150.7,
+        "cpu": 176.92,
+        "vat_amount": 26.22,
+        "product_price": 230.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-28"
+    },
+    {
+        "media_barcode": "8941100618073",
+        "purchase_price": 52.56,
+        "cpu": 61.71,
+        "vat_amount": 9.15,
+        "product_price": 70.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-10"
+    },
+    {
+        "media_barcode": "8851932350648",
+        "purchase_price": 678.02,
+        "cpu": 796.0,
+        "vat_amount": 117.98,
+        "product_price": 995.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-28"
+    },
+    {
+        "media_barcode": "788821007148",
+        "purchase_price": 80.07,
+        "cpu": 94.0,
+        "vat_amount": 13.93,
+        "product_price": 110.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-30"
+    },
+    {
+        "media_barcode": "788821023148",
+        "purchase_price": 84.33,
+        "cpu": 99.0,
+        "vat_amount": 14.67,
+        "product_price": 115.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-28"
+    },
+    {
+        "media_barcode": "788821001146",
+        "purchase_price": 86.03,
+        "cpu": 101.0,
+        "vat_amount": 14.97,
+        "product_price": 118.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "788821122124",
+        "purchase_price": 84.33,
+        "cpu": 99.0,
+        "vat_amount": 14.67,
+        "product_price": 115.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-28"
+    },
+    {
+        "media_barcode": "8964000768242",
+        "purchase_price": 22.15,
+        "cpu": 26.0,
+        "vat_amount": 3.85,
+        "product_price": 35.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "8964000767245",
+        "purchase_price": 54.51,
+        "cpu": 64.0,
+        "vat_amount": 9.49,
+        "product_price": 80.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-28"
+    },
+    {
+        "media_barcode": "8964000767887",
+        "purchase_price": 23.85,
+        "cpu": 28.0,
+        "vat_amount": 4.15,
+        "product_price": 35.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-28"
+    },
+    {
+        "media_barcode": "7398881114590",
+        "purchase_price": 27.26,
+        "cpu": 32.0,
+        "vat_amount": 4.74,
+        "product_price": 40.0,
+        "balance_qty": 12,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "8990800022574",
+        "purchase_price": 39.95,
+        "cpu": 46.9,
+        "vat_amount": 6.95,
+        "product_price": 60.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-09-03"
+    },
+    {
+        "media_barcode": "8990800022567",
+        "purchase_price": 39.55,
+        "cpu": 46.43,
+        "vat_amount": 6.88,
+        "product_price": 60.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-30"
+    },
+    {
+        "media_barcode": "8990800024486",
+        "purchase_price": 50.36,
+        "cpu": 59.12,
+        "vat_amount": 8.76,
+        "product_price": 100.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-09-30"
+    },
+    {
+        "media_barcode": "8887290006194",
+        "purchase_price": 221.47,
+        "cpu": 260.0,
+        "vat_amount": 38.53,
+        "product_price": 330.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-30"
+    },
+    {
+        "media_barcode": "036200430194",
+        "purchase_price": 264.05,
+        "cpu": 310.0,
+        "vat_amount": 45.95,
+        "product_price": 400.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-30"
+    },
+    {
+        "media_barcode": "8992760211029",
+        "purchase_price": 166.1,
+        "cpu": 195.0,
+        "vat_amount": 28.9,
+        "product_price": 265.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-09-30"
+    },
+    {
+        "media_barcode": "5038572600019",
+        "purchase_price": 442.93,
+        "cpu": 520.0,
+        "vat_amount": 77.07,
+        "product_price": 650.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8852805003111",
+        "purchase_price": 132.03,
+        "cpu": 155.0,
+        "vat_amount": 22.97,
+        "product_price": 195.0,
+        "balance_qty": 7,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-30"
+    },
+    {
+        "media_barcode": "8852805003128",
+        "purchase_price": 132.03,
+        "cpu": 155.0,
+        "vat_amount": 22.97,
+        "product_price": 195.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-12-28"
+    },
+    {
+        "media_barcode": "8852805003395",
+        "purchase_price": 132.03,
+        "cpu": 155.0,
+        "vat_amount": 22.97,
+        "product_price": 195.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-12-28"
+    },
+    {
+        "media_barcode": "8852805020255",
+        "purchase_price": 25.55,
+        "cpu": 30.0,
+        "vat_amount": 4.45,
+        "product_price": 40.0,
+        "balance_qty": 16,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8852805020279",
+        "purchase_price": 25.55,
+        "cpu": 30.0,
+        "vat_amount": 4.45,
+        "product_price": 40.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-12-30"
+    },
+    {
+        "media_barcode": "6958116522364",
+        "purchase_price": 17.56,
+        "cpu": 20.62,
+        "vat_amount": 3.06,
+        "product_price": 30.0,
+        "balance_qty": 13,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "6958116522371",
+        "purchase_price": 17.46,
+        "cpu": 20.5,
+        "vat_amount": 3.04,
+        "product_price": 30.0,
+        "balance_qty": 13,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "6958116522357",
+        "purchase_price": 17.46,
+        "cpu": 20.5,
+        "vat_amount": 3.04,
+        "product_price": 30.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "8901721010656",
+        "purchase_price": 242.76,
+        "cpu": 285.0,
+        "vat_amount": 42.24,
+        "product_price": 385.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-11-30"
+    },
+    {
+        "media_barcode": "6976664490102",
+        "purchase_price": 221.47,
+        "cpu": 260.0,
+        "vat_amount": 38.53,
+        "product_price": 350.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "6976664490096",
+        "purchase_price": 221.47,
+        "cpu": 260.0,
+        "vat_amount": 38.53,
+        "product_price": 350.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "8903424004086",
+        "purchase_price": 894.38,
+        "cpu": 1050.0,
+        "vat_amount": 155.62,
+        "product_price": 1700.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-01"
+    },
+    {
+        "media_barcode": "8903424004062",
+        "purchase_price": 874.51,
+        "cpu": 1026.67,
+        "vat_amount": 152.16,
+        "product_price": 1700.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-01"
+    },
+    {
+        "media_barcode": "8903424004079",
+        "purchase_price": 874.51,
+        "cpu": 1026.67,
+        "vat_amount": 152.16,
+        "product_price": 1700.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-01"
+    },
+    {
+        "media_barcode": "159222404000501",
+        "purchase_price": 20.44,
+        "cpu": 24.0,
+        "vat_amount": 3.56,
+        "product_price": 65.0,
+        "balance_qty": 36,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "159222405901401",
+        "purchase_price": 724.02,
+        "cpu": 850.0,
+        "vat_amount": 125.98,
+        "product_price": 1100.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "159222406200801",
+        "purchase_price": 1.7,
+        "cpu": 2.0,
+        "vat_amount": 0.3,
+        "product_price": 4.0,
+        "balance_qty": 511,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-30"
+    },
+    {
+        "media_barcode": "159222409400801",
+        "purchase_price": 76.66,
+        "cpu": 90.0,
+        "vat_amount": 13.34,
+        "product_price": 120.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-10-21"
+    },
+    {
+        "media_barcode": "159222409500201",
+        "purchase_price": 5.79,
+        "cpu": 6.8,
+        "vat_amount": 1.01,
+        "product_price": 10.0,
+        "balance_qty": 68,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-02"
+    },
+    {
+        "media_barcode": "159223017700101",
+        "purchase_price": 41.61,
+        "cpu": 48.85,
+        "vat_amount": 7.24,
+        "product_price": 65.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-30"
+    },
+    {
+        "media_barcode": "159223017700302",
+        "purchase_price": 50.3,
+        "cpu": 59.05,
+        "vat_amount": 8.75,
+        "product_price": 80.0,
+        "balance_qty": 9,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-28"
+    },
+    {
+        "media_barcode": "6297001034712",
+        "purchase_price": 72.4,
+        "cpu": 85.0,
+        "vat_amount": 12.6,
+        "product_price": 120.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-28"
+    },
+    {
+        "media_barcode": "6297001034729",
+        "purchase_price": 72.4,
+        "cpu": 85.0,
+        "vat_amount": 12.6,
+        "product_price": 120.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-28"
+    },
+    {
+        "media_barcode": "8904238301019",
+        "purchase_price": 97.1,
+        "cpu": 114.0,
+        "vat_amount": 16.9,
+        "product_price": 140.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "8904238301125",
+        "purchase_price": 95.74,
+        "cpu": 112.4,
+        "vat_amount": 16.66,
+        "product_price": 140.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-28"
+    },
+    {
+        "media_barcode": "8904238301026",
+        "purchase_price": 95.93,
+        "cpu": 112.62,
+        "vat_amount": 16.69,
+        "product_price": 140.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-28"
+    },
+    {
+        "media_barcode": "8904238302542",
+        "purchase_price": 829.64,
+        "cpu": 974.0,
+        "vat_amount": 144.36,
+        "product_price": 1250.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-30"
+    },
+    {
+        "media_barcode": "8904238301484",
+        "purchase_price": 307.92,
+        "cpu": 361.5,
+        "vat_amount": 53.58,
+        "product_price": 485.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-28"
+    },
+    {
+        "media_barcode": "8908001158558",
+        "purchase_price": 323.68,
+        "cpu": 380.0,
+        "vat_amount": 56.32,
+        "product_price": 495.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8908001158954",
+        "purchase_price": 272.11,
+        "cpu": 319.46,
+        "vat_amount": 47.35,
+        "product_price": 435.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-01"
+    },
+    {
+        "media_barcode": "8908001158794",
+        "purchase_price": 315.07,
+        "cpu": 369.89,
+        "vat_amount": 54.82,
+        "product_price": 480.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "8908001158817",
+        "purchase_price": 315.16,
+        "cpu": 370.0,
+        "vat_amount": 54.84,
+        "product_price": 480.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8908001158800",
+        "purchase_price": 315.16,
+        "cpu": 370.0,
+        "vat_amount": 54.84,
+        "product_price": 480.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "8908001158305",
+        "purchase_price": 277.26,
+        "cpu": 325.5,
+        "vat_amount": 48.24,
+        "product_price": 435.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-29"
+    },
+    {
+        "media_barcode": "8908001158312",
+        "purchase_price": 281.06,
+        "cpu": 329.97,
+        "vat_amount": 48.91,
+        "product_price": 435.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-30"
+    },
+    {
+        "media_barcode": "8908001158596",
+        "purchase_price": 327.06,
+        "cpu": 383.97,
+        "vat_amount": 56.91,
+        "product_price": 495.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8908001158565",
+        "purchase_price": 333.9,
+        "cpu": 392.0,
+        "vat_amount": 58.1,
+        "product_price": 495.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-30"
+    },
+    {
+        "media_barcode": "8908001158572",
+        "purchase_price": 333.9,
+        "cpu": 392.0,
+        "vat_amount": 58.1,
+        "product_price": 495.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-28"
+    },
+    {
+        "media_barcode": "8908001158343",
+        "purchase_price": 278.25,
+        "cpu": 326.67,
+        "vat_amount": 48.42,
+        "product_price": 435.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "8904238302078",
+        "purchase_price": 309.2,
+        "cpu": 363.0,
+        "vat_amount": 53.8,
+        "product_price": 470.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-30"
+    },
+    {
+        "media_barcode": "8904238302085",
+        "purchase_price": 306.64,
+        "cpu": 360.0,
+        "vat_amount": 53.36,
+        "product_price": 435.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-28"
+    },
+    {
+        "media_barcode": "8904238302030",
+        "purchase_price": 308.35,
+        "cpu": 362.0,
+        "vat_amount": 53.65,
+        "product_price": 470.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8904238302023",
+        "purchase_price": 300.96,
+        "cpu": 353.33,
+        "vat_amount": 52.37,
+        "product_price": 435.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-28"
+    },
+    {
+        "media_barcode": "8908001158381",
+        "purchase_price": 121.81,
+        "cpu": 143.0,
+        "vat_amount": 21.19,
+        "product_price": 175.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-28"
+    },
+    {
+        "media_barcode": "8904238301262",
+        "purchase_price": 860.73,
+        "cpu": 1010.5,
+        "vat_amount": 149.77,
+        "product_price": 1250.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "8904238300098",
+        "purchase_price": 828.73,
+        "cpu": 972.93,
+        "vat_amount": 144.2,
+        "product_price": 1200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-28"
+    },
+    {
+        "media_barcode": "8904238300111",
+        "purchase_price": 828.73,
+        "cpu": 972.93,
+        "vat_amount": 144.2,
+        "product_price": 1200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-28"
+    },
+    {
+        "media_barcode": "8908001158022",
+        "purchase_price": 199.32,
+        "cpu": 234.0,
+        "vat_amount": 34.68,
+        "product_price": 280.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-28"
+    },
+    {
+        "media_barcode": "8904238302979",
+        "purchase_price": 119.25,
+        "cpu": 140.0,
+        "vat_amount": 20.75,
+        "product_price": 180.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-28"
+    },
+    {
+        "media_barcode": "8904238302986",
+        "purchase_price": 178.88,
+        "cpu": 210.0,
+        "vat_amount": 31.12,
+        "product_price": 260.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-30"
+    },
+    {
+        "media_barcode": "8908001158299",
+        "purchase_price": 161.11,
+        "cpu": 189.14,
+        "vat_amount": 28.03,
+        "product_price": 230.0,
+        "balance_qty": 7,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "8908001158077",
+        "purchase_price": 106.11,
+        "cpu": 124.57,
+        "vat_amount": 18.46,
+        "product_price": 160.0,
+        "balance_qty": 7,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "6291012244115",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "6291012244146",
+        "purchase_price": 132.64,
+        "cpu": 155.72,
+        "vat_amount": 23.08,
+        "product_price": 200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "6291012244153",
+        "purchase_price": 133.61,
+        "cpu": 156.86,
+        "vat_amount": 23.25,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "6291012244122",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "6291012244139",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-28"
+    },
+    {
+        "media_barcode": "8903387099952",
+        "purchase_price": 133.73,
+        "cpu": 157.0,
+        "vat_amount": 23.27,
+        "product_price": 200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "8903387099990",
+        "purchase_price": 133.73,
+        "cpu": 157.0,
+        "vat_amount": 23.27,
+        "product_price": 200.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-30"
+    },
+    {
+        "media_barcode": "8903387099945",
+        "purchase_price": 133.73,
+        "cpu": 157.0,
+        "vat_amount": 23.27,
+        "product_price": 200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "8903387099976",
+        "purchase_price": 132.56,
+        "cpu": 155.63,
+        "vat_amount": 23.07,
+        "product_price": 200.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-30"
+    },
+    {
+        "media_barcode": "8903387099969",
+        "purchase_price": 134.01,
+        "cpu": 157.33,
+        "vat_amount": 23.32,
+        "product_price": 200.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "8903387099983",
+        "purchase_price": 133.73,
+        "cpu": 157.0,
+        "vat_amount": 23.27,
+        "product_price": 200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "6297001034897",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "6297001034866",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "6297001034880",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "6297001034903",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "6297001034873",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "6297001034910",
+        "purchase_price": 134.58,
+        "cpu": 158.0,
+        "vat_amount": 23.42,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-28"
+    },
+    {
+        "media_barcode": "745760298860",
+        "purchase_price": 651.62,
+        "cpu": 765.0,
+        "vat_amount": 113.38,
+        "product_price": 810.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-30"
+    },
+    {
+        "media_barcode": "745760298846",
+        "purchase_price": 651.62,
+        "cpu": 765.0,
+        "vat_amount": 113.38,
+        "product_price": 810.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "745178953092",
+        "purchase_price": 528.11,
+        "cpu": 620.0,
+        "vat_amount": 91.89,
+        "product_price": 650.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-12-01"
+    },
+    {
+        "media_barcode": "745760298884",
+        "purchase_price": 672.91,
+        "cpu": 790.0,
+        "vat_amount": 117.09,
+        "product_price": 810.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "745178953207",
+        "purchase_price": 477.0,
+        "cpu": 560.0,
+        "vat_amount": 83.0,
+        "product_price": 625.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "745178953030",
+        "purchase_price": 647.36,
+        "cpu": 760.0,
+        "vat_amount": 112.64,
+        "product_price": 800.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-30"
+    },
+    {
+        "media_barcode": "745178953146",
+        "purchase_price": 477.0,
+        "cpu": 560.0,
+        "vat_amount": 83.0,
+        "product_price": 625.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-30"
+    },
+    {
+        "media_barcode": "745178953160",
+        "purchase_price": 494.04,
+        "cpu": 580.0,
+        "vat_amount": 85.96,
+        "product_price": 625.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-30"
+    },
+    {
+        "media_barcode": "745178953184",
+        "purchase_price": 477.0,
+        "cpu": 560.0,
+        "vat_amount": 83.0,
+        "product_price": 625.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-30"
+    },
+    {
+        "media_barcode": "745760298853",
+        "purchase_price": 665.82,
+        "cpu": 781.67,
+        "vat_amount": 115.85,
+        "product_price": 810.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-30"
+    },
+    {
+        "media_barcode": "127920500103501",
+        "purchase_price": 319.42,
+        "cpu": 375.0,
+        "vat_amount": 55.58,
+        "product_price": 525.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-01"
+    },
+    {
+        "media_barcode": "107210007501101",
+        "purchase_price": 6.0,
+        "cpu": 7.04,
+        "vat_amount": 1.04,
+        "product_price": 8.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "107210007501102",
+        "purchase_price": 6.0,
+        "cpu": 7.04,
+        "vat_amount": 1.04,
+        "product_price": 8.0,
+        "balance_qty": 55,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "107210007501103",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "107210005200301",
+        "purchase_price": 8.99,
+        "cpu": 10.56,
+        "vat_amount": 1.57,
+        "product_price": 12.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "107210089800102",
+        "purchase_price": 6.75,
+        "cpu": 7.92,
+        "vat_amount": 1.17,
+        "product_price": 9.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-01"
+    },
+    {
+        "media_barcode": "107210012700601",
+        "purchase_price": 16.49,
+        "cpu": 19.36,
+        "vat_amount": 2.87,
+        "product_price": 22.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "107210053001601",
+        "purchase_price": 3.37,
+        "cpu": 3.96,
+        "vat_amount": 0.59,
+        "product_price": 4.5,
+        "balance_qty": 80,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-01"
+    },
+    {
+        "media_barcode": "107210053001602",
+        "purchase_price": 4.5,
+        "cpu": 5.28,
+        "vat_amount": 0.78,
+        "product_price": 6.0,
+        "balance_qty": 80,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "107210026901601",
+        "purchase_price": 6.75,
+        "cpu": 7.92,
+        "vat_amount": 1.17,
+        "product_price": 9.0,
+        "balance_qty": 100,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "8904406198670",
+        "purchase_price": 74.96,
+        "cpu": 88.0,
+        "vat_amount": 13.04,
+        "product_price": 130.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-11-30"
+    },
+    {
+        "media_barcode": "8904390203824",
+        "purchase_price": 269.77,
+        "cpu": 316.71,
+        "vat_amount": 46.94,
+        "product_price": 399.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8904390208034",
+        "purchase_price": 110.73,
+        "cpu": 130.0,
+        "vat_amount": 19.27,
+        "product_price": 150.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8904390206603",
+        "purchase_price": 60.28,
+        "cpu": 70.77,
+        "vat_amount": 10.49,
+        "product_price": 99.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-03-30"
+    },
+    {
+        "media_barcode": "8904390200304",
+        "purchase_price": 254.26,
+        "cpu": 298.5,
+        "vat_amount": 44.24,
+        "product_price": 349.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-31"
+    },
+    {
+        "media_barcode": "8904390202902",
+        "purchase_price": 442.93,
+        "cpu": 520.0,
+        "vat_amount": 77.07,
+        "product_price": 599.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "8904390204005",
+        "purchase_price": 432.71,
+        "cpu": 508.0,
+        "vat_amount": 75.29,
+        "product_price": 599.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-30"
+    },
+    {
+        "media_barcode": "8904390203732",
+        "purchase_price": 517.1,
+        "cpu": 607.07,
+        "vat_amount": 89.97,
+        "product_price": 699.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "8904390200649",
+        "purchase_price": 189.52,
+        "cpu": 222.5,
+        "vat_amount": 32.98,
+        "product_price": 275.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-30"
+    },
+    {
+        "media_barcode": "8904390203831",
+        "purchase_price": 271.88,
+        "cpu": 319.19,
+        "vat_amount": 47.31,
+        "product_price": 399.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-09-30"
+    },
+    {
+        "media_barcode": "8904390200533",
+        "purchase_price": 579.22,
+        "cpu": 680.0,
+        "vat_amount": 100.78,
+        "product_price": 799.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-30"
+    },
+    {
+        "media_barcode": "8904390203725",
+        "purchase_price": 517.04,
+        "cpu": 607.0,
+        "vat_amount": 89.96,
+        "product_price": 699.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "8904390200526",
+        "purchase_price": 517.04,
+        "cpu": 607.0,
+        "vat_amount": 89.96,
+        "product_price": 699.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "8901030704727",
+        "purchase_price": 115.84,
+        "cpu": 136.0,
+        "vat_amount": 20.16,
+        "product_price": 170.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-30"
+    },
+    {
+        "media_barcode": "8901030704734",
+        "purchase_price": 214.63,
+        "cpu": 251.97,
+        "vat_amount": 37.34,
+        "product_price": 320.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-30"
+    },
+    {
+        "media_barcode": "8941102469642",
+        "purchase_price": 46.21,
+        "cpu": 54.25,
+        "vat_amount": 8.04,
+        "product_price": 60.0,
+        "balance_qty": 119,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-30"
+    },
+    {
+        "media_barcode": "8941102462575",
+        "purchase_price": 119.65,
+        "cpu": 140.47,
+        "vat_amount": 20.82,
+        "product_price": 160.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "118715700500101",
+        "purchase_price": 315.16,
+        "cpu": 370.0,
+        "vat_amount": 54.84,
+        "product_price": 430.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144513513500401",
+        "purchase_price": 1159.28,
+        "cpu": 1361.0,
+        "vat_amount": 201.72,
+        "product_price": 1488.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "111416101400901",
+        "purchase_price": 511.07,
+        "cpu": 600.0,
+        "vat_amount": 88.93,
+        "product_price": 690.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "8906087778264",
+        "purchase_price": 553.66,
+        "cpu": 650.0,
+        "vat_amount": 96.34,
+        "product_price": 820.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "8902061291132",
+        "purchase_price": 434.41,
+        "cpu": 510.0,
+        "vat_amount": 75.59,
+        "product_price": 700.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "8888336014227",
+        "purchase_price": 1235.09,
+        "cpu": 1450.0,
+        "vat_amount": 214.91,
+        "product_price": 1700.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-06-30"
+    },
+    {
+        "media_barcode": "160723034400101",
+        "purchase_price": 55.37,
+        "cpu": 65.0,
+        "vat_amount": 9.63,
+        "product_price": 100.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-30"
+    },
+    {
+        "media_barcode": "8901399808012",
+        "purchase_price": 218.06,
+        "cpu": 256.0,
+        "vat_amount": 37.94,
+        "product_price": 320.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-01-28"
+    },
+    {
+        "media_barcode": "6297000669243",
+        "purchase_price": 374.79,
+        "cpu": 440.0,
+        "vat_amount": 65.21,
+        "product_price": 550.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-30"
+    },
+    {
+        "media_barcode": "8888202045720",
+        "purchase_price": 252.13,
+        "cpu": 296.0,
+        "vat_amount": 43.87,
+        "product_price": 370.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-30"
+    },
+    {
+        "media_barcode": "8935212807562",
+        "purchase_price": 190.8,
+        "cpu": 224.0,
+        "vat_amount": 33.2,
+        "product_price": 280.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-30"
+    },
+    {
+        "media_barcode": "6297000669335",
+        "purchase_price": 218.06,
+        "cpu": 256.0,
+        "vat_amount": 37.94,
+        "product_price": 320.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-10-30"
+    },
+    {
+        "media_barcode": "6297000442174",
+        "purchase_price": 218.06,
+        "cpu": 256.0,
+        "vat_amount": 37.94,
+        "product_price": 320.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-30"
+    },
+    {
+        "media_barcode": "4035773088746",
+        "purchase_price": 163.54,
+        "cpu": 192.0,
+        "vat_amount": 28.46,
+        "product_price": 240.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-28"
+    },
+    {
+        "media_barcode": "8935212803908",
+        "purchase_price": 136.29,
+        "cpu": 160.0,
+        "vat_amount": 23.71,
+        "product_price": 200.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "6297000838823",
+        "purchase_price": 163.54,
+        "cpu": 192.0,
+        "vat_amount": 28.46,
+        "product_price": 240.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-04-28"
+    },
+    {
+        "media_barcode": "103810115900102",
+        "purchase_price": 11.09,
+        "cpu": 13.02,
+        "vat_amount": 1.93,
+        "product_price": 15.0,
+        "balance_qty": 24,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "103810116100201",
+        "purchase_price": 7.37,
+        "cpu": 8.65,
+        "vat_amount": 1.28,
+        "product_price": 10.0,
+        "balance_qty": 410,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-07-01"
+    },
+    {
+        "media_barcode": "103810116100202",
+        "purchase_price": 11.79,
+        "cpu": 13.84,
+        "vat_amount": 2.05,
+        "product_price": 16.0,
+        "balance_qty": 88,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103810112300701",
+        "purchase_price": 11.06,
+        "cpu": 12.98,
+        "vat_amount": 1.92,
+        "product_price": 15.0,
+        "balance_qty": 38,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-02-01"
+    },
+    {
+        "media_barcode": "103810112300702",
+        "purchase_price": 29.47,
+        "cpu": 34.6,
+        "vat_amount": 5.13,
+        "product_price": 40.0,
+        "balance_qty": 34,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "103810118000101",
+        "purchase_price": 7.37,
+        "cpu": 8.65,
+        "vat_amount": 1.28,
+        "product_price": 10.0,
+        "balance_qty": 105,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "144911240301001",
+        "purchase_price": 4.34,
+        "cpu": 5.1,
+        "vat_amount": 0.76,
+        "product_price": 6.0,
+        "balance_qty": 110,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144911243600201",
+        "purchase_price": 25.68,
+        "cpu": 30.15,
+        "vat_amount": 4.47,
+        "product_price": 35.0,
+        "balance_qty": 7,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "144911247800201",
+        "purchase_price": 8.84,
+        "cpu": 10.38,
+        "vat_amount": 1.54,
+        "product_price": 12.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-09-01"
+    },
+    {
+        "media_barcode": "144950101000101",
+        "purchase_price": 8.82,
+        "cpu": 10.35,
+        "vat_amount": 1.53,
+        "product_price": 12.0,
+        "balance_qty": 136,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "144950101500101",
+        "purchase_price": 1031.6,
+        "cpu": 1211.1,
+        "vat_amount": 179.5,
+        "product_price": 1400.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103810208800101",
+        "purchase_price": 154.52,
+        "cpu": 181.41,
+        "vat_amount": 26.89,
+        "product_price": 200.0,
+        "balance_qty": 8,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "144912111900401",
+        "purchase_price": 147.38,
+        "cpu": 173.02,
+        "vat_amount": 25.64,
+        "product_price": 200.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103810222700101",
+        "purchase_price": 147.38,
+        "cpu": 173.02,
+        "vat_amount": 25.64,
+        "product_price": 200.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103810221800101",
+        "purchase_price": 110.52,
+        "cpu": 129.75,
+        "vat_amount": 19.23,
+        "product_price": 150.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "144912126800101",
+        "purchase_price": 184.22,
+        "cpu": 216.27,
+        "vat_amount": 32.05,
+        "product_price": 250.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "144912127600201",
+        "purchase_price": 1105.28,
+        "cpu": 1297.6,
+        "vat_amount": 192.32,
+        "product_price": 1500.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "144912128600101",
+        "purchase_price": 59.63,
+        "cpu": 70.01,
+        "vat_amount": 10.38,
+        "product_price": 100.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103810400300301",
+        "purchase_price": 118.25,
+        "cpu": 138.82,
+        "vat_amount": 20.57,
+        "product_price": 160.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "103810406300101",
+        "purchase_price": 184.22,
+        "cpu": 216.27,
+        "vat_amount": 32.05,
+        "product_price": 250.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-01-01"
+    },
+    {
+        "media_barcode": "144915833900701",
+        "purchase_price": 411.75,
+        "cpu": 483.39,
+        "vat_amount": 71.64,
+        "product_price": 560.0,
+        "balance_qty": 5,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-01"
+    },
+    {
+        "media_barcode": "144915833900801",
+        "purchase_price": 330.15,
+        "cpu": 387.6,
+        "vat_amount": 57.45,
+        "product_price": 450.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "144915833900802",
+        "purchase_price": 513.56,
+        "cpu": 602.92,
+        "vat_amount": 89.36,
+        "product_price": 700.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "144915834500501",
+        "purchase_price": 1467.33,
+        "cpu": 1722.64,
+        "vat_amount": 255.31,
+        "product_price": 2000.0,
+        "balance_qty": 4,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103814500600102",
+        "purchase_price": 62.82,
+        "cpu": 73.75,
+        "vat_amount": 10.93,
+        "product_price": 85.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "103811308400101",
+        "purchase_price": 280.02,
+        "cpu": 328.74,
+        "vat_amount": 48.72,
+        "product_price": 380.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-12-01"
+    },
+    {
+        "media_barcode": "103811308000101",
+        "purchase_price": 117.9,
+        "cpu": 138.41,
+        "vat_amount": 20.51,
+        "product_price": 160.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103811303400301",
+        "purchase_price": 51.74,
+        "cpu": 60.74,
+        "vat_amount": 9.0,
+        "product_price": 70.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103811303400302",
+        "purchase_price": 110.52,
+        "cpu": 129.75,
+        "vat_amount": 19.23,
+        "product_price": 150.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103813902000101",
+        "purchase_price": 55.26,
+        "cpu": 64.88,
+        "vat_amount": 9.62,
+        "product_price": 75.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "144950900300101",
+        "purchase_price": 147.38,
+        "cpu": 173.02,
+        "vat_amount": 25.64,
+        "product_price": 200.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103813204500101",
+        "purchase_price": 162.59,
+        "cpu": 190.88,
+        "vat_amount": 28.29,
+        "product_price": 220.0,
+        "balance_qty": 3,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103813204400102",
+        "purchase_price": 88.7,
+        "cpu": 104.13,
+        "vat_amount": 15.43,
+        "product_price": 120.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-10-01"
+    },
+    {
+        "media_barcode": "103813207000101",
+        "purchase_price": 184.22,
+        "cpu": 216.27,
+        "vat_amount": 32.05,
+        "product_price": 250.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103811202700101",
+        "purchase_price": 331.59,
+        "cpu": 389.29,
+        "vat_amount": 57.7,
+        "product_price": 450.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "103810607600101",
+        "purchase_price": 90.23,
+        "cpu": 105.93,
+        "vat_amount": 15.7,
+        "product_price": 120.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-01"
+    },
+    {
+        "media_barcode": "103810603800701",
+        "purchase_price": 184.12,
+        "cpu": 216.16,
+        "vat_amount": 32.04,
+        "product_price": 250.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-01"
+    },
+    {
+        "media_barcode": "144922511600101",
+        "purchase_price": 165.4,
+        "cpu": 194.18,
+        "vat_amount": 28.78,
+        "product_price": 250.0,
+        "balance_qty": 2,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "103810924900101",
+        "purchase_price": 359.78,
+        "cpu": 422.38,
+        "vat_amount": 62.6,
+        "product_price": 500.0,
+        "balance_qty": 1,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "103810087802901",
+        "purchase_price": 11.06,
+        "cpu": 12.98,
+        "vat_amount": 1.92,
+        "product_price": 15.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "103810030000401",
+        "purchase_price": 25.79,
+        "cpu": 30.28,
+        "vat_amount": 4.49,
+        "product_price": 35.0,
+        "balance_qty": 37,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "103810030000402",
+        "purchase_price": 44.21,
+        "cpu": 51.9,
+        "vat_amount": 7.69,
+        "product_price": 60.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144922719303101",
+        "purchase_price": 4.42,
+        "cpu": 5.19,
+        "vat_amount": 0.77,
+        "product_price": 6.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-11-01"
+    },
+    {
+        "media_barcode": "103810005700401",
+        "purchase_price": 22.1,
+        "cpu": 25.95,
+        "vat_amount": 3.85,
+        "product_price": 30.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "103810011400202",
+        "purchase_price": 7.36,
+        "cpu": 8.64,
+        "vat_amount": 1.28,
+        "product_price": 10.0,
+        "balance_qty": 75,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144922727100601",
+        "purchase_price": 29.47,
+        "cpu": 34.6,
+        "vat_amount": 5.13,
+        "product_price": 40.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "103810098900301",
+        "purchase_price": 57.57,
+        "cpu": 67.59,
+        "vat_amount": 10.02,
+        "product_price": 80.0,
+        "balance_qty": 28,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "144922753202002",
+        "purchase_price": 4.39,
+        "cpu": 5.15,
+        "vat_amount": 0.76,
+        "product_price": 6.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-12-01"
+    },
+    {
+        "media_barcode": "103810059300403",
+        "purchase_price": 3.68,
+        "cpu": 4.32,
+        "vat_amount": 0.64,
+        "product_price": 5.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-08-01"
+    },
+    {
+        "media_barcode": "103810059300404",
+        "purchase_price": 6.99,
+        "cpu": 8.21,
+        "vat_amount": 1.22,
+        "product_price": 9.5,
+        "balance_qty": 19,
+        "purchase_vat": 17.4,
+        "expire_date": "2028-01-01"
+    },
+    {
+        "media_barcode": "103810020500201",
+        "purchase_price": 187.97,
+        "cpu": 220.68,
+        "vat_amount": 32.71,
+        "product_price": 300.0,
+        "balance_qty": 6,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103810021601501",
+        "purchase_price": 8.11,
+        "cpu": 9.52,
+        "vat_amount": 1.41,
+        "product_price": 11.0,
+        "balance_qty": 32,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-09-01"
+    },
+    {
+        "media_barcode": "103810021601502",
+        "purchase_price": 9.57,
+        "cpu": 11.24,
+        "vat_amount": 1.67,
+        "product_price": 13.0,
+        "balance_qty": 104,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "103810060600201",
+        "purchase_price": 14.74,
+        "cpu": 17.3,
+        "vat_amount": 2.56,
+        "product_price": 20.0,
+        "balance_qty": 24,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-30"
+    },
+    {
+        "media_barcode": "103810074300201",
+        "purchase_price": 8.84,
+        "cpu": 10.38,
+        "vat_amount": 1.54,
+        "product_price": 12.0,
+        "balance_qty": 38,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144922776200601",
+        "purchase_price": 3.57,
+        "cpu": 4.19,
+        "vat_amount": 0.62,
+        "product_price": 5.0,
+        "balance_qty": 37,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "144922782700103",
+        "purchase_price": 25.79,
+        "cpu": 30.28,
+        "vat_amount": 4.49,
+        "product_price": 35.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-03-01"
+    },
+    {
+        "media_barcode": "103810023600201",
+        "purchase_price": 125.43,
+        "cpu": 147.26,
+        "vat_amount": 21.83,
+        "product_price": 195.0,
+        "balance_qty": 9,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-03-01"
+    },
+    {
+        "media_barcode": "103810081800101",
+        "purchase_price": 6.89,
+        "cpu": 8.09,
+        "vat_amount": 1.2,
+        "product_price": 9.0,
+        "balance_qty": 161,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "103810080700101",
+        "purchase_price": 1.48,
+        "cpu": 1.74,
+        "vat_amount": 0.26,
+        "product_price": 2.0,
+        "balance_qty": 80,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "144922794300101",
+        "purchase_price": 40.53,
+        "cpu": 47.58,
+        "vat_amount": 7.05,
+        "product_price": 55.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144922794900901",
+        "purchase_price": 18.42,
+        "cpu": 21.63,
+        "vat_amount": 3.21,
+        "product_price": 25.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-09-01"
+    },
+    {
+        "media_barcode": "144922795600301",
+        "purchase_price": 7.37,
+        "cpu": 8.65,
+        "vat_amount": 1.28,
+        "product_price": 10.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-07-01"
+    },
+    {
+        "media_barcode": "144922797100501",
+        "purchase_price": 11.06,
+        "cpu": 12.98,
+        "vat_amount": 1.92,
+        "product_price": 15.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "144922797200501",
+        "purchase_price": 11.06,
+        "cpu": 12.98,
+        "vat_amount": 1.92,
+        "product_price": 15.0,
+        "balance_qty": 64,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-08-01"
+    },
+    {
+        "media_barcode": "144922807500401",
+        "purchase_price": 11.06,
+        "cpu": 12.98,
+        "vat_amount": 1.92,
+        "product_price": 15.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-05-01"
+    },
+    {
+        "media_barcode": "103820248000101",
+        "purchase_price": 7.37,
+        "cpu": 8.65,
+        "vat_amount": 1.28,
+        "product_price": 10.0,
+        "balance_qty": 70,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144922824400501",
+        "purchase_price": 3.69,
+        "cpu": 4.33,
+        "vat_amount": 0.64,
+        "product_price": 5.0,
+        "balance_qty": 50,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-04-01"
+    },
+    {
+        "media_barcode": "103820221700301",
+        "purchase_price": 58.95,
+        "cpu": 69.21,
+        "vat_amount": 10.26,
+        "product_price": 80.0,
+        "balance_qty": 10,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-03-01"
+    },
+    {
+        "media_barcode": "144922853701301",
+        "purchase_price": 5.16,
+        "cpu": 6.06,
+        "vat_amount": 0.9,
+        "product_price": 7.0,
+        "balance_qty": 90,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-01"
+    },
+    {
+        "media_barcode": "144922853701302",
+        "purchase_price": 7.37,
+        "cpu": 8.65,
+        "vat_amount": 1.28,
+        "product_price": 10.0,
+        "balance_qty": 60,
+        "purchase_vat": 17.4,
+        "expire_date": "2025-08-01"
+    },
+    {
+        "media_barcode": "144922854000501",
+        "purchase_price": 8.84,
+        "cpu": 10.38,
+        "vat_amount": 1.54,
+        "product_price": 12.0,
+        "balance_qty": 20,
+        "purchase_vat": 17.4,
+        "expire_date": "2026-06-01"
+    },
+    {
+        "media_barcode": "144922854000502",
+        "purchase_price": 14.74,
+        "cpu": 17.3,
+        "vat_amount": 2.56,
+        "product_price": 20.0,
+        "balance_qty": 40,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-05-01"
+    },
+    {
+        "media_barcode": "144922854500301",
+        "purchase_price": 8.84,
+        "cpu": 10.38,
+        "vat_amount": 1.54,
+        "product_price": 12.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-02-01"
+    },
+    {
+        "media_barcode": "144922854500302",
+        "purchase_price": 4.42,
+        "cpu": 5.19,
+        "vat_amount": 0.77,
+        "product_price": 6.0,
+        "balance_qty": 30,
+        "purchase_vat": 17.4,
+        "expire_date": "2027-01-01"
+    },
+    {
+        "media_barcode": "4015630018284",
+        "purchase_price": 1058.85,
+        "cpu": 1211.33,
+        "vat_amount": 152.48,
+        "product_price": 1347.0,
+        "balance_qty": 2,
+        "purchase_vat": 14.4,
+        "expire_date": "2027-07-01"
+    }
+]

@@ -1,0 +1,1027 @@
+[
+    {
+        "id": 1348,
+        "Order_Status": "cancelled",
+        "Customer_Name": "8801753801387",
+        "address": "02 02 Korichia, Bagerhat Bazar,Jashore Bagerhat Bazar, Jashore.",
+        "customer_phone": "+8801753801387",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "161.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": "Other, Delivery charge isn't mentioned. So, the customer won't pay it.",
+        "cancellation_reason_type": "other",
+        "createdAt": "07-08-2025",
+        "order_item": [
+            {
+                "id": 1656,
+                "product_id": 153,
+                "product_name": "SUZYME- 325 MG",
+                "Quantity": 46,
+                "pricePerItem": "3.5100"
+            }
+        ]
+    },
+    {
+        "id": 1349,
+        "Order_Status": "pending",
+        "Customer_Name": "\u09ae\u09cb\u0983 \u09ae\u09bf\u09b2\u09cd\u099f\u09a8 \u0996\u09be\u09a8",
+        "address": "gbgbg gbgbg yhybhn fvtv",
+        "customer_phone": "+8801997577763",
+        "Payment_Method": "COD",
+        "Order_Type": "Express",
+        "Total_Price": "130.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "13-08-2025",
+        "order_item": [
+            {
+                "id": 1657,
+                "product_id": 1222,
+                "product_name": "NAPA- 250MG",
+                "Quantity": 6,
+                "pricePerItem": "5.0000"
+            }
+        ]
+    },
+    {
+        "id": 1350,
+        "Order_Status": "pending",
+        "Customer_Name": "Mazharul islam",
+        "address": "test  test  test test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "23.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "14-08-2025",
+        "order_item": [
+            {
+                "id": 1658,
+                "product_id": 320,
+                "product_name": "ZIF- 61/150/500",
+                "Quantity": 1,
+                "pricePerItem": "3.0100"
+            },
+            {
+                "id": 1659,
+                "product_id": 3498,
+                "product_name": "AH- 10 ML",
+                "Quantity": 1,
+                "pricePerItem": "20.1000"
+            }
+        ]
+    },
+    {
+        "id": 1351,
+        "Order_Status": "pending",
+        "Customer_Name": "Mazharul islam",
+        "address": "Test Test Test  Test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "2.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "14-08-2025",
+        "order_item": [
+            {
+                "id": 1660,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 1,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1352,
+        "Order_Status": "pending",
+        "Customer_Name": "Mazharul islam",
+        "address": "Bogura Bogura test test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "231.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "14-08-2025",
+        "order_item": [
+            {
+                "id": 1661,
+                "product_id": 7759,
+                "product_name": "NAFGAL- 30 GM",
+                "Quantity": 1,
+                "pricePerItem": "230.0000"
+            },
+            {
+                "id": 1662,
+                "product_id": 3825,
+                "product_name": "VC- 250 MG",
+                "Quantity": 1,
+                "pricePerItem": "1.9000"
+            }
+        ]
+    },
+    {
+        "id": 1353,
+        "Order_Status": "pending",
+        "Customer_Name": "Mazharul islam",
+        "address": "test  test  t t",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "9.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "14-08-2025",
+        "order_item": [
+            {
+                "id": 1663,
+                "product_id": 1343,
+                "product_name": "NAPA- 500MG (PER PCS)",
+                "Quantity": 8,
+                "pricePerItem": "1.2000"
+            }
+        ]
+    },
+    {
+        "id": 1354,
+        "Order_Status": "pending",
+        "Customer_Name": "\u09ae\u09cb\u0983 \u09ae\u09bf\u09b2\u09cd\u099f\u09a8 \u0996\u09be\u09a8",
+        "address": "test test tets  test",
+        "customer_phone": "+8801997577763",
+        "Payment_Method": "COD",
+        "Order_Type": "Express",
+        "Total_Price": "8436.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "14-08-2025",
+        "order_item": [
+            {
+                "id": 1664,
+                "product_id": 8476,
+                "product_name": "LM- 2.5 MG",
+                "Quantity": 14,
+                "pricePerItem": "7.0000"
+            },
+            {
+                "id": 1665,
+                "product_id": 1361,
+                "product_name": "TELMA- 40 MG",
+                "Quantity": 10,
+                "pricePerItem": "12.5000"
+            },
+            {
+                "id": 1666,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 10,
+                "pricePerItem": "2.0000"
+            },
+            {
+                "id": 1667,
+                "product_id": 2087,
+                "product_name": "SPAN- 40 MG",
+                "Quantity": 14,
+                "pricePerItem": "1.7600"
+            },
+            {
+                "id": 1668,
+                "product_id": 2283,
+                "product_name": "GTN- 200 SPRAYS",
+                "Quantity": 1,
+                "pricePerItem": "270.0000"
+            },
+            {
+                "id": 1669,
+                "product_id": 2718,
+                "product_name": "JANMET- 500 MG",
+                "Quantity": 17,
+                "pricePerItem": "16.0400"
+            },
+            {
+                "id": 1670,
+                "product_id": 8272,
+                "product_name": "HIT- RED-400 ML",
+                "Quantity": 21,
+                "pricePerItem": "350.0000"
+            },
+            {
+                "id": 1671,
+                "product_id": 6381,
+                "product_name": "REX- 6+200+50 MG",
+                "Quantity": 1,
+                "pricePerItem": "90.3000"
+            },
+            {
+                "id": 1672,
+                "product_id": 3825,
+                "product_name": "VC- 250 MG",
+                "Quantity": 45,
+                "pricePerItem": "1.9000"
+            }
+        ]
+    },
+    {
+        "id": 1355,
+        "Order_Status": "pending",
+        "Customer_Name": "Mazharul islam",
+        "address": "test test ggg test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "35.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "14-08-2025",
+        "order_item": [
+            {
+                "id": 1673,
+                "product_id": 8116,
+                "product_name": "MIC- 10 GM",
+                "Quantity": 1,
+                "pricePerItem": "35.0000"
+            }
+        ]
+    },
+    {
+        "id": 1356,
+        "Order_Status": "pending",
+        "Customer_Name": "\u09ae\u09cb\u0983 \u09ae\u09bf\u09b2\u09cd\u099f\u09a8 \u0996\u09be\u09a8",
+        "address": "test test test test",
+        "customer_phone": "+8801997577763",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "176.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "17-08-2025",
+        "order_item": [
+            {
+                "id": 1674,
+                "product_id": 1216,
+                "product_name": "NAPA- 15ML",
+                "Quantity": 1,
+                "pricePerItem": "14.8200"
+            },
+            {
+                "id": 1675,
+                "product_id": 7072,
+                "product_name": "TAF- 25 MG",
+                "Quantity": 1,
+                "pricePerItem": "160.0000"
+            },
+            {
+                "id": 1676,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 1,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1357,
+        "Order_Status": "pending",
+        "Customer_Name": "Seba",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "25.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "17-08-2025",
+        "order_item": [
+            {
+                "id": 1677,
+                "product_id": 3595,
+                "product_name": "NAPSEC- 500 MG",
+                "Quantity": 1,
+                "pricePerItem": "11.0000"
+            },
+            {
+                "id": 1678,
+                "product_id": 1216,
+                "product_name": "NAPA- 15ML",
+                "Quantity": 1,
+                "pricePerItem": "14.8200"
+            }
+        ]
+    },
+    {
+        "id": 1358,
+        "Order_Status": "pending",
+        "Customer_Name": "Seba",
+        "address": "test test test test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "45.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "17-08-2025",
+        "order_item": [
+            {
+                "id": 1679,
+                "product_id": 3498,
+                "product_name": "AH- 10 ML",
+                "Quantity": 1,
+                "pricePerItem": "20.1000"
+            },
+            {
+                "id": 1680,
+                "product_id": 7329,
+                "product_name": "U4- .",
+                "Quantity": 1,
+                "pricePerItem": "5.0100"
+            },
+            {
+                "id": 1681,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 10,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1359,
+        "Order_Status": "pending",
+        "Customer_Name": "\u09ae\u09cb: \u09ae\u09be\u099d\u09be\u09b0\u09c1\u09b2 \u0987\u09b8\u09b2\u09be\u09ae",
+        "address": "Test Test Test Test ",
+        "customer_phone": "+8801733504679",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "14.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "17-08-2025",
+        "order_item": [
+            {
+                "id": 1682,
+                "product_id": 1216,
+                "product_name": "NAPA- 15ML",
+                "Quantity": 1,
+                "pricePerItem": "14.8200"
+            }
+        ]
+    },
+    {
+        "id": 1360,
+        "Order_Status": "pending",
+        "Customer_Name": "Onel Plus",
+        "address": "test test test test",
+        "customer_phone": "+8801540168785",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "35.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "17-08-2025",
+        "order_item": [
+            {
+                "id": 1683,
+                "product_id": 1245,
+                "product_name": "NAPA- 60ML",
+                "Quantity": 1,
+                "pricePerItem": "35.0000"
+            }
+        ]
+    },
+    {
+        "id": 1361,
+        "Order_Status": "pending",
+        "Customer_Name": "Mazharul islam",
+        "address": "test test Test test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "111030.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "18-08-2025",
+        "order_item": [
+            {
+                "id": 1684,
+                "product_id": 2795,
+                "product_name": "ALEXA PFS- 6000IU/60 ML",
+                "Quantity": 185,
+                "pricePerItem": "600.0000"
+            },
+            {
+                "id": 1685,
+                "product_id": 320,
+                "product_name": "ZIF- 61/150/500",
+                "Quantity": 10,
+                "pricePerItem": "3.0100"
+            }
+        ]
+    },
+    {
+        "id": 1362,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "847.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "19-08-2025",
+        "order_item": [
+            {
+                "id": 1686,
+                "product_id": 247,
+                "product_name": "LNC- 10 MG",
+                "Quantity": 1,
+                "pricePerItem": "270.0000"
+            },
+            {
+                "id": 1687,
+                "product_id": 2186,
+                "product_name": "NID- 20 MG",
+                "Quantity": 7,
+                "pricePerItem": "82.5000"
+            }
+        ]
+    },
+    {
+        "id": 1363,
+        "Order_Status": "pending",
+        "Customer_Name": "Milton",
+        "address": "test test test test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "1170.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "19-08-2025",
+        "order_item": [
+            {
+                "id": 1688,
+                "product_id": 320,
+                "product_name": "ZIF- 61/150/500",
+                "Quantity": 389,
+                "pricePerItem": "3.0100"
+            }
+        ]
+    },
+    {
+        "id": 1364,
+        "Order_Status": "pending",
+        "Customer_Name": "Test",
+        "address": "ghhj ghhj test n hhgf",
+        "customer_phone": "+8801844476984",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "14.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "20-08-2025",
+        "order_item": [
+            {
+                "id": 1689,
+                "product_id": 1216,
+                "product_name": "NAPA- 15ML",
+                "Quantity": 1,
+                "pricePerItem": "14.8200"
+            }
+        ]
+    },
+    {
+        "id": 1365,
+        "Order_Status": "pending",
+        "Customer_Name": "Test",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Express",
+        "Total_Price": "340.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "20-08-2025",
+        "order_item": [
+            {
+                "id": 1690,
+                "product_id": 963,
+                "product_name": "OSARTIL- 100 MG",
+                "Quantity": 20,
+                "pricePerItem": "12.0000"
+            }
+        ]
+    },
+    {
+        "id": 1366,
+        "Order_Status": "pending",
+        "Customer_Name": "Md. Arafat",
+        "address": "Dhaka  Dhaka  8o motijhil",
+        "customer_phone": "+8801715855182",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "7.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "21-08-2025",
+        "order_item": [
+            {
+                "id": 1691,
+                "product_id": 8476,
+                "product_name": "LM- 2.5 MG",
+                "Quantity": 1,
+                "pricePerItem": "7.0000"
+            }
+        ]
+    },
+    {
+        "id": 1367,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "110.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "21-08-2025",
+        "order_item": [
+            {
+                "id": 1692,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 55,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1368,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "110.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "21-08-2025",
+        "order_item": [
+            {
+                "id": 1693,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 55,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1369,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "12.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "21-08-2025",
+        "order_item": [
+            {
+                "id": 1694,
+                "product_id": 963,
+                "product_name": "OSARTIL- 100 MG",
+                "Quantity": 1,
+                "pricePerItem": "12.0000"
+            }
+        ]
+    },
+    {
+        "id": 1370,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "test  test  test test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "340.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "21-08-2025",
+        "order_item": [
+            {
+                "id": 1695,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 170,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1371,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "test test test test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "35.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "21-08-2025",
+        "order_item": [
+            {
+                "id": 1696,
+                "product_id": 1245,
+                "product_name": "NAPA- 60ML",
+                "Quantity": 1,
+                "pricePerItem": "35.0000"
+            }
+        ]
+    },
+    {
+        "id": 1372,
+        "Order_Status": "pending",
+        "Customer_Name": "Mushfiq",
+        "address": "Test  Test  Test Test",
+        "customer_phone": "+8801997577763",
+        "Payment_Method": "COD",
+        "Order_Type": "Express",
+        "Total_Price": "115.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "24-08-2025",
+        "order_item": [
+            {
+                "id": 1697,
+                "product_id": 3914,
+                "product_name": "NESO- 500MG",
+                "Quantity": 1,
+                "pricePerItem": "15.0000"
+            }
+        ]
+    },
+    {
+        "id": 1373,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon",
+        "address": "test test test test",
+        "customer_phone": "+8801856670633",
+        "Payment_Method": "COD",
+        "Order_Type": "Express",
+        "Total_Price": "880.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "24-08-2025",
+        "order_item": [
+            {
+                "id": 1698,
+                "product_id": 7547,
+                "product_name": "XICLAV GFS- 70 ML",
+                "Quantity": 3,
+                "pricePerItem": "250.0000"
+            },
+            {
+                "id": 1699,
+                "product_id": 7329,
+                "product_name": "U4- .",
+                "Quantity": 6,
+                "pricePerItem": "5.0100"
+            }
+        ]
+    },
+    {
+        "id": 1374,
+        "Order_Status": "pending",
+        "Customer_Name": "Milton",
+        "address": "Test  Test  Test Test",
+        "customer_phone": "+8801851759729",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "25.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "25-08-2025",
+        "order_item": [
+            {
+                "id": 1700,
+                "product_id": 3830,
+                "product_name": "AZ- 250 MG",
+                "Quantity": 1,
+                "pricePerItem": "25.0000"
+            }
+        ]
+    },
+    {
+        "id": 1375,
+        "Order_Status": "cancelled",
+        "Customer_Name": "Tithi",
+        "address": "house no.  25 siraj chatri nibas  house no.  25 siraj chatri nibas  road 20, bonani bonani",
+        "customer_phone": "+8801744686690",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "160.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": "Other, needed emergency",
+        "cancellation_reason_type": "other",
+        "createdAt": "25-08-2025",
+        "order_item": [
+            {
+                "id": 1701,
+                "product_id": 6533,
+                "product_name": "GET SURE- TEST CASSETTE",
+                "Quantity": 2,
+                "pricePerItem": "60.0000"
+            },
+            {
+                "id": 1702,
+                "product_id": 2608,
+                "product_name": "AZIN- 500 MG.",
+                "Quantity": 1,
+                "pricePerItem": "40.0000"
+            }
+        ]
+    },
+    {
+        "id": 1376,
+        "Order_Status": "pending",
+        "Customer_Name": "Test",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801844476993",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "385.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "26-08-2025",
+        "order_item": [
+            {
+                "id": 1703,
+                "product_id": 413,
+                "product_name": "FEXO- 50",
+                "Quantity": 5,
+                "pricePerItem": "55.0000"
+            },
+            {
+                "id": 1704,
+                "product_id": 963,
+                "product_name": "OSARTIL- 100 MG",
+                "Quantity": 5,
+                "pricePerItem": "12.0000"
+            },
+            {
+                "id": 1705,
+                "product_id": 1344,
+                "product_name": "NAPA EXTEND- 665 MG",
+                "Quantity": 25,
+                "pricePerItem": "2.0000"
+            }
+        ]
+    },
+    {
+        "id": 1377,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon Test",
+        "address": "12 12 Dhanmondi test Test",
+        "customer_phone": "+8801844476993",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "830.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "26-08-2025",
+        "order_item": [
+            {
+                "id": 1706,
+                "product_id": 1245,
+                "product_name": "NAPA- 60ML",
+                "Quantity": 10,
+                "pricePerItem": "35.0000"
+            },
+            {
+                "id": 1707,
+                "product_id": 2469,
+                "product_name": "TOJAK- 5 MG",
+                "Quantity": 10,
+                "pricePerItem": "48.0000"
+            }
+        ]
+    },
+    {
+        "id": 1378,
+        "Order_Status": "pending",
+        "Customer_Name": "Milon test",
+        "address": "Test Test Test Test",
+        "customer_phone": "+8801844476993",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "35.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "26-08-2025",
+        "order_item": [
+            {
+                "id": 1708,
+                "product_id": 1245,
+                "product_name": "NAPA- 60ML",
+                "Quantity": 1,
+                "pricePerItem": "35.0000"
+            }
+        ]
+    },
+    {
+        "id": 1379,
+        "Order_Status": "pending",
+        "Customer_Name": "MD JAHIRUL ISLAM",
+        "address": "Plot: I/15-18,  Plot: I/15-18,  12/D, Road: 6,  SN center Icc COMMUNICATION LIMITED, garments building  Pallabi, Mirpur, Dhaka-1216.",
+        "customer_phone": "+8801781135350",
+        "Payment_Method": "COD",
+        "Order_Type": "Regular",
+        "Total_Price": "140.00",
+        "discount": "0.0000",
+        "subtotal": "0.0000",
+        "discount_amount": "0.0000",
+        "shipping_charge": "0.0000",
+        "amount_payable": "0.0000",
+        "cancellation_reason": ", ",
+        "cancellation_reason_type": null,
+        "createdAt": "26-08-2025",
+        "order_item": [
+            {
+                "id": 1709,
+                "product_id": 4904,
+                "product_name": "SIRDALUD- 2 MG",
+                "Quantity": 10,
+                "pricePerItem": "11.5300"
+            },
+            {
+                "id": 1710,
+                "product_id": 1976,
+                "product_name": "DOMIN- 15 ML",
+                "Quantity": 1,
+                "pricePerItem": "25.0000"
+            }
+        ]
+    }
+]

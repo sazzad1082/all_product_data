@@ -1,0 +1,176 @@
+[
+    {
+        "product": "MAN FORCESUNNY-3 PCS",
+        "barcode": null,
+        "index": 122,
+        "strength": "SUNNY-3 PCS",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "SUNNY-3 PCS",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "MAN FORCEGAME-3 PCS",
+        "barcode": null,
+        "index": 123,
+        "strength": "GAME-3 PCS",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "GAME-3 PCS",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "MAN FORCESUNNY EDITION",
+        "barcode": null,
+        "index": 125,
+        "strength": "SUNNY EDITION",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "SUNNY EDITION",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "MAN FORCESTAMINA",
+        "barcode": null,
+        "index": 126,
+        "strength": "STAMINA",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "STAMINA",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "MAN FORCESTRAWBERRY",
+        "barcode": null,
+        "index": 127,
+        "strength": "STRAWBERRY",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "STRAWBERRY",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "MAN FORCEPREMIUM - 3 PCS",
+        "barcode": null,
+        "index": 128,
+        "strength": "PREMIUM - 3 PCS",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "PREMIUM - 3 PCS",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "MAN FORCELITCHI-10 PCS",
+        "barcode": null,
+        "index": 129,
+        "strength": "LITCHI-10 PCS",
+        "Sub_catagory_1": null,
+        "supplier_name": "ICON DISTRIBUTION LTD.",
+        "unit": "LITCHI-10 PCS",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "PLUSMED PISTON COMPRESSOR NEBULIZER",
+        "barcode": null,
+        "index": 155,
+        "strength": "BR-CN168",
+        "Sub_catagory_1": null,
+        "supplier_name": "FAHAT TRADE INTERNATIONAL",
+        "unit": "BR-CN168",
+        "error": "product already exist"
+    },
+    {
+        "product": "CITRA-K",
+        "barcode": null,
+        "index": 171,
+        "strength": "200 ML",
+        "Sub_catagory_1": null,
+        "supplier_name": "UNIMED&UNIHEALTH MFG.LTD",
+        "unit": "200 ML",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "CO-DOPA",
+        "barcode": null,
+        "index": 172,
+        "strength": "10 MG+100 MG",
+        "Sub_catagory_1": null,
+        "supplier_name": "UNIMED&UNIHEALTH MFG.LTD",
+        "unit": "10 MG+100 MG",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "BIODERMA CICABIO CREAM",
+        "barcode": null,
+        "index": 204,
+        "strength": "SPF-50 +/30 ML",
+        "Sub_catagory_1": null,
+        "supplier_name": "DCC MARKETS",
+        "unit": "SPF-50 +/30 ML",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "Magnesium 250 mg",
+        "barcode": null,
+        "index": 248,
+        "strength": "250 mg",
+        "Sub_catagory_1": null,
+        "supplier_name": "SHAHADAT ENTERPRISE",
+        "unit": "250 mg",
+        "error": "product already exist"
+    },
+    {
+        "product": "OSTOCAL D 600 IU / 200 IU",
+        "barcode": null,
+        "index": 285,
+        "strength": "POT - 30 PCS",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "POT - 30 PCS",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    }
+]

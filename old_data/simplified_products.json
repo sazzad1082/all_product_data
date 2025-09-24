@@ -1,0 +1,425 @@
+[
+    {
+        "barcode": "8941155013502",
+        "location": "Medicare",
+        "product_search_tag": "noodles, egg noodles, egg",
+        "purchase_price": 42.81,
+        "product_price": 83.92,
+        "product_stock": 121,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155013632",
+        "location": "Food",
+        "product_search_tag": "noodles, chicken noodles",
+        "purchase_price": 45.12,
+        "product_price": 78.84,
+        "product_stock": 194,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155003442",
+        "location": "Food",
+        "product_search_tag": "noodles",
+        "purchase_price": 43.73,
+        "product_price": 83.4,
+        "product_stock": 173,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155032701",
+        "location": "Food",
+        "product_search_tag": "beef noodles, cup noodles",
+        "purchase_price": 48.29,
+        "product_price": 84.02,
+        "product_stock": 88,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155001097",
+        "location": "Food",
+        "product_search_tag": "noodles, cup noodles, chicken noodles",
+        "purchase_price": 51.71,
+        "product_price": 73.29,
+        "product_stock": 46,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155013731",
+        "location": "Food",
+        "product_search_tag": "noodles, chicken noodles",
+        "purchase_price": 49.44,
+        "product_price": 83.6,
+        "product_stock": 107,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155013687",
+        "location": "Food",
+        "product_search_tag": "noodles, chicken noodles",
+        "purchase_price": 57.33,
+        "product_price": 82.49,
+        "product_stock": 120,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155013571",
+        "location": "Food",
+        "product_search_tag": "noodles",
+        "purchase_price": 59.87,
+        "product_price": 75.21,
+        "product_stock": 154,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155003664",
+        "location": "Food",
+        "product_search_tag": "fruity chocolate, chocolate",
+        "purchase_price": 46.67,
+        "product_price": 75.88,
+        "product_stock": 19,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8941155008188",
+        "location": "Food",
+        "product_search_tag": "wafer, chocolate wafer",
+        "purchase_price": 53.66,
+        "product_price": 70.69,
+        "product_stock": 101,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035636",
+        "location": "Food",
+        "product_search_tag": "mango juice",
+        "purchase_price": 50.19,
+        "product_price": 73.9,
+        "product_stock": 145,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "725765165008",
+        "location": "Food",
+        "product_search_tag": "mango juice",
+        "purchase_price": 58.78,
+        "product_price": 82.88,
+        "product_stock": 13,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "725765165039",
+        "location": "Food",
+        "product_search_tag": "mango milk",
+        "purchase_price": 55.16,
+        "product_price": 69.98,
+        "product_stock": 129,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035803",
+        "location": "Food",
+        "product_search_tag": "strawberry milk shake",
+        "purchase_price": 51.0,
+        "product_price": 73.18,
+        "product_stock": 195,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035148",
+        "location": "Food",
+        "product_search_tag": "chocolate milk shake",
+        "purchase_price": 55.34,
+        "product_price": 68.19,
+        "product_stock": 48,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035810",
+        "location": "Food",
+        "product_search_tag": "cookies milk shake",
+        "purchase_price": 47.97,
+        "product_price": 65.64,
+        "product_stock": 176,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035742",
+        "location": "Food",
+        "product_search_tag": "chocolate milk shake",
+        "purchase_price": 42.43,
+        "product_price": 73.89,
+        "product_stock": 95,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035100",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 55.57,
+        "product_price": 71.33,
+        "product_stock": 14,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035117",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 58.41,
+        "product_price": 77.03,
+        "product_stock": 127,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035131",
+        "location": "Food",
+        "product_search_tag": "low fat milk, milk powder",
+        "purchase_price": 50.79,
+        "product_price": 66.32,
+        "product_stock": 116,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035124",
+        "location": "Food",
+        "product_search_tag": "no fat milk, milk powder",
+        "purchase_price": 55.87,
+        "product_price": 70.77,
+        "product_stock": 130,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720273",
+        "location": "Food",
+        "product_search_tag": "cereal",
+        "purchase_price": 53.14,
+        "product_price": 82.77,
+        "product_stock": 14,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720280",
+        "location": "Food",
+        "product_search_tag": "cereal",
+        "purchase_price": 53.41,
+        "product_price": 69.9,
+        "product_stock": 40,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720242",
+        "location": "Food",
+        "product_search_tag": "cereal",
+        "purchase_price": 46.53,
+        "product_price": 82.4,
+        "product_stock": 118,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720259",
+        "location": "Food",
+        "product_search_tag": "cereal",
+        "purchase_price": 51.92,
+        "product_price": 70.37,
+        "product_stock": 136,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035032",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 50.69,
+        "product_price": 72.91,
+        "product_stock": 92,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035056",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 58.68,
+        "product_price": 68.55,
+        "product_stock": 75,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035155",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 58.22,
+        "product_price": 83.29,
+        "product_stock": 39,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035087",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 46.59,
+        "product_price": 82.23,
+        "product_stock": 16,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035728",
+        "location": "Food",
+        "product_search_tag": "milk powder, full cream milk powder",
+        "purchase_price": 55.76,
+        "product_price": 79.29,
+        "product_stock": 146,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035841",
+        "location": "Food",
+        "product_search_tag": "diabetic milk powder",
+        "purchase_price": 56.16,
+        "product_price": 70.84,
+        "product_stock": 19,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035476",
+        "location": "Food",
+        "product_search_tag": "chocolate milk",
+        "purchase_price": 59.87,
+        "product_price": 69.06,
+        "product_stock": 37,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035384",
+        "location": "Food",
+        "product_search_tag": "chocolate milk",
+        "purchase_price": 52.32,
+        "product_price": 79.78,
+        "product_stock": 32,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035001",
+        "location": "Food",
+        "product_search_tag": "condensed milk",
+        "purchase_price": 42.58,
+        "product_price": 77.47,
+        "product_stock": 155,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035827",
+        "location": "Food",
+        "product_search_tag": "strawberry milk shake",
+        "purchase_price": 53.53,
+        "product_price": 72.98,
+        "product_stock": 54,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035834",
+        "location": "Food",
+        "product_search_tag": "cookies milk shake",
+        "purchase_price": 53.96,
+        "product_price": 67.93,
+        "product_stock": 151,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "792649704899",
+        "location": "Food",
+        "product_search_tag": "profom",
+        "purchase_price": 53.95,
+        "product_price": 82.05,
+        "product_stock": 36,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720211",
+        "location": "Food",
+        "product_search_tag": "prima 2",
+        "purchase_price": 56.54,
+        "product_price": 67.0,
+        "product_stock": 145,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "792649683941",
+        "location": "Food",
+        "product_search_tag": "growup 2 plus",
+        "purchase_price": 50.25,
+        "product_price": 81.31,
+        "product_stock": 150,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720204",
+        "location": "Food",
+        "product_search_tag": "prima 1",
+        "purchase_price": 48.92,
+        "product_price": 76.55,
+        "product_stock": 186,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "6002712211648",
+        "location": "Food",
+        "product_search_tag": "lactofix, lacto fix",
+        "purchase_price": 54.67,
+        "product_price": 81.51,
+        "product_stock": 31,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535720266",
+        "location": "Food",
+        "product_search_tag": "cereal",
+        "purchase_price": 40.28,
+        "product_price": 68.55,
+        "product_stock": 163,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035674",
+        "location": "Food",
+        "product_search_tag": "tea, seylon tea",
+        "purchase_price": 58.43,
+        "product_price": 73.17,
+        "product_stock": 157,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035322",
+        "location": "Food",
+        "product_search_tag": "tea, seylon tea, tea bag",
+        "purchase_price": 53.38,
+        "product_price": 66.62,
+        "product_stock": 58,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "710535035681",
+        "location": "Food",
+        "product_search_tag": "tea, seylon tea",
+        "purchase_price": 46.9,
+        "product_price": 80.74,
+        "product_stock": 161,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "159714307602604",
+        "location": "Food",
+        "product_search_tag": "tea, seylon tea",
+        "purchase_price": 56.81,
+        "product_price": 82.24,
+        "product_stock": 176,
+        "require_prescription": "no"
+    },
+    {
+        "barcode": "8153003000385",
+        "location": "Food",
+        "product_search_tag": "suji",
+        "purchase_price": 45.37,
+        "product_price": 81.54,
+        "product_stock": 28,
+        "require_prescription": "no"
+    }
+]

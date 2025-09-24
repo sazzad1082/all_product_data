@@ -1,0 +1,576 @@
+[
+    {
+        "product_name": "AGROPURE BLACK PEPPER",
+        "Sub_catagory_1": "Moshla",
+        "supplier_name": "AGROPURE TRADING CORPORATION.",
+        "unit": "50 GM",
+        "duplicate_reason": "Different barcodes: 5001118850162, 8941193073247"
+    },
+    {
+        "product_name": "BELGIAN DARK CHOCOLATE",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "M/S. TR TRADING CORPORATION.",
+        "unit": "100 GM",
+        "duplicate_reason": "Different barcodes: 5413121361366, 5413121355082"
+    },
+    {
+        "product_name": "HIT LIME",
+        "Sub_catagory_1": "Insect Killer",
+        "supplier_name": "GODREJ HOUSE HOLD PRODUCTS BD PVT.LTD",
+        "unit": "800 ML",
+        "duplicate_reason": "Different barcodes: 745110769491, 745110769484"
+    },
+    {
+        "product_name": "GREEN FRESH MASALA BADAM",
+        "Sub_catagory_1": "Nuts",
+        "supplier_name": "GREEN FRESH CONSUMER PRODUCTS",
+        "unit": "200 GM",
+        "duplicate_reason": "Different barcodes: 8133366559522, 8941193075470"
+    },
+    {
+        "product_name": "GREEN FRESH KEWRA WATER",
+        "Sub_catagory_1": "Food Flavour and Color",
+        "supplier_name": "GREEN FRESH CONSUMER PRODUCTS",
+        "unit": "200 ML",
+        "duplicate_reason": "Different barcodes: 8941193075289, 8133366558570"
+    },
+    {
+        "product_name": "GREEN FRESH MIXED DAL",
+        "Sub_catagory_1": "Dal/Lentil",
+        "supplier_name": "GREEN FRESH CONSUMER PRODUCTS",
+        "unit": "1 KG",
+        "duplicate_reason": "Different barcodes: 8133366558235, 8941193075364"
+    },
+    {
+        "product_name": "CADBURY DAIRY MILK SILK BUBBLY CHOCOLATE",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "unit": "120 GM",
+        "duplicate_reason": "Different barcodes: 7622201758028, 7622201452858"
+    },
+    {
+        "product_name": "CADBURY DAIRY MILK SILK ROAST ALMOND CHOCOLATE",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "unit": "58 GM",
+        "duplicate_reason": "Different barcodes: 7622201761677, 7622201505400"
+    },
+    {
+        "product_name": "CADBURY DAIRY MILK SILK BUBBLY CHOCOLATE",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "unit": "50 GM",
+        "duplicate_reason": "Different barcodes: 7622201761820, 7622201757991"
+    },
+    {
+        "product_name": "NIVEA MEN FRESH ACTIVE BODY SPRAY",
+        "Sub_catagory_1": "Body Spray",
+        "supplier_name": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "unit": "150 ML",
+        "duplicate_reason": "Different barcodes: 4005900088505, 4005808299195"
+    },
+    {
+        "product_name": "KINDER JOY",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "IDC INTERNATIONAL DISTRIBUTION LTD",
+        "unit": "20 GM",
+        "duplicate_reason": "Different barcodes: 80974482, 80768258"
+    },
+    {
+        "product_name": "ERKO MALLOW PLUS",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "INTEC DISTRIBUTIONS LTD",
+        "unit": "50 GM",
+        "duplicate_reason": "Different barcodes: 7506060937032, 7506060937087"
+    },
+    {
+        "product_name": "PROSPERITY EGG NOODLES",
+        "Sub_catagory_1": "Noodles",
+        "supplier_name": "INTEC DISTRIBUTIONS LTD",
+        "unit": "454 GM",
+        "duplicate_reason": "Different barcodes: 6923052620306, 6923052620245"
+    },
+    {
+        "product_name": "WHISPER ULTRA CLEAN XL",
+        "Sub_catagory_1": "SANITARY NAPKIN",
+        "supplier_name": "INTERNATIONAL BRANDS LTD",
+        "unit": "15 PADS",
+        "duplicate_reason": "Different barcodes: 4987176237057, 154323017802204"
+    },
+    {
+        "product_name": "GILLETTE SENSITIVE SHAVING FOAM",
+        "Sub_catagory_1": "Shaving Foam",
+        "supplier_name": "INTERNATIONAL BRANDS LTD",
+        "unit": "418 GM",
+        "duplicate_reason": "Different barcodes: 4987176135872, 4902430602747"
+    },
+    {
+        "product_name": "ORAL B CRISSCROSS SOFT TOOTHBRUSH",
+        "Sub_catagory_1": "Toothbrush",
+        "supplier_name": "INTERNATIONAL BRANDS LTD",
+        "unit": "1 PCS",
+        "duplicate_reason": "Different barcodes: 4987176062017, 4987176088512, 4987176130051"
+    },
+    {
+        "product_name": "RUPCHANDA FORTIFIED SOYABEAN OIL",
+        "Sub_catagory_1": "Oil",
+        "supplier_name": "ISMAIL & BROTHERS",
+        "unit": "1 LTR",
+        "duplicate_reason": "Different barcodes: 8941052011441, 8941052011045"
+    },
+    {
+        "product_name": "LAFZ BRIGHTENING FACE WASH UPTAN",
+        "Sub_catagory_1": "Face Wash",
+        "supplier_name": "LAFZ INTERNATIONAL",
+        "unit": "75 ML",
+        "duplicate_reason": "Different barcodes: 8904390206597, 8904390204166"
+    },
+    {
+        "product_name": "FARLIN STANDARD NECK FEEDING BOTTLE",
+        "Sub_catagory_1": "BABY FEEDING BOTTLE",
+        "supplier_name": "M.H. TRADERS",
+        "unit": "240 ML",
+        "duplicate_reason": "Different barcodes: 4710962113088, 4710962113071"
+    },
+    {
+        "product_name": "JIMMY PANDA SURPRISE EGG TOYS",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "25 GM",
+        "duplicate_reason": "Different barcodes: 8690997017086, 8690997017079"
+    },
+    {
+        "product_name": "CHUPA CHUPS CHOCOLATE",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "1 PCS",
+        "duplicate_reason": "Different barcodes: 8935001714118, 6911316372023"
+    },
+    {
+        "product_name": "KITKAT CHOCOLATE 4F",
+        "Sub_catagory_1": "Chocolate",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "41.5 GM",
+        "duplicate_reason": "Different barcodes: 7613037090901, 40052410"
+    },
+    {
+        "product_name": "COCACOLA CLASSIC CAN",
+        "Sub_catagory_1": "Juice-Drinks",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "320 ML",
+        "duplicate_reason": "Different barcodes: 9555589200385, 9555589212401"
+    },
+    {
+        "product_name": "AL SHAFI HONEY",
+        "Sub_catagory_1": "Honey",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "1 KG",
+        "duplicate_reason": "Different barcodes: 8906135092595, 8906021925075"
+    },
+    {
+        "product_name": "ITALIAN MOZZARELLA CHEESE",
+        "Sub_catagory_1": "Cheese-Butter",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "250 GM",
+        "duplicate_reason": "Different barcodes: 148714310500701, 148714310501003"
+    },
+    {
+        "product_name": "TRIDENT GUM WATERMELON TWIST",
+        "Sub_catagory_1": "Gum",
+        "supplier_name": "M.R ENTERPRISE",
+        "unit": "14 STICKS",
+        "duplicate_reason": "Different barcodes: 70221008741, 12546011136"
+    },
+    {
+        "product_name": "PARACHUTE EXTRA CARE ANTI HAIRFALL OIL",
+        "Sub_catagory_1": "Hair Oil",
+        "supplier_name": "MARICO",
+        "unit": "300 ML",
+        "duplicate_reason": "Different barcodes: 8941174010148, 8946000001635"
+    },
+    {
+        "product_name": "PARACHUTE HAIR OIL",
+        "Sub_catagory_1": "Hair Oil",
+        "supplier_name": "MARICO",
+        "unit": "575 ML",
+        "duplicate_reason": "Different barcodes: 159823018702708, 123123018702703"
+    },
+    {
+        "product_name": "STUDIO X FACE WASH OIL CLEAR",
+        "Sub_catagory_1": "Face Wash",
+        "supplier_name": "MARICO",
+        "unit": "50 ML",
+        "duplicate_reason": "Different barcodes: 8944000554342, 8941174010513"
+    },
+    {
+        "product_name": "WATER POT",
+        "Sub_catagory_1": "Daily Accessories",
+        "supplier_name": "MK TRADING",
+        "unit": "500 ML",
+        "duplicate_reason": "Different barcodes: 176223043400204, 6970412559110"
+    },
+    {
+        "product_name": "AMBASSADOR OLIVE OIL",
+        "Sub_catagory_1": "Body Oil",
+        "supplier_name": "MOUSUMI ENTERPRISE",
+        "unit": "150 GM",
+        "duplicate_reason": "Different barcodes: 628942123023, 8413971000917"
+    },
+    {
+        "product_name": "WILD STONE CODE COPPER BODY SPRAY",
+        "Sub_catagory_1": "Body Spray",
+        "supplier_name": "NABA DISTRIBUTION LTD",
+        "unit": "120 ML",
+        "duplicate_reason": "Different barcodes: 8904006302514, 8904006307403"
+    },
+    {
+        "product_name": "WILD STONE CODE CHROME BODY SPRAY",
+        "Sub_catagory_1": "Body Spray",
+        "supplier_name": "NABA DISTRIBUTION LTD",
+        "unit": "120 ML",
+        "duplicate_reason": "Different barcodes: 8904006302521, 8904006307397"
+    },
+    {
+        "product_name": "WILD STONE CODE IRIDIUM BODY SPRAY",
+        "Sub_catagory_1": "Body Spray",
+        "supplier_name": "NABA DISTRIBUTION LTD",
+        "unit": "120 ML",
+        "duplicate_reason": "Different barcodes: 8904006308141, 8904006307700"
+    },
+    {
+        "product_name": "FIRST CHOICE GARLIC MIX CHANACHUR",
+        "Sub_catagory_1": "Snacks Food",
+        "supplier_name": "NOORANI AGRO FOOD.",
+        "unit": "400 GM",
+        "duplicate_reason": "Different barcodes: 8891709198196, 8891709198110"
+    },
+    {
+        "product_name": "LAYS AMERICAN STYLE CREAM & ONION CHIPS",
+        "Sub_catagory_1": "Chips",
+        "supplier_name": "N R ENTERPRISE",
+        "unit": "52 GM",
+        "duplicate_reason": "Different barcodes: 735745809259, 8901491101813"
+    },
+    {
+        "product_name": "KODOMO BABY TOOTHPASTE STRAWBERRY",
+        "Sub_catagory_1": "Baby Toothpaste",
+        "supplier_name": "PENTAGON INTERNATIONAL",
+        "unit": "40 GM",
+        "duplicate_reason": "Different barcodes: 8850002008670, 8850002015203"
+    },
+    {
+        "product_name": "PRAN HOT TOMATO SAUCE",
+        "Sub_catagory_1": "Sauce",
+        "supplier_name": "PRAN FOOD LTD",
+        "unit": "1 KG",
+        "duplicate_reason": "Different barcodes: 846656006603, 840205721559"
+    },
+    {
+        "product_name": "PRAN OLIVE PICKLE",
+        "Sub_catagory_1": "PICKLE",
+        "supplier_name": "PRAN FOOD LTD",
+        "unit": "400 GM",
+        "duplicate_reason": "Different barcodes: 831730001711, 840205727216"
+    },
+    {
+        "product_name": "FOSTER CLARKS ORANGE ESSENCE",
+        "Sub_catagory_1": "Food Flavour and Color",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "unit": "28 ML",
+        "duplicate_reason": "Different barcodes: 5352101787812, 5352101732331"
+    },
+    {
+        "product_name": "TRIX LEMON DISH WASHING LIQUID",
+        "Sub_catagory_1": "Cleaning Items",
+        "supplier_name": "RECKITT & BENCKISER BANGLADESH LTD",
+        "unit": "500 ML",
+        "duplicate_reason": "Different barcodes: 8941100515990, 8941100280607"
+    },
+    {
+        "product_name": "PUR ORTHODONTIC SILICONE SOOTHER",
+        "Sub_catagory_1": "Baby Items",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "6 M+",
+        "duplicate_reason": "Different barcodes: 8850596140312, 8850596140190, 8850596140428"
+    },
+    {
+        "product_name": "PUR FEEDING BOTTLE",
+        "Sub_catagory_1": "BABY FEEDING BOTTLE",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "140 ML",
+        "duplicate_reason": "Different barcodes: 8850596911011, 8850596915019"
+    },
+    {
+        "product_name": "PUR FEEDING BOTTLE",
+        "Sub_catagory_1": "BABY FEEDING BOTTLE",
+        "supplier_name": "S.HOQUE INTERNATIONAL.",
+        "unit": "250 ML",
+        "duplicate_reason": "Different barcodes: 8850596790180, 8850596990139"
+    },
+    {
+        "product_name": "SKIN CAFE ESSENTIAL OIL ROSEMARY",
+        "Sub_catagory_1": "Hair Oil",
+        "supplier_name": "SKIN CAFE LIMITED",
+        "unit": "10 ML",
+        "duplicate_reason": "Different barcodes: 8944000574791, 305468610045"
+    },
+    {
+        "product_name": "SENORA BELT SANITARY NAPKIN",
+        "Sub_catagory_1": "SANITARY NAPKIN",
+        "supplier_name": "SQUARE TOILETRIES LIMITED",
+        "unit": "4 PADS",
+        "duplicate_reason": "Different barcodes: 8941100503423, 8941100501030"
+    },
+    {
+        "product_name": "SENORA CONFIDENCE TEEN SANITARY NAPKIN",
+        "Sub_catagory_1": "SANITARY NAPKIN",
+        "supplier_name": "SQUARE TOILETRIES LIMITED",
+        "unit": "8 PADS",
+        "duplicate_reason": "Different barcodes: 8941100503843, 8941100502990"
+    },
+    {
+        "product_name": "PRODENTALB TOOTH BRUSH",
+        "Sub_catagory_1": "Toothbrush",
+        "supplier_name": "TRADESWORTH HOUSEHOLD LIMITED",
+        "unit": "ULTRA TWIN",
+        "duplicate_reason": "Different barcodes: 0, 200812061701"
+    },
+    {
+        "product_name": "SUNSILK PERFECT STRAIGHT CONDITIONER",
+        "Sub_catagory_1": "Hair Conditioner",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "80 ML",
+        "duplicate_reason": "Different barcodes: 8941102315307, 8941100652244"
+    },
+    {
+        "product_name": "TRESEMME KERATIN SMOOTH CONDITIONER",
+        "Sub_catagory_1": "Hair Conditioner",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "190 ML",
+        "duplicate_reason": "Different barcodes: 8941102317424, 8941102463794"
+    },
+    {
+        "product_name": "SUNSILK THICK & LONG SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "170 ML",
+        "duplicate_reason": "Different barcodes: 8941102318827, 8941102467037"
+    },
+    {
+        "product_name": "SUNSILK BLACK SHINE SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "170 ML",
+        "duplicate_reason": "Different barcodes: 8941102318803, 8941102467020"
+    },
+    {
+        "product_name": "FAIR & LOVELY BB CREAM",
+        "Sub_catagory_1": "Skin-Cream",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "40 GM",
+        "duplicate_reason": "Different barcodes: 8941102317417, 8941102311897"
+    },
+    {
+        "product_name": "VIM DISHWASH LIQUID",
+        "Sub_catagory_1": "Cleaning Items",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "1 LTR",
+        "duplicate_reason": "Different barcodes: 8941102317530, 8941102316861"
+    },
+    {
+        "product_name": "LIFEBUOY HAND WASH LEMON FRESH",
+        "Sub_catagory_1": "Handwash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "200 ML",
+        "duplicate_reason": "Different barcodes: 8941102460014, 154023013802001, 8941102460069, 8941102317158"
+    },
+    {
+        "product_name": "LIFEBUOY HAND WASH MILD CARE",
+        "Sub_catagory_1": "Handwash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "200 ML",
+        "duplicate_reason": "Different barcodes: 8941102319992, 8941102317783"
+    },
+    {
+        "product_name": "LIFEBUOY HAND WASH TOTAL 10",
+        "Sub_catagory_1": "Handwash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "200 ML",
+        "duplicate_reason": "Different barcodes: 8941102460007, 8941102460052"
+    },
+    {
+        "product_name": "LIFEBUOY HAND WASH LEMON FRESH",
+        "Sub_catagory_1": "Handwash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "1 LTR",
+        "duplicate_reason": "Different barcodes: 8941102315918, 8941102317639"
+    },
+    {
+        "product_name": "LIFEBUOY HAND WASH TOTAL 10 REFILL",
+        "Sub_catagory_1": "Handwash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "170 ML",
+        "duplicate_reason": "Different barcodes: 8941102460021, 8941102317721"
+    },
+    {
+        "product_name": "VASELINE INTENSIVE CARE DEEP RESTORE LOTION",
+        "Sub_catagory_1": "Body Lotion-Cream",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "400 ML",
+        "duplicate_reason": "Different barcodes: 8851932281294, 8941102314386"
+    },
+    {
+        "product_name": "PONDS NOURISHING FACIAL SCRUB",
+        "Sub_catagory_1": "Facial Scrub",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "100 GM",
+        "duplicate_reason": "Different barcodes: 8941102464487, 8941100659038"
+    },
+    {
+        "product_name": "CLEAR ANTI DANDRUFF CAC SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "350 ML",
+        "duplicate_reason": "Different barcodes: 8941100659236, 8941102313990"
+    },
+    {
+        "product_name": "CLEAR ANTI DANDRUFF CAC SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "180 ML",
+        "duplicate_reason": "Different barcodes: 8941100659229, 8941102315628"
+    },
+    {
+        "product_name": "CLEAR ANTI DANDRUFF ANTI HAIRFALL SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "180 ML",
+        "duplicate_reason": "Different barcodes: 8941100659250, 8941102315642"
+    },
+    {
+        "product_name": "DOVE NOURISHING OIL CARE SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "330 ML",
+        "duplicate_reason": "Different barcodes: 8941102319923, 8941102460915"
+    },
+    {
+        "product_name": "DOVE INTENSE REPAIR SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "650 ML",
+        "duplicate_reason": "Different barcodes: 8941102315413, 8941102461066"
+    },
+    {
+        "product_name": "DOVE ENVIRONMENTAL DEFENCE SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "340 ML",
+        "duplicate_reason": "Different barcodes: 8941102317257, 8941100655054"
+    },
+    {
+        "product_name": "DOVE INTENSE REPAIR SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "450 ML",
+        "duplicate_reason": "Different barcodes: 8941102319312, 8941102461059"
+    },
+    {
+        "product_name": "DOVE NOURISHING OIL CARE SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "340 ML",
+        "duplicate_reason": "Different barcodes: 8941102318919, 8941102315048"
+    },
+    {
+        "product_name": "CLEAR MEN ANTI DANDRUFF COOL SPORT MENTHOL SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "170 ML",
+        "duplicate_reason": "Different barcodes: 8941102462179, 8851932391900"
+    },
+    {
+        "product_name": "SUNSILK HIJAB REFRESH SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "375 ML",
+        "duplicate_reason": "Different barcodes: 8941100659649, 8941100659632"
+    },
+    {
+        "product_name": "SUNSILK LONG & HEALTHY GROWTH SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "350 ML",
+        "duplicate_reason": "Different barcodes: 8941102318315, 8941102315246"
+    },
+    {
+        "product_name": "SUNSILK COCONUT WATER & ALOE VERA SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "375 ML",
+        "duplicate_reason": "Different barcodes: 8941102318339, 8941102315222"
+    },
+    {
+        "product_name": "SUNSILK BLACK SHINE SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "350 ML",
+        "duplicate_reason": "Different barcodes: 8941102318285, 8941102316915"
+    },
+    {
+        "product_name": "SUNSILK HIJAB REFRESH SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "180 ML",
+        "duplicate_reason": "Different barcodes: 8941100657126, 8941100657140"
+    },
+    {
+        "product_name": "SUNSILK THICK & LONG SHAMPOO",
+        "Sub_catagory_1": "Hair Shampoo",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "180 ML",
+        "duplicate_reason": "Different barcodes: 8941102315215, 8941102317011"
+    },
+    {
+        "product_name": "LUX SOFT GLOW SOAP",
+        "Sub_catagory_1": "Body Soap",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "100 GM",
+        "duplicate_reason": "Different barcodes: 8941102464524, 8941102310685"
+    },
+    {
+        "product_name": "LIFEBUOY COOL FRESH SOAP",
+        "Sub_catagory_1": "Body Soap",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "100 GM",
+        "duplicate_reason": "Different barcodes: 8941102315086, 8941100657768, 8941102316793"
+    },
+    {
+        "product_name": "PEPSODENT SENSITIVE EXPERT PROFESSIONAL TOOTHPASTE",
+        "Sub_catagory_1": "Toothpaste",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "140 GM",
+        "duplicate_reason": "Different barcodes: 8941102460625, 154023024900402"
+    },
+    {
+        "product_name": "FAIR & LOVELY FACEWASH INSTA GLOW",
+        "Sub_catagory_1": "Face Wash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "100 GM",
+        "duplicate_reason": "Different barcodes: 8941102314492, 8901030829109"
+    },
+    {
+        "product_name": "PONDS PURE DETOX FACEWASH",
+        "Sub_catagory_1": "Face Wash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "50 GM",
+        "duplicate_reason": "Different barcodes: 8941102317493, 8941102464456"
+    },
+    {
+        "product_name": "PONDS BRIGHT BEAUTY SPOT LESS GLOW FACEWASH",
+        "Sub_catagory_1": "Face Wash",
+        "supplier_name": "UNILEVER BANGLADESH LTD",
+        "unit": "100 GM",
+        "duplicate_reason": "Different barcodes: 8941102460489, 8941102318711"
+    }
+]

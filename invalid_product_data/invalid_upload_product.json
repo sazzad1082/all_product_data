@@ -1,0 +1,3470 @@
+[
+    {
+        "product": "Prelab",
+        "barcode": null,
+        "index": 1,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ACI LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arbitel AM 5/40",
+        "barcode": null,
+        "index": 2,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ACI LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Oxecone-M 200 ml",
+        "barcode": null,
+        "index": 3,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ACME LABORATORIES LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aristobet-N 10gm",
+        "barcode": null,
+        "index": 4,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aristocort Plus 10gm",
+        "barcode": null,
+        "index": 5,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Triclean",
+        "barcode": null,
+        "index": 6,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Fusidate-H 10",
+        "barcode": null,
+        "index": 7,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Soneta 30",
+        "barcode": null,
+        "index": 8,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arotrix 15",
+        "barcode": null,
+        "index": 9,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arotrix 30",
+        "barcode": null,
+        "index": 10,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Terbifin",
+        "barcode": null,
+        "index": 11,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Audicare 10ml",
+        "barcode": null,
+        "index": 12,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Caftadin 5 ml",
+        "barcode": null,
+        "index": 13,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "AZ 2.5 ml",
+        "barcode": null,
+        "index": 14,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Bepotas 5 ml",
+        "barcode": null,
+        "index": 15,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Brinzopt 5 ml",
+        "barcode": null,
+        "index": 16,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Drylife SUD",
+        "barcode": null,
+        "index": 17,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Sonexa 5 ml",
+        "barcode": null,
+        "index": 18,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cozopt 5 ml",
+        "barcode": null,
+        "index": 19,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Liftear",
+        "barcode": null,
+        "index": 20,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lotepred DS 5 ml",
+        "barcode": null,
+        "index": 21,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "NCL 5 ml",
+        "barcode": null,
+        "index": 22,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Hyloron 10ml",
+        "barcode": null,
+        "index": 23,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Opti Fusion 10 ml",
+        "barcode": null,
+        "index": 24,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Avatan 3 ml",
+        "barcode": null,
+        "index": 25,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Nesudil Plus",
+        "barcode": null,
+        "index": 26,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lotepred 5",
+        "barcode": null,
+        "index": 27,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Erdon 50",
+        "barcode": null,
+        "index": 28,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Systear 10 gm",
+        "barcode": null,
+        "index": 29,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Budison F-160",
+        "barcode": null,
+        "index": 30,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aroflo-250",
+        "barcode": null,
+        "index": 31,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Insulet 50/50 10 ml",
+        "barcode": null,
+        "index": 32,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aristro D3 200000 IU/1 ml",
+        "barcode": null,
+        "index": 33,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Filgen 300/0.5 ml",
+        "barcode": null,
+        "index": 34,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Insulet GN 100 IU/ml",
+        "barcode": null,
+        "index": 35,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arovital -IV",
+        "barcode": null,
+        "index": 36,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Insulet R 100 IU/ml 10 ml",
+        "barcode": null,
+        "index": 37,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Wikijet 2.5",
+        "barcode": null,
+        "index": 38,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Wikijet 5",
+        "barcode": null,
+        "index": 39,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Insulet 30/70 10 ml",
+        "barcode": null,
+        "index": 40,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Insulet N 100 IU/ml",
+        "barcode": null,
+        "index": 41,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Insulet 30/70 4 ml",
+        "barcode": null,
+        "index": 42,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Clobesol 30",
+        "barcode": null,
+        "index": 43,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Soneta 5g",
+        "barcode": null,
+        "index": 44,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dermocin Ointment 10 gm",
+        "barcode": null,
+        "index": 45,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arodin 25",
+        "barcode": null,
+        "index": 46,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "A-Mycin 60",
+        "barcode": null,
+        "index": 47,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Fibosyl 130g",
+        "barcode": null,
+        "index": 48,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Fibosyl S",
+        "barcode": null,
+        "index": 49,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rupa 60 ml",
+        "barcode": null,
+        "index": 50,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Nesudil 3ml",
+        "barcode": null,
+        "index": 51,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Erdon-50",
+        "barcode": null,
+        "index": 52,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Reumacid 100",
+        "barcode": null,
+        "index": 53,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Az 20 ml",
+        "barcode": null,
+        "index": 54,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Az 50 ml",
+        "barcode": null,
+        "index": 55,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Afix 50 ml",
+        "barcode": null,
+        "index": 56,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Afix DS 50 ml",
+        "barcode": null,
+        "index": 57,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Axim 70 ml",
+        "barcode": null,
+        "index": 58,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aprocin 60 ml",
+        "barcode": null,
+        "index": 59,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "A-Mycin 100 ml",
+        "barcode": null,
+        "index": 60,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Diflu 35 ml",
+        "barcode": null,
+        "index": 61,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Avolac 200 ml",
+        "barcode": null,
+        "index": 62,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ariscon 200",
+        "barcode": null,
+        "index": 63,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Expecto 100 ml",
+        "barcode": null,
+        "index": 64,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aristo Kid 100 ml",
+        "barcode": null,
+        "index": 65,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Nine Seas 200 ml",
+        "barcode": null,
+        "index": 66,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Nine Seas 100 ml",
+        "barcode": null,
+        "index": 67,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Apulset 4/5 ml",
+        "barcode": null,
+        "index": 68,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Contine 100 ml",
+        "barcode": null,
+        "index": 69,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Goodbac-L 70ml",
+        "barcode": null,
+        "index": 70,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lodipin 5",
+        "barcode": null,
+        "index": 71,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lodicard",
+        "barcode": null,
+        "index": 72,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Duoblock 5/40",
+        "barcode": null,
+        "index": 73,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "VC-250",
+        "barcode": null,
+        "index": 74,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "TCL-R 40",
+        "barcode": null,
+        "index": 75,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "AZ-500",
+        "barcode": null,
+        "index": 76,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Az-250",
+        "barcode": null,
+        "index": 77,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ancor Plus 2.5",
+        "barcode": null,
+        "index": 78,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ancor Plus 5",
+        "barcode": null,
+        "index": 79,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Calbon D",
+        "barcode": null,
+        "index": 80,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Giran 16",
+        "barcode": null,
+        "index": 81,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Giran-H",
+        "barcode": null,
+        "index": 82,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Axim CV 500",
+        "barcode": null,
+        "index": 83,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aristo D3 2000",
+        "barcode": null,
+        "index": 84,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arotril 2",
+        "barcode": null,
+        "index": 85,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arotril 1",
+        "barcode": null,
+        "index": 86,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Flacort 24",
+        "barcode": null,
+        "index": 87,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Evalin 5",
+        "barcode": null,
+        "index": 88,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tecavir",
+        "barcode": null,
+        "index": 89,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "EMEP 20",
+        "barcode": null,
+        "index": 90,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Etovan-60",
+        "barcode": null,
+        "index": 91,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Etovan-90",
+        "barcode": null,
+        "index": 92,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Etovan 120",
+        "barcode": null,
+        "index": 93,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Anfree",
+        "barcode": null,
+        "index": 94,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": {
+            "media_barcode": [
+                "product with this media barcode already exists."
+            ]
+        }
+    },
+    {
+        "product": "Glucozid MR 60",
+        "barcode": null,
+        "index": 95,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Glucozid MR 30",
+        "barcode": null,
+        "index": 96,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Gluconor-1",
+        "barcode": null,
+        "index": 97,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Gluconor-2",
+        "barcode": null,
+        "index": 98,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ibandron 150",
+        "barcode": null,
+        "index": 99,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lacicard-2",
+        "barcode": null,
+        "index": 100,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Linaglip-M 5/1000 ER",
+        "barcode": null,
+        "index": 101,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Glucomet 500 XR",
+        "barcode": null,
+        "index": 102,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Glucomet 750 XR",
+        "barcode": null,
+        "index": 103,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Glucomet 850",
+        "barcode": null,
+        "index": 104,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Betacard 50",
+        "barcode": null,
+        "index": 105,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Maxineb 2.5",
+        "barcode": null,
+        "index": 106,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Maxineb 5",
+        "barcode": null,
+        "index": 107,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Presulock 20",
+        "barcode": null,
+        "index": 108,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Apulset 8",
+        "barcode": null,
+        "index": 109,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Proton-P 40",
+        "barcode": null,
+        "index": 110,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Zofen TS",
+        "barcode": null,
+        "index": 111,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ruvastin-5",
+        "barcode": null,
+        "index": 112,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ruvastin-10",
+        "barcode": null,
+        "index": 113,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ruvastin 20",
+        "barcode": null,
+        "index": 114,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Temcard 20",
+        "barcode": null,
+        "index": 115,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Temcard 40",
+        "barcode": null,
+        "index": 116,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Temcard 80",
+        "barcode": null,
+        "index": 117,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Temcard-A 80/5",
+        "barcode": null,
+        "index": 118,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Temcard-A 40/5",
+        "barcode": null,
+        "index": 119,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tenvira 300",
+        "barcode": null,
+        "index": 120,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Xicotil",
+        "barcode": null,
+        "index": 121,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Contine 400",
+        "barcode": null,
+        "index": 122,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ticacard 90",
+        "barcode": null,
+        "index": 123,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Gluvan",
+        "barcode": null,
+        "index": 124,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Gluvan Plus 850",
+        "barcode": null,
+        "index": 125,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Caspa 50",
+        "barcode": null,
+        "index": 126,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Caspa 200 Tab",
+        "barcode": null,
+        "index": 127,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Linaglip-M 2.5/500",
+        "barcode": null,
+        "index": 128,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Livcare 5",
+        "barcode": null,
+        "index": 129,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Livcare 10",
+        "barcode": null,
+        "index": 130,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Empaglif-M XR 10 mg_1000 mg",
+        "barcode": null,
+        "index": 131,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Empaglif-M 12.5 mg_500 mg",
+        "barcode": null,
+        "index": 132,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Limpa 5/25",
+        "barcode": null,
+        "index": 133,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Limpa 5/10",
+        "barcode": null,
+        "index": 134,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ancor A  2.5/5",
+        "barcode": null,
+        "index": 135,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cilnipin 10",
+        "barcode": null,
+        "index": 136,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Itopa 50",
+        "barcode": null,
+        "index": 137,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Sabicard 50",
+        "barcode": null,
+        "index": 138,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arthanib 5",
+        "barcode": null,
+        "index": 139,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Arthanib XR",
+        "barcode": null,
+        "index": 140,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Centiva 100",
+        "barcode": null,
+        "index": 141,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vonofix 20",
+        "barcode": null,
+        "index": 142,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Wikitin 12.5",
+        "barcode": null,
+        "index": 143,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Wikitin 25",
+        "barcode": null,
+        "index": 144,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Fosibon-DK",
+        "barcode": null,
+        "index": 145,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Areds",
+        "barcode": null,
+        "index": 146,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Goodbac 3S",
+        "barcode": null,
+        "index": 147,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Xbac 500",
+        "barcode": null,
+        "index": 148,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BEACON PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Doxoven SR",
+        "barcode": null,
+        "index": 149,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BEACON PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tycil 100 ml",
+        "barcode": null,
+        "index": 150,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BEXIMCO PHARMACEUTICALS LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Mexiderm-N 10gm",
+        "barcode": null,
+        "index": 151,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BIO-PHARMA LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Asclop 75",
+        "barcode": null,
+        "index": 152,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BIO-PHARMA LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Esocon MUPS",
+        "barcode": null,
+        "index": 153,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BIO-PHARMA LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Betavate-N",
+        "barcode": null,
+        "index": 154,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "DRUG INTERNATIONAL LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Moov Spray 50ml",
+        "barcode": null,
+        "index": 155,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GAUSIA ENTERPRISE",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Leviceta 500",
+        "barcode": null,
+        "index": 156,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GENERAL PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Linaptin 5",
+        "barcode": null,
+        "index": 157,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GENERAL PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Linaptin M 500",
+        "barcode": null,
+        "index": 158,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GENERAL PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Linaptin M 850",
+        "barcode": null,
+        "index": 159,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GENERAL PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Betnovate -C 30g",
+        "barcode": null,
+        "index": 160,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GSK BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Betnovate-N 25g",
+        "barcode": null,
+        "index": 161,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GSK BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dermovate 10",
+        "barcode": null,
+        "index": 162,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GSK BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Panadol Extra",
+        "barcode": null,
+        "index": 163,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "GSK BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ispaghol",
+        "barcode": null,
+        "index": 164,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "HAMDARD LABORATORIES (WAQF) LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rooh Afza 300 ml",
+        "barcode": null,
+        "index": 165,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "HAMDARD LABORATORIES (WAQF) LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ipical-D",
+        "barcode": null,
+        "index": 166,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "IBN SINA PHARMACEUTICALS IND. LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Olmetab 40",
+        "barcode": null,
+        "index": 167,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "IBN SINA PHARMACEUTICALS IND. LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "D-1000",
+        "barcode": null,
+        "index": 168,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "IBN SINA PHARMACEUTICALS IND. LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "D-20000",
+        "barcode": null,
+        "index": 169,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "IBN SINA PHARMACEUTICALS IND. LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Goslim 500",
+        "barcode": null,
+        "index": 170,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "INCEPTA PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Kerasol FCL 100ml",
+        "barcode": null,
+        "index": 171,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "INCEPTA PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Proviten JR 200 ml",
+        "barcode": null,
+        "index": 172,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "INCEPTA PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Trihexy 50 ml",
+        "barcode": null,
+        "index": 173,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "INCEPTA PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Pregaben CR 165",
+        "barcode": null,
+        "index": 174,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "INCEPTA PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Bygerd 20",
+        "barcode": null,
+        "index": 175,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "INCEPTA PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Sefur 70 ml",
+        "barcode": null,
+        "index": 176,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "OPSONIN PHARMA LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Fluxit",
+        "barcode": null,
+        "index": 177,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "OPSONIN PHARMA LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Festam 30",
+        "barcode": null,
+        "index": 178,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "PACIFIC PHARMACEUTICALS LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Flugard 50",
+        "barcode": null,
+        "index": 179,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "PHARMASIA LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "F-ZOL 50",
+        "barcode": null,
+        "index": 180,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "POPULAR PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vidalin - IV 10 ml",
+        "barcode": null,
+        "index": 181,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "POPULAR PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rabivax - IM",
+        "barcode": null,
+        "index": 182,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "POPULAR PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "rFSH",
+        "barcode": null,
+        "index": 183,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "POPULAR PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Progut Mups 20",
+        "barcode": null,
+        "index": 184,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "POPULAR PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Radivit-D 20000",
+        "barcode": null,
+        "index": 185,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "RADIANT PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Radivit-D 40000 IU cap",
+        "barcode": null,
+        "index": 186,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "RADIANT PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Roxibac Plus 500",
+        "barcode": null,
+        "index": 187,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "RADIANT PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Carticare",
+        "barcode": null,
+        "index": 188,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "RADIANT PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tedibac 200",
+        "barcode": null,
+        "index": 189,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "RADIANT PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vcap",
+        "barcode": null,
+        "index": 190,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "RENATA LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Profenid-E 50",
+        "barcode": null,
+        "index": 192,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SANOFI BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Oracyn-K 500",
+        "barcode": null,
+        "index": 193,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SANOFI BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Incrit-M 500",
+        "barcode": null,
+        "index": 194,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SANOFI BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Incrit-M 1000",
+        "barcode": null,
+        "index": 195,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SANOFI BANGLADESH LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Coversyl PLUS",
+        "barcode": null,
+        "index": 196,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SERVIER BANGLADESH",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dermasol-N 25g",
+        "barcode": null,
+        "index": 197,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SQUARE PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Viodin 10% 15 ml",
+        "barcode": null,
+        "index": 199,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SQUARE PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cef-3 30 ml",
+        "barcode": null,
+        "index": 200,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SQUARE PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cef-3 75 ml",
+        "barcode": null,
+        "index": 201,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SQUARE PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lamicet 50",
+        "barcode": null,
+        "index": 202,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SQUARE PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cranmax 500",
+        "barcode": null,
+        "index": 203,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SUN PHARMACEUTICAL BANGLADESH LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Etriam 10",
+        "barcode": null,
+        "index": 204,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lulizol 20",
+        "barcode": null,
+        "index": 205,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Voltagel",
+        "barcode": null,
+        "index": 206,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Meroject 500",
+        "barcode": null,
+        "index": 207,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Meroject 1",
+        "barcode": null,
+        "index": 208,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Zofra-IM/IV 8",
+        "barcode": null,
+        "index": 209,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Triject 500",
+        "barcode": null,
+        "index": 210,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Triject-IV 1",
+        "barcode": null,
+        "index": 211,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Triject-IV 2",
+        "barcode": null,
+        "index": 212,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Maxfer 500/10 ml",
+        "barcode": null,
+        "index": 213,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "LOSECTIL 40 MG",
+        "barcode": null,
+        "index": 214,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Licnil 60",
+        "barcode": null,
+        "index": 215,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Licnil 117",
+        "barcode": null,
+        "index": 216,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lulizol Lotion 50g",
+        "barcode": null,
+        "index": 217,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Topiclo-10",
+        "barcode": null,
+        "index": 218,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "NRG 10",
+        "barcode": null,
+        "index": 219,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Losectil 40",
+        "barcode": null,
+        "index": 220,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ridon 60 ml",
+        "barcode": null,
+        "index": 221,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Juci",
+        "barcode": null,
+        "index": 222,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "GTN",
+        "barcode": null,
+        "index": 223,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Zithrox 35 ml",
+        "barcode": null,
+        "index": 224,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Zithrox 50 ml",
+        "barcode": null,
+        "index": 225,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Roxim XL",
+        "barcode": null,
+        "index": 226,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Kilmax 70 ml",
+        "barcode": null,
+        "index": 227,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Naprox 50 ml",
+        "barcode": null,
+        "index": 228,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Gastrum",
+        "barcode": null,
+        "index": 229,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Mucoten",
+        "barcode": null,
+        "index": 230,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tamen 60 ml",
+        "barcode": null,
+        "index": 231,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Xinc 150 ml",
+        "barcode": null,
+        "index": 232,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tuscof 100 ml",
+        "barcode": null,
+        "index": 233,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Biltin",
+        "barcode": null,
+        "index": 234,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Paino 100",
+        "barcode": null,
+        "index": 235,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Sidopin 5",
+        "barcode": null,
+        "index": 236,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Sidoplus 25",
+        "barcode": null,
+        "index": 237,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Sidoplus 50",
+        "barcode": null,
+        "index": 238,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Augment 625",
+        "barcode": null,
+        "index": 239,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lipicon 20",
+        "barcode": null,
+        "index": 240,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aventy 50",
+        "barcode": null,
+        "index": 241,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aventy 100",
+        "barcode": null,
+        "index": 242,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Fenobac 10",
+        "barcode": null,
+        "index": 243,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Restol 3",
+        "barcode": null,
+        "index": 244,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ostocal 500",
+        "barcode": null,
+        "index": 245,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Carbazin 200",
+        "barcode": null,
+        "index": 246,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Trioclav  200",
+        "barcode": null,
+        "index": 247,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Quinox 750",
+        "barcode": null,
+        "index": 248,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Reomen 50",
+        "barcode": null,
+        "index": 249,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cloron 2",
+        "barcode": null,
+        "index": 250,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "CoracaD-C",
+        "barcode": null,
+        "index": 251,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ventofil 200",
+        "barcode": null,
+        "index": 252,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Anapril 10",
+        "barcode": null,
+        "index": 253,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Virenta 0.5",
+        "barcode": null,
+        "index": 254,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dinafex 60",
+        "barcode": null,
+        "index": 255,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dinafex 180",
+        "barcode": null,
+        "index": 256,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Edenil 20",
+        "barcode": null,
+        "index": 257,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dialon 1",
+        "barcode": null,
+        "index": 258,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dialon 2",
+        "barcode": null,
+        "index": 259,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Dialon 3",
+        "barcode": null,
+        "index": 260,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Irbes 150",
+        "barcode": null,
+        "index": 261,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Kezona",
+        "barcode": null,
+        "index": 262,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ketonic 10",
+        "barcode": null,
+        "index": 263,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lenor 2.5",
+        "barcode": null,
+        "index": 264,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Ligazid M 2.5/850",
+        "barcode": null,
+        "index": 265,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lizolix 400",
+        "barcode": null,
+        "index": 266,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lizolix 600",
+        "barcode": null,
+        "index": 267,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cardon 25",
+        "barcode": null,
+        "index": 268,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Glunor 500",
+        "barcode": null,
+        "index": 269,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Glunor 850",
+        "barcode": null,
+        "index": 270,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rejoy 15",
+        "barcode": null,
+        "index": 271,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rejoy 7.5",
+        "barcode": null,
+        "index": 272,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Visomox 400",
+        "barcode": null,
+        "index": 273,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Napdas 500",
+        "barcode": null,
+        "index": 274,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Olmesta M 40",
+        "barcode": null,
+        "index": 275,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Olmesta 10",
+        "barcode": null,
+        "index": 276,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Olmesta  40",
+        "barcode": null,
+        "index": 277,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Losectil MUPS 20",
+        "barcode": null,
+        "index": 278,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Panoral 20",
+        "barcode": null,
+        "index": 279,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Zeromig 0.5",
+        "barcode": null,
+        "index": 280,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "PG CR 165",
+        "barcode": null,
+        "index": 281,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "PG CR 82.5",
+        "barcode": null,
+        "index": 282,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rivarox 2.5",
+        "barcode": null,
+        "index": 283,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rivarox 10",
+        "barcode": null,
+        "index": 284,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Rivarox 20",
+        "barcode": null,
+        "index": 285,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Aggra 100",
+        "barcode": null,
+        "index": 286,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tems 40",
+        "barcode": null,
+        "index": 287,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tems 20",
+        "barcode": null,
+        "index": 288,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Tenoxim 20",
+        "barcode": null,
+        "index": 289,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cardimet MR",
+        "barcode": null,
+        "index": 290,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vigatin 50",
+        "barcode": null,
+        "index": 291,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vigamet  50/500",
+        "barcode": null,
+        "index": 292,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vigamet  50/850",
+        "barcode": null,
+        "index": 293,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vonazol",
+        "barcode": null,
+        "index": 294,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Amlevo 5",
+        "barcode": null,
+        "index": 295,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Endolix 150",
+        "barcode": null,
+        "index": 296,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Biltin 10",
+        "barcode": null,
+        "index": 297,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Caridol 250",
+        "barcode": null,
+        "index": 298,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Reelife",
+        "barcode": null,
+        "index": 299,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Emazid 25",
+        "barcode": null,
+        "index": 300,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Oradin FT",
+        "barcode": null,
+        "index": 301,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Miraflo",
+        "barcode": null,
+        "index": 302,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Surliv 300",
+        "barcode": null,
+        "index": 303,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Xinc OT 10",
+        "barcode": null,
+        "index": 304,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Amlevo 2.5",
+        "barcode": null,
+        "index": 305,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Cifibet",
+        "barcode": null,
+        "index": 306,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Oroxat 50",
+        "barcode": null,
+        "index": 307,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Emazid L 10/5",
+        "barcode": null,
+        "index": 308,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Emazid L 25/5",
+        "barcode": null,
+        "index": 309,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lasmi",
+        "barcode": null,
+        "index": 310,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lasmi 50",
+        "barcode": null,
+        "index": 311,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vini 20",
+        "barcode": null,
+        "index": 312,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vini 10",
+        "barcode": null,
+        "index": 313,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Mig 2.5",
+        "barcode": null,
+        "index": 314,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Mig 5mg",
+        "barcode": null,
+        "index": 315,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Mig 10",
+        "barcode": null,
+        "index": 316,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "TRANSCOM DISTRIBUTION COMPANY LTD(SK+F)",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Broncho-Vaxom",
+        "barcode": null,
+        "index": 317,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Broncho-Vaxom 3.5mg",
+        "barcode": null,
+        "index": 318,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Utrogestan  200",
+        "barcode": null,
+        "index": 319,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Noreva Xerodiance AP+ Emollient Cream Dry Skin Fragrance-Free 200ml",
+        "barcode": null,
+        "index": 320,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Noreva Trio White XP Anti-Dark Spot Night Care 30 ml",
+        "barcode": null,
+        "index": 321,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "OMRON HEM-7121 (Automatic Blood Pressure)",
+        "barcode": null,
+        "index": 322,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "CMC Luvis",
+        "barcode": null,
+        "index": 323,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Hylo Comod 10 ml",
+        "barcode": null,
+        "index": 324,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "HYLO DUAL",
+        "barcode": null,
+        "index": 325,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Hylo Gel 10 ml",
+        "barcode": null,
+        "index": 326,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Follifactor",
+        "barcode": null,
+        "index": 327,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Avene cleanance comedomed 30 ml",
+        "barcode": null,
+        "index": 328,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "H-Moist 100g",
+        "barcode": null,
+        "index": 329,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "No Acne Bar 100g",
+        "barcode": null,
+        "index": 330,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Stalevo  200/50",
+        "barcode": null,
+        "index": 331,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Noreva Aquareva Lip Balm 4g",
+        "barcode": null,
+        "index": 332,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "V-Care",
+        "barcode": null,
+        "index": 333,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZAS DISTRIBUTION CO",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Z-Lidocaine",
+        "barcode": null,
+        "index": 334,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "ZISKA PHARMACEUTICALS LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Omron JPN600 Blood Pressure Monitor",
+        "barcode": null,
+        "index": 335,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "PHARMA SOLUTIONS BD LTD",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Vintelix 10",
+        "barcode": null,
+        "index": 336,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "BEXIMCO PHARMACEUTICALS LTD.",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Coral Dotted  Extra Time",
+        "barcode": null,
+        "index": 337,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SAJEDA MEDICAL HALL",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Prunil Shower Gel 100ml",
+        "barcode": null,
+        "index": 338,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "MAXCARE INTERNATION LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Durex Play Real Feel 50 ml",
+        "barcode": null,
+        "index": 339,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "DCC MARKETS",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Durex Strawberry 50 ml",
+        "barcode": null,
+        "index": 340,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "DCC MARKETS",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Durex Play Warming Lube 100ml",
+        "barcode": null,
+        "index": 341,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "DCC MARKETS",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Durex Play Classic 50 ml",
+        "barcode": null,
+        "index": 342,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "DCC MARKETS",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Durex Play 2 in 1 Massage Aloe Vera 200 ml",
+        "barcode": null,
+        "index": 343,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "DCC MARKETS",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Listerine Cool Mint 250 Ml",
+        "barcode": null,
+        "index": 344,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "SHAHADAT ENTERPRISE",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Reju FW Face Wash 100gm",
+        "barcode": null,
+        "index": 345,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "MAXCARE INTERNATION LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Micronil Gel",
+        "barcode": null,
+        "index": 346,
+        "strength": "",
+        "Sub_catagory_1": null,
+        "supplier_name": "MAXCARE INTERNATION LIMITED",
+        "unit": "",
+        "error": "product already exist"
+    },
+    {
+        "product": "Lacicard 4",
+        "barcode": null,
+        "index": 347,
+        "strength": "4 mg",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "4 mg",
+        "error": "product already exist"
+    },
+    {
+        "product": "Linaglip-M 2.5/850",
+        "barcode": null,
+        "index": 348,
+        "strength": "M 2.5/850",
+        "Sub_catagory_1": null,
+        "supplier_name": "ARISTOPHARMA LTD",
+        "unit": "M 2.5/850",
+        "error": "product already exist"
+    }
+]

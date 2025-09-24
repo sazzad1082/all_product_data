@@ -1,0 +1,326 @@
+[
+     {
+        "mediasoft_barcode": 9557062321150,
+        "product_name": "Mister Potato Crisps Hot & Spicy",
+        "unit": "45 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 106.47,
+        "rpu": 150.0,
+        "expiry_date": "2026-04-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Hot & spicy flavored potato crisps, 45g, crunchy and savory snack. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062321129,
+        "product_name": "Mister Potato Crisps Original",
+        "unit": "45 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 106.47,
+        "rpu": 150.0,
+        "expiry_date": "2026-04-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Original salted potato crisps, 45g, classic snack. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062321143,
+        "product_name": "Mister Potato Crisps Barbecue",
+        "unit": "45 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 106.47,
+        "rpu": 150.0,
+        "expiry_date": "2026-04-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Barbecue flavored potato crisps, 45g, smoky and tangy. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062321136,
+        "product_name": "Mister Potato Crisps Sour Cream & Onion",
+        "unit": "45 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 88.73,
+        "rpu": 150.0,
+        "expiry_date": "2025-02-28",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Sour cream & onion flavored potato crisps, 45g, creamy and tangy taste. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062331128,
+        "product_name": "Mister Potato Crisps Original",
+        "unit": "100 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 171.42,
+        "rpu": 275.0,
+        "expiry_date": "2025-05-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Original salted potato crisps, 45g, classic snack. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062331159,
+        "product_name": "Mister Potato Crisps Hot & Spicy",
+        "unit": "100 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 159.28,
+        "rpu": 225.0,
+        "expiry_date": "2024-09-13",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Hot & spicy flavored potato crisps, 45g, crunchy and savory snack. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062331142,
+        "product_name": "Mister Potato Crisps Barbecue",
+        "unit": "100 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 159.28,
+        "rpu": 225.0,
+        "expiry_date": "2024-03-22",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Barbecue flavored potato crisps, 45g, smoky and tangy. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 9557062331135,
+        "product_name": "Mister Potato Crisps Sour Cream & Onion",
+        "unit": "100 GM",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 172.06,
+        "rpu": 275.0,
+        "expiry_date": "2025-05-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Snacks"
+        ],
+        "sub_category": [
+            "Chips",
+            "Potato Crisps"
+        ],
+        "brand_name": "Mister Potato",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Sour cream & onion flavored potato crisps, 45g, creamy and tangy taste. Ready to eat."
+    },
+    {
+        "mediasoft_barcode": 721782232068,
+        "product_name": "Mj'S Mayonnaise Original",
+        "unit": "946 ML",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 498.3,
+        "rpu": 690.0,
+        "expiry_date": "2025-04-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Condiments"
+        ],
+        "sub_category": [
+            "Mayonnaise",
+            "Sauces"
+        ],
+        "brand_name": "Mj S",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Mayonnaise, 250ml, creamy and smooth. Use as spread or salad dressing."
+    },
+    {
+        "mediasoft_barcode": 721782232075,
+        "product_name": "Mj'S Mayonnaise Original",
+        "unit": "473 ML",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 234.24,
+        "rpu": 370.0,
+        "expiry_date": "2025-04-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Condiments"
+        ],
+        "sub_category": [
+            "Mayonnaise",
+            "Sauces"
+        ],
+        "brand_name": "Mj S",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Mayonnaise, 250ml, creamy and smooth. Use as spread or salad dressing."
+    },
+    {
+        "mediasoft_barcode": 721782232082,
+        "product_name": "Mj'S Mayonnaise Original",
+        "unit": "237 ML",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 119.25,
+        "rpu": 195.0,
+        "expiry_date": "2025-04-01",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Condiments"
+        ],
+        "sub_category": [
+            "Mayonnaise",
+            "Sauces"
+        ],
+        "brand_name": "Mj S",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Mayonnaise, 250ml, creamy and smooth. Use as spread or salad dressing."
+    },
+    {
+        "mediasoft_barcode": 5352101732331,
+        "product_name": "Foster Clarks Orange Essence",
+        "unit": "28 ML",
+        "supplier_name": "Q & Q TRADING LIMITED",
+        "stock": 0,
+        "cpu": 99.66,
+        "rpu": 140.0,
+        "expiry_date": "2027-10-30",
+        "purchase_vat": 0,
+        "sales_vat": 0,
+        "location": "Food",
+        "category": [
+            "Grocery & Foods",
+            "Beverages or Desserts"
+        ],
+        "sub_category": [
+            "Flavoring",
+            "Cordial or Instant Drink (depends)"
+        ],
+        "brand_name": "Foster Clarks",
+        "pack_size": 1,
+        "product_type": "Local",
+        "is_discount_applicable": "Yes",
+        "target_selling_system": "Both",
+        "description": "Orange dessert mix, 100g, tangy and sweet. Mix with milk for dessert."
+    }
+]
